@@ -1,0 +1,39 @@
+## 1. Ratification and entry gates
+
+- [ ] 1.1 Record the owner's P2-1, P2-2, P2-3 and P2-4 decisions, conditions, date and exact revision. Stop on unresolved choices or scope changes.
+- [ ] 1.2 Verify both assembly pins, the upstream lock and the original 57 checks. Record isolated test boundaries and preserve direct delivery. Before the first run, verify egress restrictions, disposable trust and ADM3 expiry controls with a clock test.
+- [ ] 1.3 For each feature below, select its named directory under spec/specs in a separate assembly worktree. Check the constitution before and after design. Specify, clarify, plan, map tasks and run read-only Spec Kit analysis before coding. Resolve conflicts first.
+- [ ] 1.4 Require recorded failing acceptance tests before implementation, then passing results, local review, hosted checks and separate admission for each feature before the next begins.
+
+## 2. Feature 002 · route-authorization
+
+- [ ] 2.1 Specify scoped test identities, route policy, key generation and revocation with the feature entry gates.
+- [ ] 2.2 Write failing binding and cross-tenant tests for RA1, outage and mid-operation revocation tests for RA2 and historical withdrawal tests for RA3.
+- [ ] 2.3 Implement the isolated authority, authenticated checks and pause boundary. Exercise all permission denials and verify independent consumers.
+
+## 3. Feature 003 · durable-delivery
+
+- [ ] 3.1 Complete feature gates with transaction boundaries, numeric lease and retry limits, independent recovery generation and controlled clocks.
+- [ ] 3.2 Write failing concurrent commit and crash tests for DD1, ordering and stale lease tests for DD2, lost receipt tests for DD3 and stale backup tests for DD4.
+- [ ] 3.3 Implement source recovery, PostgreSQL ingestion and bounded workers. Prove one original delivery per binding through retries.
+- [ ] 3.4 Implement receiver inbox and reconciliation. Restore a deliberately stale backup and prove both matched recovery and blocked divergence.
+
+## 4. Feature 004 · exchange-api
+
+- [ ] 4.1 Complete feature gates with the five pinned operations, separate control and pilot ledgers, native adapters and exact expected review transitions.
+- [ ] 4.2 Write failing request and receipt tests for API1, finality and version tests for API2 and real-process parity and isolation tests for API3.
+- [ ] 4.3 Implement authenticated loopback endpoints, fresh reads and the pilot receiver. Verify no cached or withdrawn data is released and no submitted work changes.
+- [ ] 4.4 Compare final, correction and withdrawal across both paths, including three terminal receipts per path, no pending deliveries and no duplicate effects.
+
+## 5. Feature 005 · exchange-administration
+
+- [ ] 5.1 Complete feature gates with an actor permission matrix, management contracts, redaction allowlist and expiry controls.
+- [ ] 5.2 Write failing independent approval and revision tests for ADM1, outage and least-privilege tests for ADM2 and purge and audit tests for ADM3.
+- [ ] 5.3 Implement the Rust controls and minimal Frappe client. Test two tenants, operator pause during a Frappe outage and refusal of unauthorized resume or retry.
+- [ ] 5.4 Verify teardown, abandoned-run cleanup, backup expiry and 30-day audit deletion with controlled clocks.
+
+## 6. Evidence and disposition
+
+- [ ] 6.1 Run all 57 existing tests and the new permission, recovery, parity and expiry suites. Record redacted counts, failures, commands and limits separately from hosted results.
+- [ ] 6.2 Revalidate OpenSpec strictly, trace every requirement, review implementation and verify both component pins in the assembly.
+- [ ] 6.3 Record the disposition of baseline tasks 4.1 and 4.2 with evidence. Leave 4.3 and any site pilot for separate owner decisions. Do not archive incomplete scope.
