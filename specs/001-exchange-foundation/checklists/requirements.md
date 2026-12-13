@@ -9,4 +9,4 @@ Reviewed 2026-12-13 against the three stories and the pinned implementation.
 - [x] Authority, data ownership, test scope and exclusions are explicit.
 - [x] Clarifications cite evidence and distinguish engineering facts from approval.
 - [x] No unresolved implementation choice blocks documenting feature 001.
-- [ ] Owner adoption and retrospective acceptance are pending.
+- [x] Brett Heap accepted the retrospective under the one-time exception on 2026-12-13.

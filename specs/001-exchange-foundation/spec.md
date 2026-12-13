@@ -1,11 +1,11 @@
 # Feature specification for the exchange foundation
 
 **Feature branch** `001-exchange-foundation` · **Created** 2026-12-13
-**Status** Retrospective draft. Owner adoption pending.
+**Status** Accepted retrospectively on 2026-12-13 under the [one-time exception](../../openspec/changes/define-exchange-baseline/owner-ratification.md).
 **Input** [OpenSpec baseline proposal](../../openspec/changes/define-exchange-baseline/proposal.md)
 and [qualification scope](../../openspec/changes/define-exchange-baseline/specs/ehr2-compatibility/spec.md).
 
-Phase 1 determines whether the proposed billing profile can describe the results
+Phase 1 determines whether the billing profile can describe the results
 of an existing exchange. Two independent synthetic pairs exercise the native
 adapters. Only the second pair also supplies projected evidence to a checker.
 

@@ -18,7 +18,7 @@ are relative to the specification repository unless the code component is named.
 ## Review and admission
 
 The implementation came first. [Owner decisions](../../openspec/changes/define-exchange-baseline/owner-ratification.md)
-remain pending. Original branch review and admission evidence are unavailable.
+were recorded on 2026-12-13. Original branch review and admission evidence are unavailable.
 The backfill makes no assertions about prior approval and grants no authority.
 Use the assembly and spec heads together when reviewing this packet. Confirm
 the code pin has not moved. Resolve review findings and record the disposition

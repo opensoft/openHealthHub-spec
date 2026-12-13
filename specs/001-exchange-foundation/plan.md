@@ -2,7 +2,7 @@
 
 **Feature** `001-exchange-foundation` · **Date** 2026-12-13 · [Specification](spec.md)
 **Authority** Retrospective analysis of [OpenSpec scope](../../openspec/changes/define-exchange-baseline/proposal.md).
-[Owner decisions](../../openspec/changes/define-exchange-baseline/owner-ratification.md) remain pending.
+[Owner decisions](../../openspec/changes/define-exchange-baseline/owner-ratification.md) were recorded on 2026-12-13.
 
 ## Summary
 
@@ -25,16 +25,16 @@ to transport events itself and reproduce these results before any handoff.
 
 ## Constitution Check
 
-Both columns are retrospective comparisons to the proposed constitution.
+Both columns are retrospective comparisons to constitution 1.0.0.
 No prospective review is implied.
 
 | Principle | Scope check | Design and evidence check |
 | --- | --- | --- |
-| I | Synthetic isolation required. Owner approval pending. | Local exports and temporary pairs only. Prior governance ordering remains unproven. |
+| I | Synthetic isolation required. Retrospective exception recorded. | Local exports and temporary pairs only. Prior governance ordering remains unproven. |
 | II | Source owns confirmation. Practice owns billing. | Check signed revision, holds and submitted-work review. No claim transport. |
 | III | Retain two independently pinned channels. | Compare upstream bytes, validate the profile and reject stale or unconfirmed results. |
 | IV | Evaluate the offline subset. | Check route and receipt bindings. Runtime authorization, replay recovery and administration availability are deferred. |
-| V | Preserve original implementation history. | Rerun tests, map outcomes and request an explicit decision on missing historical gates. |
+| V | Preserve original implementation history. | Rerun tests, map outcomes and preserve the decision on missing historical gates. |
 
 ## Project Structure
 
@@ -67,5 +67,5 @@ schemas and examples. Never copy the upstream applications into these repositori
 
 Two native pairs prevent a shared identity or ledger from masking replay errors.
 The extra projection isolates profile semantics without inventing a server.
-Existing code predates this record. Adopting it needs a documented owner decision.
+Existing code predates this record. Decision C accepts that sequencing exception.
 Do not record a retroactive test-first pass or imply a live cutover.

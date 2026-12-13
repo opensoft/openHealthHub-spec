@@ -1,45 +1,47 @@
-# Owner decision requested before Phase 2
+# Owner ratification of the exchange baseline
 
-**Status** Proposed on 2026-12-13. No adoption, exception or deployment approval
-is recorded. Attach an owner decision to immutable assembly and spec revisions.
+**Decision** A, B and C approved by project owner Brett Heap on 2026-12-13.
+Effective that day. This record transcribes the owner's instruction in the
+project conversation. It is separate from GitHub review and site authorization.
 
-## Decision A. Adopt the project constitution
+> i approve A, B and C. go ahead and record my ratification, merge the openHealthHub governance backfill, verify the assembly pins, and prepare the Phase 2 OpenSpec proposal for review. keep QA unchanged.
 
-Review the assembly's `.specify/memory/constitution.md` at the proposed commit.
-Adopt, amend or decline proposed version 1.0.0. Its five principles cover scope
-and isolation, clinical and financial ownership, versioned contracts, delivery
-authority and evidence before advancement. Record the owner and effective date.
+## Reviewed revisions
 
-## Decision B. Ratify the exchange boundary
+| Scope | Immutable revision |
+| --- | --- |
+| Governance assembly and constitution | [f170a45047b6a90049ad4ea54c5c368df7f63ba0](https://github.com/opensoft/openHealthHub/commit/f170a45047b6a90049ad4ea54c5c368df7f63ba0) |
+| [Decision request](https://github.com/opensoft/openHealthHub-spec/blob/0b25448bd4e776a7b1b5a9b6bbd7336ce16f0797/openspec/changes/define-exchange-baseline/owner-ratification.md), specification and contracts | [0b25448bd4e776a7b1b5a9b6bbd7336ce16f0797](https://github.com/opensoft/openHealthHub-spec/commit/0b25448bd4e776a7b1b5a9b6bbd7336ce16f0797) |
+| Existing offline checker and tests | [e6c68528abd8e6371f6c588c86e3baa928c9d0c8](https://github.com/opensoft/openHealthHub-code/commit/e6c68528abd8e6371f6c588c86e3baa928c9d0c8) |
 
-Review the [proposal](proposal.md), [design](design.md), [routing requirements](specs/exchange-routing/spec.md),
-[compatibility requirements](specs/ehr2-compatibility/spec.md) and [billing profile](../../../contracts/v1/README.md)
-together. Decide whether to adopt the Rust and Frappe separation, the event
-and receipt contract, independent schema pins, source ownership and fail-closed
-review behavior. Routing requirements govern future runtime work. The present
-tests cover only the subset in the [001 handoff](../../../specs/001-exchange-foundation/spec.md).
+## A. Constitution adopted
 
-## Decision C. Accept or reject the retrospective
+Brett Heap adopted [constitution 1.0.0](https://github.com/opensoft/openHealthHub/blob/f170a45047b6a90049ad4ea54c5c368df7f63ba0/.specify/memory/constitution.md)
+including all five principles, technical boundaries and governance procedure.
 
-The Phase 1 implementation preceded the constitution, feature decomposition
-and analysis. Decide whether to accept the existing evidence as the offline
-baseline and expressly record this one-time process exception or require
-rework. No record here asserts that strict test-first sequencing, prior approval,
-independent review or a pre-implementation analysis occurred. Acceptance applies
-only to the pinned offline implementation and cannot waive future checks.
+## B. Exchange boundary ratified
 
-## Next scope
+The owner ratified the [proposal](proposal.md), [design](design.md),
+[routing requirements](specs/exchange-routing/spec.md),
+[compatibility requirements](specs/ehr2-compatibility/spec.md) and
+[billing profile](../../../contracts/v1/README.md). This covers the standalone
+Rust service, Frappe administration, PostgreSQL durability, source and practice
+ownership, independent channel pins, versioned notifications, receipts and
+fail-closed authorization. The [001 handoff](../../../specs/001-exchange-foundation/spec.md)
+qualifies the offline subset only.
 
-The first three decisions do not authorize implementation or deployment of the
-server. Agree on a separate bounded Phase 2 OpenSpec change and its feature
-decomposition before implementation. Decide which identities can publish or
-pause routes, when authority becomes stale, how the durable queue handles
-conflicts and restores, and which data and audit periods are permitted. Require
-an executable recovery test and permission tests. Carry the accepted routing
-requirements forward explicitly. OpenEMR and any real site change remain later
-decisions.
+## C. One-time retrospective exception accepted
 
-Record the decision, conditions, owner, date and reviewed commit IDs. If scope
-changes after review, obtain a decision on that revision. Keep this proposal
-open until the disposition of deferred requirements and the implementation
-evidence are recorded. Do not archive on the strength of offline tests alone.
+Brett Heap accepts the existing implementation and its recorded 57 passing
+tests as the Phase 1 offline baseline. The exception covers only the missing
+original governance sequence for the revisions above. It makes no claim that
+prior ratification, test-first development, analysis or independent admission
+occurred. All future features must satisfy the normal workflow.
+
+## Disposition
+
+Merge the governance backfill while retaining the code and native contract pins.
+Keep the baseline open because the [deferred tasks](tasks.md) include unbuilt
+runtime behavior. Prepare Phase 2 for review. This decision does not authorize
+implementation of Phase 2, site access, real data, deployments, new grants,
+OpenEMR connectivity or changes to the existing QA exchange.

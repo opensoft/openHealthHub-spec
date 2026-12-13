@@ -26,7 +26,7 @@ temporary ledgers. No shared QA traffic or deployment formed part of this run.
   test_patient_link_revocation_is_a_distinct_contract. The latter checks schema
   compatibility only. No live revocation was performed.
 
-[Reproduction](quickstart.md) · [Pending decisions](../../openspec/changes/define-exchange-baseline/owner-ratification.md)
+[Reproduction](quickstart.md) · [Owner ratification](../../openspec/changes/define-exchange-baseline/owner-ratification.md)
 
 There is no historical record establishing a prior constitution, approval,
 test-first sequence, pre-implementation analysis or independent admission.

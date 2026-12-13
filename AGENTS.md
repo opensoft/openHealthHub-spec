@@ -17,9 +17,9 @@ navigation.
 
 ## Feature workflow
 
-Use the checked-out assembly's AGENTS.md, proposed constitution and Spec Kit
+Use the checked-out assembly's AGENTS.md, ratified constitution and Spec Kit
 core for feature work. In this repository, OpenSpec changes live in openspec/
 and individual Spec Kit packages in specs/. Feature 001 documents the existing
 offline baseline. Preserve explicit decisions, source links and authority
-status. Run Spec Kit prerequisites from the assembly root. The draft owner
+status. Run Spec Kit prerequisites from the assembly root. The baseline owner
 record cannot grant deployment access or approve a new phase.

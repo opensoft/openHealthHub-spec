@@ -10,6 +10,4 @@ Retrospective review on 2026-12-13. No new owner statements were collected.
 | Can the harness talk to QA? | No. Synthetic loopback only. | Explicit project scope and isolated tests |
 | Does Phase 1 include the service? | No. Server, durable queue, management interface and OpenEMR work are deferred. | [OpenSpec tasks](../../openspec/changes/define-exchange-baseline/tasks.md) |
 
-The owner still needs to decide whether to accept the retrospective record and
-adopt its proposed boundaries. That is an approval decision, not a missing
-functional definition for the offline baseline.
+After this clarification review, the owner [ratified A, B and C](../../openspec/changes/define-exchange-baseline/owner-ratification.md) on 2026-12-13.
