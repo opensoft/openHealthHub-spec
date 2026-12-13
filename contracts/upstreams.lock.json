@@ -1,0 +1,16 @@
+{
+  "openChart": {
+    "root": "25b8bf0bd4185c34fce1134cec398df9fec76ad5",
+    "code": "0af37544cf4693e14d4d125ede91d295331ae0b1",
+    "spec": "247081808cea58ba73f2051447c33f8705b9d0e2"
+  },
+  "openPractice": {
+    "root": "5532cfc629667b687b9283f42ec11f482b4a1ec7",
+    "code": "289feef43b8cd2b1bad3820eb3e674711e6081a0",
+    "spec": "4521f33c48172670c310558501281127a07097c9"
+  },
+  "contracts": {
+    "openpractice-ehr-clinical-facts-2.0.schema.json": "716d24015cb1a25455241f54681435ee1b79bad0bc028c3438e1710b4317da73",
+    "openpractice-ehr-patient-link-1.0.schema.json": "82d87592de7101a5aa0ac4a4c926a4c5ebced906f48508ca4961685905f600a3"
+  }
+}

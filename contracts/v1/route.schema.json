@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:openhealthhub:billing:route:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "route_id",
+    "tenant_id",
+    "source_id",
+    "destination_id",
+    "link_id",
+    "purpose",
+    "profile",
+    "facts_pin",
+    "link_pin",
+    "mapping_pin",
+    "state",
+    "grant"
+  ],
+  "properties": {
+    "route_id": {
+      "type": "string",
+      "format": "uuid",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+    },
+    "tenant_id": {
+      "type": "string",
+      "format": "uuid",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+    },
+    "source_id": {
+      "type": "string",
+      "format": "uuid",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+    },
+    "destination_id": {
+      "type": "string",
+      "format": "uuid",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+    },
+    "link_id": {
+      "type": "string",
+      "format": "uuid",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+    },
+    "purpose": {
+      "const": "billing"
+    },
+    "profile": {
+      "const": "openchart-billing-v1"
+    },
+    "facts_pin": {
+      "const": "716d24015cb1a25455241f54681435ee1b79bad0bc028c3438e1710b4317da73"
+    },
+    "link_pin": {
+      "const": "82d87592de7101a5aa0ac4a4c926a4c5ebced906f48508ca4961685905f600a3"
+    },
+    "mapping_pin": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "state": {
+      "enum": [
+        "disabled",
+        "pilot",
+        "paused"
+      ]
+    },
+    "grant": {
+      "enum": [
+        "active",
+        "historical",
+        "denied"
+      ]
+    }
+  }
+}

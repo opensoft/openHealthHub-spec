@@ -1,0 +1,26 @@
+{
+  "profile": "openchart-billing-v1",
+  "native": "openpractice-ehr-clinical-facts",
+  "version": "2.0",
+  "facts_pin": "716d24015cb1a25455241f54681435ee1b79bad0bc028c3438e1710b4317da73",
+  "link_pin": "82d87592de7101a5aa0ac4a4c926a4c5ebced906f48508ca4961685905f600a3",
+  "changes": {
+    "encounter.documentation_final": {
+      "type": "final",
+      "action": "read_final_facts"
+    },
+    "clinical_fact.corrected": {
+      "type": "correction",
+      "action": "read_corrected_facts"
+    },
+    "clinical_fact.entered_in_error": {
+      "type": "withdrawal",
+      "action": "review_withdrawal"
+    }
+  },
+  "pointers": {
+    "resource_refs": "targets",
+    "supersedes": "previous",
+    "retraction_reason": "reason"
+  }
+}

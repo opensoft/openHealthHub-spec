@@ -1,0 +1,50 @@
+{
+  "route": {
+    "tenant_id": "e33e6066-c627-5132-8464-61b1d78222ef",
+    "route_id": "54d95165-8dd5-569b-b359-ab10fa457983",
+    "link_id": "207b7a69-3ef2-5417-9938-fe61af6eb071",
+    "source_id": "22587637-7971-5266-9dc9-8c25ec4c0209",
+    "destination_id": "25370419-b110-5ca9-b113-7c57b8706c5f",
+    "profile": "openchart-billing-v1",
+    "facts_pin": "716d24015cb1a25455241f54681435ee1b79bad0bc028c3438e1710b4317da73",
+    "link_pin": "82d87592de7101a5aa0ac4a4c926a4c5ebced906f48508ca4961685905f600a3",
+    "purpose": "billing",
+    "mapping_pin": "b29b3169874e0e5a372c8af6e90874ef360c635d81a443667d8891a5ee01168b",
+    "state": "pilot",
+    "grant": "active"
+  },
+  "event": {
+    "tenant_id": "e33e6066-c627-5132-8464-61b1d78222ef",
+    "route_id": "54d95165-8dd5-569b-b359-ab10fa457983",
+    "link_id": "207b7a69-3ef2-5417-9938-fe61af6eb071",
+    "source_id": "22587637-7971-5266-9dc9-8c25ec4c0209",
+    "destination_id": "25370419-b110-5ca9-b113-7c57b8706c5f",
+    "profile": "openchart-billing-v1",
+    "facts_pin": "716d24015cb1a25455241f54681435ee1b79bad0bc028c3438e1710b4317da73",
+    "link_pin": "82d87592de7101a5aa0ac4a4c926a4c5ebced906f48508ca4961685905f600a3",
+    "purpose": "billing",
+    "mapping_pin": "b29b3169874e0e5a372c8af6e90874ef360c635d81a443667d8891a5ee01168b",
+    "encounter_ref": "a0ba2d5e-0c06-546f-a870-d2696c3e0da8",
+    "message_id": "5bcf8e52-e81a-5f48-bb7f-1a36cc591c67",
+    "source_event_id": "837af88d-7e55-5ddf-a0fd-48e9557e7dc4",
+    "delivery_id": "3cb8122b-4ac6-5734-bbf9-0875a505d6fe",
+    "change": {
+      "type": "final",
+      "targets": [
+        {
+          "kind": "Encounter",
+          "ref": "a0ba2d5e-0c06-546f-a870-d2696c3e0da8",
+          "version": 1
+        }
+      ]
+    }
+  },
+  "receipt": {
+    "route_id": "54d95165-8dd5-569b-b359-ab10fa457983",
+    "delivery_id": "3cb8122b-4ac6-5734-bbf9-0875a505d6fe",
+    "recipient_id": "25370419-b110-5ca9-b113-7c57b8706c5f",
+    "action": "read_final_facts",
+    "status": "accepted",
+    "event_sha256": "5ecaca1b2e85affb96b7ff50b1c81b0c472b50c864060ef0a528df4931e79158"
+  }
+}

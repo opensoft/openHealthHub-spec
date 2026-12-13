@@ -1,0 +1,57 @@
+{
+  "route": {
+    "tenant_id": "e33e6066-c627-5132-8464-61b1d78222ef",
+    "route_id": "54d95165-8dd5-569b-b359-ab10fa457983",
+    "link_id": "207b7a69-3ef2-5417-9938-fe61af6eb071",
+    "source_id": "22587637-7971-5266-9dc9-8c25ec4c0209",
+    "destination_id": "25370419-b110-5ca9-b113-7c57b8706c5f",
+    "profile": "openchart-billing-v1",
+    "facts_pin": "716d24015cb1a25455241f54681435ee1b79bad0bc028c3438e1710b4317da73",
+    "link_pin": "82d87592de7101a5aa0ac4a4c926a4c5ebced906f48508ca4961685905f600a3",
+    "purpose": "billing",
+    "mapping_pin": "b29b3169874e0e5a372c8af6e90874ef360c635d81a443667d8891a5ee01168b",
+    "state": "pilot",
+    "grant": "active"
+  },
+  "event": {
+    "tenant_id": "e33e6066-c627-5132-8464-61b1d78222ef",
+    "route_id": "54d95165-8dd5-569b-b359-ab10fa457983",
+    "link_id": "207b7a69-3ef2-5417-9938-fe61af6eb071",
+    "source_id": "22587637-7971-5266-9dc9-8c25ec4c0209",
+    "destination_id": "25370419-b110-5ca9-b113-7c57b8706c5f",
+    "profile": "openchart-billing-v1",
+    "facts_pin": "716d24015cb1a25455241f54681435ee1b79bad0bc028c3438e1710b4317da73",
+    "link_pin": "82d87592de7101a5aa0ac4a4c926a4c5ebced906f48508ca4961685905f600a3",
+    "purpose": "billing",
+    "mapping_pin": "b29b3169874e0e5a372c8af6e90874ef360c635d81a443667d8891a5ee01168b",
+    "encounter_ref": "a0ba2d5e-0c06-546f-a870-d2696c3e0da8",
+    "message_id": "8f752137-df46-5cbf-9f57-2b95e1108968",
+    "source_event_id": "86c8b4b9-e6dc-512c-8925-07d4e1f1af97",
+    "delivery_id": "5bb1a37d-8825-5ffb-ab70-40c38c421ce2",
+    "change": {
+      "type": "correction",
+      "targets": [
+        {
+          "kind": "Condition",
+          "ref": "cf870d81-d8cb-5bbb-97fa-b15c2285b727",
+          "version": 2
+        }
+      ],
+      "previous": [
+        {
+          "kind": "Condition",
+          "ref": "cf870d81-d8cb-5bbb-97fa-b15c2285b727",
+          "version": 1
+        }
+      ]
+    }
+  },
+  "receipt": {
+    "route_id": "54d95165-8dd5-569b-b359-ab10fa457983",
+    "delivery_id": "5bb1a37d-8825-5ffb-ab70-40c38c421ce2",
+    "recipient_id": "25370419-b110-5ca9-b113-7c57b8706c5f",
+    "action": "read_corrected_facts",
+    "status": "accepted",
+    "event_sha256": "5a2a04f4daca6568070b985c4f4c653fa7779a581a044cc2424cfe0846bfe78f"
+  }
+}

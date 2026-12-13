@@ -1,0 +1,24 @@
+## 1. Protect the existing pair
+
+- [x] 1.1 Record immutable assembly, code and spec revisions for both upstream peers.
+- [x] 1.2 Check clinical-facts 2.0 and patient-link 1.0 independently against both packaged copies.
+- [x] 1.3 Execute the pinned 45-case interoperability suite on loopback with disposable ledgers.
+
+## 2. Define the exchange
+
+- [x] 2.1 Document Rust service ownership, Frappe administration, isolation and recovery.
+- [x] 2.2 Publish schemas for a trusted route snapshot, notification, facts read and receipt.
+- [x] 2.3 Provide the versioned openChart mapping and three synthetic evidence examples.
+
+## 3. Compare outcomes
+
+- [x] 3.1 Build the offline Rust checker with a locked dependency graph.
+- [x] 3.2 Compare independently authenticated native scenarios and projected evidence.
+- [x] 3.3 Check exact correction lineage, withdrawal, replay, rejected content, mismatched authority and independent link revocation.
+- [x] 3.4 Document the boundary between this reference test and a future running exchange.
+
+## 4. Deferred to a separate implementation change
+
+- [ ] 4.1 Implement authenticated services, durable PostgreSQL replay state and an administration API.
+- [ ] 4.2 Prove behavior through the running Rust server and a separate pilot receiver before any routing decision.
+- [ ] 4.3 Assess OpenEMR read-only capabilities after first-pair parity.
