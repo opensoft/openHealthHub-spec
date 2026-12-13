@@ -12,4 +12,6 @@ Phase 1 defines an exchange contract for synthetic comparisons. The OpenSpec cha
 - [Exact upstream inputs](contracts/upstreams.lock.json)
 - [Phase 1 checklist and follow-up](openspec/changes/define-exchange-baseline/tasks.md)
 
-Validate from this directory with `npx --yes @fission-ai/openspec@1.2.0 validate define-exchange-baseline --strict`. Use the assembly guide to run the comparison. Only synthetic fixtures belong here.
+Use the assembly validation guide for strict OpenSpec validation and the comparison. Only synthetic fixtures belong here.
+
+[Spec Kit feature 001](specs/001-exchange-foundation/spec.md) · [Pending decisions](openspec/changes/define-exchange-baseline/owner-ratification.md)
