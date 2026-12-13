@@ -138,7 +138,6 @@ Any future site trial requires a separate proposal and decision.
 
 ## Open Questions
 
-The owner must resolve [P2-1 through P2-4](proposal.md#decisions-requested)
-against the review revision. Feature planning must specify the lease duration,
+The [owner decision](owner-ratification.md) resolves P2-1 through P2-4. Feature planning must specify the lease duration,
 retry budget, injected failure points and clock controls before coding.
 Real-site trust, retention, recovery targets and rollout remain out of scope.

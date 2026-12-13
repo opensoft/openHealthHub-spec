@@ -1,9 +1,8 @@
 # Phase 2 · Prove the Rust exchange on isolated peers
 
-**Proposed for owner review.** No implementation, site or deployment approval.
+**Ratified for isolated work on 2026-12-13.** See the [owner decision](owner-ratification.md).
 The [Phase 1 decision](../define-exchange-baseline/owner-ratification.md)
-covers only the baseline in [assembly 8adb840](https://github.com/opensoft/openHealthHub/commit/8adb840dea16baa56a76cb0662e7ecbc79c92cff). Record a new decision against this proposal's
-exact revision before starting a feature.
+covers only the baseline in [assembly 8adb840](https://github.com/opensoft/openHealthHub/commit/8adb840dea16baa56a76cb0662e7ecbc79c92cff).
 
 ## Why
 
@@ -47,7 +46,7 @@ a separate Frappe app and disposable peer adapters. The assembly would pin
 reviewed legs after validation. No native contract change, shared key,
 patient data, claim submission, site enrollment or cutover is requested.
 
-## Decisions requested
+## Ratified decisions
 
 | Decision | Proposed boundary |
 | --- | --- |
@@ -57,4 +56,4 @@ patient data, claim submission, site enrollment or cutover is requested.
 | P2-4 · Retention | No stored facts. Destroy test ledgers, keys and backups at teardown with a 24-hour hard limit. Keep redacted test evidence and audit for at most 30 days. |
 
 See the [design](design.md) for trade-offs and [tasks](tasks.md) for the
-test-first handoffs. Approval would permit only this isolated scope.
+test-first handoffs. Approval is limited to this isolated scope.
