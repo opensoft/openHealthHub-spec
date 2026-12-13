@@ -2,7 +2,7 @@
 
 [Assembly](https://github.com/opensoft/openHealthHub) · [Offline checker](https://github.com/opensoft/openHealthHub-code)
 
-Phase 1 defines an exchange contract for synthetic comparisons. The OpenSpec change is a proposal. Passing tests do not ratify a production contract or approve a site change.
+Phase 1 defines an exchange contract for synthetic comparisons. The owner ratified the baseline on 2026-12-13. Runtime requirements remain open for a separate implementation proposal. No site change was approved.
 
 - [Why this change exists](openspec/changes/define-exchange-baseline/proposal.md)
 - [Architecture and recovery](openspec/changes/define-exchange-baseline/design.md)
@@ -12,4 +12,6 @@ Phase 1 defines an exchange contract for synthetic comparisons. The OpenSpec cha
 - [Exact upstream inputs](contracts/upstreams.lock.json)
 - [Phase 1 checklist and follow-up](openspec/changes/define-exchange-baseline/tasks.md)
 
-Validate from this directory with `npx --yes @fission-ai/openspec@1.2.0 validate define-exchange-baseline --strict`. Use the assembly guide to run the comparison. Only synthetic fixtures belong here.
+Use the assembly validation guide for strict OpenSpec validation and the comparison. Only synthetic fixtures belong here.
+
+[Spec Kit feature 001](specs/001-exchange-foundation/spec.md) · [Owner ratification](openspec/changes/define-exchange-baseline/owner-ratification.md)
