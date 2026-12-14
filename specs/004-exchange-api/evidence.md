@@ -17,3 +17,8 @@ At 16:19:37–16:19:52 UTC `python -I code/ci/delivery.py --preflight` passed in
 ## Inherited baseline
 
 16:26:10–16:27:46 UTC, after the gate commit 98de307 and before any new runtime test or implementation. Ran the [inherited commands](../003-durable-delivery/quickstart.md) at merged code ea69e66. All 135 passed (39 Rust, 42 delivery, 1 watchdog, 45 pinned native, 8 comparison). The original 57 are included. The launcher cleanup and three trace mutations passed separately. Private peer objects were streamed to an isolated disposable runner with the unchanged lock. No private repositories were added to an image.
+
+## Failing tests before implementation
+
+- At spec b98d4d5, `python -IB spec/ci/test_trace.py` failed both new mutations. A missing reference and an impossible 004 story passed unchecked. The prior three passed.
+- At code 2f65a2d, after repeating the independent entry preflight, copied tests only onto the unmodified Dockerfile.delivery gate stage. Ran `python3 -I /retention.py` and from /tests `python3 -B -m unittest -v test_exchange test_native` under the isolated launcher. All 12 public-contract and 8 native scenarios failed the explicit missing running service assertion. This initial red run established service absence, not separate behavioral failures. No endpoint, pilot adapter or trace implementation had been added.

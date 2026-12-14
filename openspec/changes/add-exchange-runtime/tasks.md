@@ -31,7 +31,7 @@ Sourcery limitations for 003 only. Merging and starting 004 remain on hold.
 ## 4. Feature 004 · exchange-api
 
 - [x] 4.1 Complete feature gates with the five pinned operations, separate control and pilot ledgers, native adapters and exact expected review transitions.
-- [ ] 4.2 Write failing request and receipt tests for API1, finality and version tests for API2 and real-process parity and isolation tests for API3.
+- [x] 4.2 Write failing request and receipt tests for API1, finality and version tests for API2 and real-process parity and isolation tests for API3.
 - [ ] 4.3 Implement authenticated loopback endpoints, fresh reads and the pilot receiver. Verify no cached or withdrawn data is released and no submitted work changes.
 - [ ] 4.4 Compare final, correction and withdrawal across both paths, including three terminal receipts per path, no pending deliveries and no duplicate effects.
 
