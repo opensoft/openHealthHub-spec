@@ -53,7 +53,7 @@ The final combined exchange run verified private pins before either suite. Also 
 
 ### Limits
 
-One synthetic relationship per disposable service. The 003 ledger tests recovery independently. No restart under a new trust domain can resurrect the pilot. No live acceptance or site configuration. Hosted code tests deliberately exclude the private peer archives. The T016 record below covers the first assembled revision and hosted readback. T017 remains a separate owner decision. No prior feature exception or external-check waiver carries forward.
+One synthetic relationship per disposable service. The 003 ledger tests recovery independently. No restart under a new trust domain can resurrect the pilot. No live acceptance or site configuration. Hosted code tests deliberately exclude the private peer archives. The T016 record below covers the first assembled revision and hosted readback. The owner made a separate T017 decision after hosted review. No prior feature exception or external-check waiver carries forward.
 
 ## T016 · Hosted review and assembly verification · 2026-12-14
 
@@ -65,6 +65,10 @@ The first assembly update advanced both component pins and both tree digests in 
 | [openHealthHub-code #3](https://github.com/opensoft/openHealthHub-code/pull/3) | [`59e6647e2c69bc2627fd93efbf32f25258cdae4c`](https://github.com/opensoft/openHealthHub-code/commit/59e6647e2c69bc2627fd93efbf32f25258cdae4c) | [No findings](https://github.com/opensoft/openHealthHub-code/pull/3#issuecomment-7708526398) | [Rust, delivery and HTTPS](https://github.com/opensoft/openHealthHub-code/actions/runs/49339494966/attempts/1) |
 | [openHealthHub #5](https://github.com/opensoft/openHealthHub/pull/5) | [`ebda075f84a560c7c0f72d3b5c1f171632f3f47b`](https://github.com/opensoft/openHealthHub/commit/ebda075f84a560c7c0f72d3b5c1f171632f3f47b) | [No findings](https://github.com/opensoft/openHealthHub/pull/5#issuecomment-7708508613) | [Private component pins](https://github.com/opensoft/openHealthHub/actions/runs/49339649564/attempts/1) |
 
-The hosted code run used self-contained protocol fixtures. The private native qualification is separate. SonarCloud cancelled analysis on all three original heads. Sourcery skipped private-repository review under the organization's current plan. No exception has been granted for 004.
+The hosted code run used self-contained protocol fixtures. The private native qualification is separate. SonarCloud cancelled analysis on all three original heads. Sourcery skipped private-repository review under the organization's current plan. Both limitations were open at T016.
 
-This record completes T016 for the listed revisions. Recheck the specification and assembly after advancing the spec pin to this evidence. Keep T017 open for a separate owner decision on the final reviewed heads. No QA, deployment, merge or further feature is authorized.
+This record completes T016 for the listed revisions. Recheck the specification and assembly after advancing the spec pin to this evidence. The T017 record below identifies the final reviewed heads.
+
+## T017 · Owner admission · 2026-12-14
+
+Brett Heap [admitted 004](../../openspec/changes/add-exchange-runtime/004-admission.md) on the final reviewed specification, code and assembly revisions. He accepted the SonarCloud and Sourcery limitations for those revisions only. QA and deployment settings remain unchanged. The three PRs stay open and feature 005 remains on hold.

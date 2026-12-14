@@ -35,7 +35,11 @@ Sourcery limitations for 003 only. Merging and starting 004 remain on hold.
 - [x] 4.3 Implement authenticated loopback endpoints, fresh reads and the pilot receiver. Verify no cached or withdrawn data is released and no submitted work changes.
 - [x] 4.4 Compare final, correction and withdrawal across both paths, including three terminal receipts per path, no pending deliveries and no duplicate effects.
 
-The owner directed 004 after all three 003 merges on 2026-12-14 and authorized publication for hosted checks. See the [004 plan](../../../specs/004-exchange-api/plan.md) and [gate, test and review evidence](../../../specs/004-exchange-api/evidence.md). Leave the three PRs unmerged. Admission and further features require separate direction.
+The owner directed 004 after all three 003 merges on 2026-12-14 and authorized publication for hosted checks. See the [004 plan](../../../specs/004-exchange-api/plan.md) and [gate, test and review evidence](../../../specs/004-exchange-api/evidence.md). Leave the three PRs unmerged.
+
+Brett Heap [admitted feature 004 under T017](004-admission.md) on 2026-12-14.
+He accepted the SonarCloud and Sourcery limitations for the reviewed 004
+heads only. Merging and starting 005 remain on hold.
 
 ## 5. Feature 005 · exchange-administration
 
