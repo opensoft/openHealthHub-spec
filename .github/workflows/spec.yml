@@ -21,6 +21,8 @@ jobs:
           node-version: '22'
       - name: Check feature coverage and OpenSpec dependency pin
         run: python3 -I ci/trace.py
+      - name: Reject missing or unknown 003 task mappings
+        run: python3 -IB ci/test_trace.py
       - name: Install exact OpenSpec closure without package scripts
         run: npm ci --prefix ci --ignore-scripts --no-audit --no-fund
       - name: Strict OpenSpec validation

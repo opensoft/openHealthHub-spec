@@ -16,26 +16,26 @@ Paths are assembly relative. T007, T009, T011 and T013 must all fail before any 
 ## User Story 1 (P1)
 **Independent test** Interrupt each commit, restart and race identical and changed submissions.
 - [x] T007 [US1] Fail crash, concurrency, immutable identity and authorized fan-out cases in code/durable-delivery/tests/delivery.rs. [FR-001, FR-002, FR-003, SC-001]
-- [ ] T008 [US1] Persist encrypted intent, recovery sweep, ingestion, destination and outbox transactions in code/durable-delivery/src/. [FR-001, FR-002, FR-003, FR-010, SC-001]
+- [x] T008 [US1] Persist encrypted intent, recovery sweep, ingestion, destination and outbox transactions in code/durable-delivery/src/. [FR-001, FR-002, FR-003, FR-010, SC-001]
 
 ## User Story 2 (P1)
 **Independent test** Advance the clock through lease loss and exhaustion with an unrelated encounter ready.
 - [x] T009 [US2] Fail ordering, missing lineage, stale worker, revoked authority and retry cases in code/durable-delivery/tests/delivery.rs. [FR-004, FR-005, SC-002]
-- [ ] T010 [US2] Implement ordered lanes, time, bounded attempts and current authority fencing in code/durable-delivery/src/. [FR-004, FR-005, SC-002]
+- [x] T010 [US2] Implement ordered lanes, time, bounded attempts and current authority fencing in code/durable-delivery/src/. [FR-004, FR-005, SC-002]
 
 ## User Story 3 (P1)
 **Independent test** Lose a response after receiver commit, recover twice and verify a single effect.
 - [x] T011 [US3] Fail receipt loss, mismatch, absence, outage and regression cases in code/durable-delivery/tests/delivery.rs. [FR-006, FR-007, SC-003]
-- [ ] T012 [US3] Commit inbox effects and reconcile verified receipts in code/durable-delivery/src/. [FR-006, FR-007, SC-003]
+- [x] T012 [US3] Commit inbox effects and reconcile verified receipts in code/durable-delivery/src/. [FR-006, FR-007, SC-003]
 
 ## User Story 4 (P1)
 **Independent test** Restore a stale copy after acceptance, request consumption and revocation. Exercise matched and divergent recovery.
 - [x] T013 [US4] Fail replay, old generation, stale grant, missing evidence and resume checks in code/durable-delivery/tests/delivery.rs. [FR-008, FR-009, SC-004]
-- [ ] T014 [US4] Implement independent recovery fencing, evidence comparison and scoped approval in code/durable-delivery/src/. [FR-008, FR-009, SC-004]
+- [x] T014 [US4] Implement independent recovery fencing, evidence comparison and scoped approval in code/durable-delivery/src/. [FR-008, FR-009, SC-004]
 
 ## Verification
-- [ ] T015 Record the red and green sequence, aggregate results, retention boundaries and remaining limits in spec/specs/003-durable-delivery/evidence.md. [SC-001, SC-002, SC-003, SC-004, SC-005]
-- [ ] T016 Validate the component pins and review the feature against spec/specs/003-durable-delivery/plan.md. [FR-010, SC-005]
+- [x] T015 Record the red and green sequence, aggregate results, retention boundaries and remaining limits in spec/specs/003-durable-delivery/evidence.md. [SC-001, SC-002, SC-003, SC-004, SC-005]
+- [x] T016 Validate the component pins and review the feature against spec/specs/003-durable-delivery/plan.md. [FR-010, SC-005]
 - [ ] T017 Obtain hosted validation and separate feature admission under spec/openspec/changes/add-exchange-runtime/tasks.md before advancing. [SC-005]
 
 ## Dependencies and opportunities to parallelize

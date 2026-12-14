@@ -16,3 +16,20 @@ The project owner directed the start of 003 after the [002 disposition](../../op
 
 - Committed the 18 scenarios first at code `5244f363c74f9adfa9dd4e6d639b442e6cf7501f`. An isolated `cargo test --locked --offline --test delivery --no-run` stopped at E0432 for the missing crate. This is a compilation observation only.
 - At code `881a1393553d47ce8d2d58ff6c43c4ffcf1e6986`, `python -I code/ci/delivery.py` repeated preflight, initialized disposable PostgreSQL 15, authenticated loopback test actors and ran all 18 executable cases. Zero passed. Five DD1, five DD2, four DD3 and four DD4 cases failed at the unimplemented operation boundary. No delivery logic existed at this point. Later assertions behind those boundaries still needed to execute.
+
+## Review and requalification
+
+The first implementation passed 16 of 18. A queued correction was permanently held behind its valid predecessor. The recovery fixture lacked an explicit read grant. The corrected fixture also checks that receipt-only authority cannot consume a read.
+
+Local review covered persistence, concurrency, authority, contract mapping, cleanup, performance, traceability and reproducibility. Added negative cases before corrections. Runs progressed from 18/27 to 18/30 and 18/32 at code `bb04cd48bb73b34b62281d1bbbbaf6ad5b4832a5`. The latter reproduced partial multi-recipient intake, a conflicting source before its first sweep, incomplete fan-out holds, modified event content, transferable leases, disputed ancestry, clock jumps, resumed grants crossing a link change or loss of evidence, incorrect pending-chain recovery and orphaned receipt evidence. A follow-up 29/32 exposed mismatched approval keys. The final rerun passed all 32.
+
+- [Code aa928f5](https://github.com/opensoft/openHealthHub-code/commit/aa928f574510af3b24f8fe5994a8d3c1ca7b5621) passed `python -I code/ci/delivery.py` with independent preflight, locked builds, formatting and Clippy with warnings denied. All 32 PostgreSQL cases ran, with none ignored.
+- `python -I code/ci/validate.py` also passed the 39 inherited Rust cases after extending the shared authority to revalidate a group under the same run lock. The original 53 private peer cases and watchdog passed at entry. The checker, original contracts and comparison inputs stayed unchanged.
+- The simulated Docker disconnect and the three specification trace mutations failed before their fixes and passed afterward. Run `python -IB code/ci/test_delivery.py` and `python -IB spec/ci/test_trace.py`. The latter covers a lost mapping, an unknown reference and an invalid story.
+- Traceability covers 10 functional requirements, five success criteria, 17 tasks and four stories for 003. Run [the quickstart](quickstart.md) for strict OpenSpec, assembly checks and the earlier feature suites.
+
+## Limits and admission
+
+The tests use real local PostgreSQL transactions, regenerated loopback credentials and isolated synthetic actors. Interruptions are injected immediately before commit or after commit before returning. A fresh sender recovers journaled intents within the same disposable controller. Restore replaces the encrypted logical hub snapshot while the peers, independent witness and key custody remain outside it. Destruction of the controller retires the run. This does not establish recovery after loss of the entire cluster or key custody.
+
+No site credentials, clinical facts, native API parity, production retention or QA deployment are involved. Clock probes use disposable canaries. No runtime audit exports are retained. The full ADM3 exercise remains separate. Review hosted results at the three PR heads. Admission and any exception require their own decisions. Do not advance to 004 or merge.
