@@ -1,0 +1,9 @@
+# Decisions and clarification · 2026-12-14
+
+The [owner decisions](../../openspec/changes/add-exchange-runtime/owner-ratification.md) resolve scope, distinct approval, recovery and retention. The clarification scan found no new owner-level ambiguity. Credentials are disposable, UI error states are redacted and test-only, scale is two routes in two tenants. No site performance, UI deployment or localization claim.
+
+1. A single request loop would delay pause behind the [004 read](../004-exchange-api/contracts/exchange.md). Use a second authenticated control listener and a monotonic revision fence on data work. A restored UI has no role in authorization.
+2. One pre-provisioned binding per process allows either participant to withhold its own grant. Restrict drafts to the trusted binding. Callers can review the digest and revision, never replace participants or native contracts. Require fresh grants on redraft. Pause invalidates old approvals and work in flight.
+3. The [003 ledger](../003-durable-delivery/contracts/delivery.md) owns leases, unknown outcomes, proof and ordering. Request a claim on existing work only. A held, possibly committed, conflicting or terminal item is ineligible. No arbitrary enqueue or audit replay.
+4. Use a per-request, user-bound transport supplied by the trusted harness to the Frappe adapter. Never store the key, forward browser identity claims or grant database permissions. Test the method with synthetic request context and the real Rust service. This does not qualify a live bench.
+5. Reuse 003 sealed rows and encrypted snapshots. Keep run keys in process memory. Keep audit volatile and bounded. No persistent export is necessary. The independent 300-second container deadline is shorter than both absolute ceilings. Exercise the longer bounds with injected ages and no management clock command.

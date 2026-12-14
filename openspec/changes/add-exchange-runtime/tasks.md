@@ -2,7 +2,7 @@
 
 - [x] 1.1 Record the owner's P2-1, P2-2, P2-3 and P2-4 decisions, conditions, date and exact revision. Stop on unresolved choices or scope changes.
 - [x] 1.2 Verify both assembly pins, the upstream lock and the original 57 checks. Record isolated test boundaries and preserve direct delivery. Before the first run, verify egress restrictions, disposable trust and ADM3 expiry controls with a clock test. [Owner exception for 002 only, 2026-12-13](002-gate-1.2-exception.md) covers the missed first-run timing.
-- [ ] 1.3 For each feature below, select its named directory under spec/specs in a separate assembly worktree. Check the constitution before and after design. Specify, clarify, plan, map tasks and run read-only Spec Kit analysis before coding. Resolve conflicts first.
+- [x] 1.3 For each feature below, select its named directory under spec/specs in a separate assembly worktree. Check the constitution before and after design. Specify, clarify, plan, map tasks and run read-only Spec Kit analysis before coding. Resolve conflicts first.
 - [ ] 1.4 Require recorded failing acceptance tests before implementation, then passing results, local review, hosted checks and separate admission for each feature before the next begins.
 
 ## 2. Feature 002 · route-authorization
@@ -43,10 +43,12 @@ heads only. Merging and starting 005 remain on hold.
 
 ## 5. Feature 005 · exchange-administration
 
-- [ ] 5.1 Complete feature gates with an actor permission matrix, management contracts, redaction allowlist and expiry controls.
+- [x] 5.1 Complete feature gates with an actor permission matrix, management contracts, redaction allowlist and expiry controls.
 - [ ] 5.2 Write failing independent approval and revision tests for ADM1, outage and least-privilege tests for ADM2 and purge and audit tests for ADM3.
 - [ ] 5.3 Implement the Rust controls and minimal Frappe client. Test two tenants, operator pause during a Frappe outage and refusal of unauthorized resume or retry.
 - [ ] 5.4 Verify teardown, abandoned-run cleanup, backup expiry and 30-day audit deletion with controlled clocks.
+
+The owner directed 005 after all three 004 merges on 2026-12-14. See the [plan](../../../specs/005-exchange-administration/plan.md), [read-only analysis](../../../specs/005-exchange-administration/analysis.md) and [entry and qualification record](../../../specs/005-exchange-administration/evidence.md). Publication for hosted checks is authorized. Keep QA unchanged and leave all three PRs unmerged.
 
 ## 6. Evidence and disposition
 
