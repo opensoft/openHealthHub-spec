@@ -11,26 +11,26 @@ Paths are assembly relative. T007, T009, T011 and T013 must all fail before any 
 ## Foundation
 - [x] T004 Prove egress denial, disposable trust, clock expiry, teardown and abandoned-run cleanup with code/ci/delivery.py before any suite. [FR-010, SC-005]
 - [x] T005 Rerun all inherited tests and record gate order in spec/specs/003-durable-delivery/evidence.md. [FR-010, SC-005]
-- [ ] T006 Prepare the isolated PostgreSQL and Rust acceptance fixture under code/durable-delivery/tests/ without delivery behavior. [FR-010, SC-005]
+- [x] T006 Prepare the isolated PostgreSQL and Rust acceptance fixture under code/durable-delivery/tests/ without delivery behavior. [FR-010, SC-005]
 
 ## User Story 1 (P1)
 **Independent test** Interrupt each commit, restart and race identical and changed submissions.
-- [ ] T007 [US1] Fail crash, concurrency, immutable identity and authorized fan-out cases in code/durable-delivery/tests/delivery.rs. [FR-001, FR-002, FR-003, SC-001]
+- [x] T007 [US1] Fail crash, concurrency, immutable identity and authorized fan-out cases in code/durable-delivery/tests/delivery.rs. [FR-001, FR-002, FR-003, SC-001]
 - [ ] T008 [US1] Persist encrypted intent, recovery sweep, ingestion, destination and outbox transactions in code/durable-delivery/src/. [FR-001, FR-002, FR-003, FR-010, SC-001]
 
 ## User Story 2 (P1)
 **Independent test** Advance the clock through lease loss and exhaustion with an unrelated encounter ready.
-- [ ] T009 [US2] Fail ordering, missing lineage, stale worker, revoked authority and retry cases in code/durable-delivery/tests/delivery.rs. [FR-004, FR-005, SC-002]
+- [x] T009 [US2] Fail ordering, missing lineage, stale worker, revoked authority and retry cases in code/durable-delivery/tests/delivery.rs. [FR-004, FR-005, SC-002]
 - [ ] T010 [US2] Implement ordered lanes, time, bounded attempts and current authority fencing in code/durable-delivery/src/. [FR-004, FR-005, SC-002]
 
 ## User Story 3 (P1)
 **Independent test** Lose a response after receiver commit, recover twice and verify a single effect.
-- [ ] T011 [US3] Fail receipt loss, mismatch, absence, outage and regression cases in code/durable-delivery/tests/delivery.rs. [FR-006, FR-007, SC-003]
+- [x] T011 [US3] Fail receipt loss, mismatch, absence, outage and regression cases in code/durable-delivery/tests/delivery.rs. [FR-006, FR-007, SC-003]
 - [ ] T012 [US3] Commit inbox effects and reconcile verified receipts in code/durable-delivery/src/. [FR-006, FR-007, SC-003]
 
 ## User Story 4 (P1)
 **Independent test** Restore a stale copy after acceptance, request consumption and revocation. Exercise matched and divergent recovery.
-- [ ] T013 [US4] Fail replay, old generation, stale grant, missing evidence and resume checks in code/durable-delivery/tests/delivery.rs. [FR-008, FR-009, SC-004]
+- [x] T013 [US4] Fail replay, old generation, stale grant, missing evidence and resume checks in code/durable-delivery/tests/delivery.rs. [FR-008, FR-009, SC-004]
 - [ ] T014 [US4] Implement independent recovery fencing, evidence comparison and scoped approval in code/durable-delivery/src/. [FR-008, FR-009, SC-004]
 
 ## Verification

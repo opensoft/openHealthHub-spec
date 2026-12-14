@@ -18,7 +18,7 @@ The owner kept merges and the start of 003 on hold.
 ## 3. Feature 003 · durable-delivery
 
 - [x] 3.1 Complete feature gates with transaction boundaries, numeric lease and retry limits, independent recovery generation and controlled clocks.
-- [ ] 3.2 Write failing concurrent commit and crash tests for DD1, ordering and stale lease tests for DD2, lost receipt tests for DD3 and stale backup tests for DD4.
+- [x] 3.2 Write failing concurrent commit and crash tests for DD1, ordering and stale lease tests for DD2, lost receipt tests for DD3 and stale backup tests for DD4.
 - [ ] 3.3 Implement source recovery, PostgreSQL ingestion and bounded workers. Prove one original delivery per binding through retries.
 - [ ] 3.4 Implement receiver inbox and reconciliation. Restore a deliberately stale backup and prove both matched recovery and blocked divergence.
 
