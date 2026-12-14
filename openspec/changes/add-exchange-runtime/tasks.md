@@ -44,7 +44,7 @@ heads only. Merging and starting 005 remain on hold.
 ## 5. Feature 005 · exchange-administration
 
 - [x] 5.1 Complete feature gates with an actor permission matrix, management contracts, redaction allowlist and expiry controls.
-- [ ] 5.2 Write failing independent approval and revision tests for ADM1, outage and least-privilege tests for ADM2 and purge and audit tests for ADM3.
+- [x] 5.2 Write failing independent approval and revision tests for ADM1, outage and least-privilege tests for ADM2 and purge and audit tests for ADM3.
 - [ ] 5.3 Implement the Rust controls and minimal Frappe client. Test two tenants, operator pause during a Frappe outage and refusal of unauthorized resume or retry.
 - [ ] 5.4 Verify teardown, abandoned-run cleanup, backup expiry and 30-day audit deletion with controlled clocks.
 

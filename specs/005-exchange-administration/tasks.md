@@ -16,7 +16,7 @@
 
 **Independent test** Competing approvals on one disabled route with two participant identities.
 
-- [ ] T005 [US1] Demonstrate failing scoped publication and independent approval tests in code/tests/test_administration.py [FR-001, FR-002, FR-003, SC-001]
+- [x] T005 [US1] Demonstrate failing scoped publication and independent approval tests in code/tests/test_administration.py [FR-001, FR-002, FR-003, SC-001]
 - [ ] T006 [US1] Implement versioned mutual TLS management and revision transitions in code/durable-delivery/src/bin/exchange/control.rs [FR-001, FR-002, FR-003, SC-001]
 - [ ] T007 [US1] Add the minimal session-bound client under code/exchange_admin/ and verify it against Rust in code/tests/test_administration.py [FR-001, FR-006, SC-001]
 
@@ -24,21 +24,21 @@
 
 **Independent test** Pause directly during a late read and recover only eligible queued work.
 
-- [ ] T008 [US2] Demonstrate failing outage, retry, revocation and cross-tenant cases in code/tests/test_administration.py [FR-004, FR-005, SC-002]
+- [x] T008 [US2] Demonstrate failing outage, retry, revocation and cross-tenant cases in code/tests/test_administration.py [FR-004, FR-005, SC-002]
 - [ ] T009 [US2] Enforce pause, revision fences and bounded original delivery retry in code/durable-delivery/src/bin/exchange/main.rs [FR-004, FR-005, SC-002]
 
 ## User Story 3 (P1)
 
 **Independent test** Attempt a forbidden write and inspect the resulting scoped trail and a restore outcome.
 
-- [ ] T010 [US3] Demonstrate failing audit, redaction and forbidden operation cases in code/tests/test_administration.py and code/durable-delivery/tests/delivery.rs [FR-006, FR-007, FR-008, SC-003]
+- [x] T010 [US3] Demonstrate failing audit, redaction and forbidden operation cases in code/tests/test_administration.py and code/durable-delivery/tests/delivery.rs [FR-006, FR-007, FR-008, SC-003]
 - [ ] T011 [US3] Implement scoped atomic decision logging and recovery outcomes under code/durable-delivery/src/ [FR-006, FR-007, FR-008, SC-003]
 
 ## User Story 4 (P1)
 
 **Independent test** Destroy a fresh and an abandoned run, then reject its old authority.
 
-- [ ] T012 [US4] Demonstrate failing expiry and replay checks in code/tests/test_administration.py [FR-009, FR-010, SC-004]
+- [x] T012 [US4] Demonstrate failing expiry and replay checks in code/tests/test_administration.py [FR-009, FR-010, SC-004]
 - [ ] T013 [US4] Enforce irreversible expiry and verify encrypted snapshots with code/ci/retention.py and code/durable-delivery/tests/delivery.rs [FR-009, FR-010, SC-004]
 
 ## Verification

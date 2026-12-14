@@ -21,3 +21,7 @@ From 22:15:15 to 22:15:42 UTC on December 14, 2026, `git ls-remote` agreed on al
 ## Baseline
 
 Before changing the runtime or tests the 165 inherited cases passed. The isolated watchdog, private peer and comparison checks were 1 + 45 + 8. Locked Rust checks were 4 + 31 + 4. PostgreSQL delivery passed 42. The combined 004 protocol and native comparison passed 19 + 11, ending at 22:18:53 UTC. The two launcher checks passed separately.
+
+## Red checkpoints
+
+[Code 9c0f5e7](https://github.com/opensoft/openHealthHub-code/commit/9c0f5e7891124de32ffa28115578264949086138) contains the new tests and fixture changes only. `python -IB code/ci/exchange.py` passed all 19 earlier protocol cases and failed all 16 administration cases. The pilot started enabled, had no management operations, client or irreversible custody interface. Several scenarios stopped at their first missing draft prerequisite. In the locked Docker build stage, `cargo test --no-run --offline --locked --test delivery` failed E0599 for missing Ledger::recovery_audit. [Spec c2e2846](https://github.com/opensoft/openHealthHub-spec/commit/c2e284629688163550e6b6f4bc30b2de67230a61) failed the two new mutations under `python -IB spec/ci/test_trace.py` because 005 was absent from the checker. These failures preceded implementation.
