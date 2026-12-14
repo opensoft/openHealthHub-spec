@@ -45,6 +45,12 @@ Local review covered persistence, concurrency, authority, contract mapping, clea
 - [The correction](https://github.com/opensoft/openHealthHub-code/commit/131569696a5643b19d99e9f245e1fc152b8b6ec7) checks all destinations against available source evidence before creating any new intent. For direct intake, publisher authorization covers both the journal and the queue in one transaction. Restore still requires agreement with the independent witness and approvals remain per route.
 - The isolated PostgreSQL rerun passed 40 of 40, including the original 32. Formatting, Clippy and the independent preflight passed. T017 remains on hold.
 
+### Retry authority
+
+[Review on 1315696](https://github.com/opensoft/openHealthHub-code/pull/2#discussion_r4914707325) identified a DD2 race between the operator check and release of a retry lease. The [regression](https://github.com/opensoft/openHealthHub-code/commit/3c7f2c0b099356d65f0f6c84d15f1578e1eb028c) holds the witness write in disposable PostgreSQL, waits for the blocked transaction and revokes just the operator. The original implementation issued the lease with the operator revoked. The other 40 cases passed.
+
+The [fix](https://github.com/opensoft/openHealthHub-code/commit/6d3e670fb0476974b46fa86234866e4bbe23503f) revalidates the operator and worker together at commit. The isolated rerun passed 41 of 41 cases. The second and third attempts both roll back to the retry queue on revocation. A current operator can then authorize the same attempt without losing a token.
+
 ## Limits and admission
 
 The tests use real local PostgreSQL transactions, regenerated loopback credentials and isolated synthetic actors. Interruptions are injected immediately before commit or after commit before returning. A fresh sender recovers journaled intents within the same disposable controller. Restore replaces the encrypted logical hub snapshot while the peers, independent witness and key custody remain outside it. Destruction of the controller retires the run. This does not establish recovery after loss of the entire cluster or key custody.
