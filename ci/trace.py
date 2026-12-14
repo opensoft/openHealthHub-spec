@@ -7,6 +7,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 FEATURE = ROOT / "specs/002-route-authorization"
+GATE_EXCEPTION = ROOT / "openspec/changes/add-exchange-runtime/002-gate-1.2-exception.md"
 # opensoft/openxFactory 0d09ba75110c7cb69ff273926ea4de66b6beb5e0
 # contracts/openspec-cli-pin.yaml, lockfile_integrity (OpenSpec 1.12.0)
 PIN = "aw5lIN45tQq2WZlltd+NtSaxP9Vg3TrFGP3reqI+3bDoE0YZjW+dPIVgdxQLE+Yn0nqwEequaC3+6ff5nkCORA=="
@@ -30,10 +31,14 @@ def check_trace():
         doc = FEATURE / (name + ".md")
         content = doc.read_text(encoding="utf-8")
         require(content.strip(), f"empty {name}")
+        local_links = set()
         for url in re.findall(r"\]\(([^)]+)\)", content):
             if not url.startswith(("https://", "#")):
                 target = (doc.parent / url.split("#")[0]).resolve()
                 require(target.is_relative_to(ROOT) and target.is_file(), f"broken link in {name}")
+                local_links.add(target)
+        if name in ("analysis", "evidence"):
+            require(GATE_EXCEPTION in local_links, f"missing gate 1.2 exception link in {name}")
     spec = (FEATURE / "spec.md").read_text(encoding="utf-8")
     tasks = (FEATURE / "tasks.md").read_text(encoding="utf-8")
     ids = re.findall(r"^- \*\*((?:FR|SC)-\d+)\*\*", spec, re.M)

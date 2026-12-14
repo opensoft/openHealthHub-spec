@@ -25,10 +25,15 @@ the proof. Separate review and hosted checks are due before advancement.
 
 The read-only follow-up selected the existing 002 package and checked it
 against the same constitution and RA1–RA3. The original 13 tasks mapped all
-11 requirements and success criteria. The original completion of OpenSpec
-1.2 conflicted with the limits of the preflight evidence. The plan also
-named the wrong rustls provider. The gate is open and the plan records
-AWS-LC for TLS and ring for test key generation.
+11 requirements and success criteria. The corrected plan names AWS-LC for
+TLS and ring for test key generation.
+
+The [review correction in 638d25e](https://github.com/opensoft/openHealthHub-spec/blob/638d25e30645d2e8d5b143cfcdb3797d55b4133f/specs/002-route-authorization/analysis.md)
+reopened gate 1.2 because the first run lacked independent pre-run evidence
+of blocked egress and enforced expiry. On 2026-12-13 the owner approved
+a [one-time exception for 002](../../openspec/changes/add-exchange-runtime/002-gate-1.2-exception.md)
+for the missed verification timing. The historical gap remains documented.
+All future entry gates and ADM3 obligations still apply. T013 remains on hold.
 
 T014–T017 add verification under the same scope. All 17 tasks map to one or
 more of the 11 identifiers. There is no new capability, conflicting role
