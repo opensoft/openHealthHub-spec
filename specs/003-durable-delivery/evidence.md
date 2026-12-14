@@ -51,6 +51,12 @@ Local review covered persistence, concurrency, authority, contract mapping, clea
 
 The [fix](https://github.com/opensoft/openHealthHub-code/commit/6d3e670fb0476974b46fa86234866e4bbe23503f) revalidates the operator and worker together at commit. The isolated rerun passed 41 of 41 cases. The second and third attempts both roll back to the retry queue on revocation. A current operator can then authorize the same attempt without losing a token.
 
+### Resume approval
+
+[Review on 6d3e670](https://github.com/opensoft/openHealthHub-code/pull/2#discussion_r4914878896) found a DD4 race while resume waits for a locked hub row. The [regression](https://github.com/opensoft/openHealthHub-code/commit/a382dd79be3a7f6a4fa5b1b1a91b4fe0f20ff026) revoked the publisher and the designated approver separately during that wait. The former correctly blocked resume. The latter allowed approval, giving one failure in 42 cases.
+
+The [correction](https://github.com/opensoft/openHealthHub-code/commit/b366a12f7af4bfda82b3be2dbf12525f590f81d6) verifies both identities in the same trust domain and publishes scoped approval under its release lock. The isolated run passed all 42 cases. Revoking either identity during the wait prevents approval and leaves the queued work paused. T017 remains on hold.
+
 ## Limits and admission
 
 The tests use real local PostgreSQL transactions, regenerated loopback credentials and isolated synthetic actors. Interruptions are injected immediately before commit or after commit before returning. A fresh sender recovers journaled intents within the same disposable controller. Restore replaces the encrypted logical hub snapshot while the peers, independent witness and key custody remain outside it. Destruction of the controller retires the run. This does not establish recovery after loss of the entire cluster or key custody.
