@@ -11,12 +11,12 @@ TASKS = TRACE.parents[1] / "specs/003-durable-delivery/tasks.md"
 
 
 class Trace(unittest.TestCase):
-    def check(self, old, new):
+    def check(self, old, new, target=TASKS):
         read = Path.read_text
 
         def changed(path, *args, **kwargs):
             text = read(path, *args, **kwargs)
-            if path == TASKS:
+            if path == target:
                 self.assertIn(old, text)
                 return text.replace(old, new, 1)
             return text
@@ -24,6 +24,14 @@ class Trace(unittest.TestCase):
         with patch.object(Path, "read_text", changed), redirect_stdout(StringIO()):
             with self.assertRaises(SystemExit):
                 runpy.run_path(str(TRACE), run_name="__main__")
+
+    def test_exchange_unmapped(self):
+        self.check("[FR-005, FR-006, SC-003]", "",
+                   TRACE.parents[1] / "specs/004-exchange-api/tasks.md")
+
+    def test_exchange_story(self):
+        self.check("T010 [US3]", "T010 [US5]",
+                   TRACE.parents[1] / "specs/004-exchange-api/tasks.md")
 
     def test_unmapped_task(self):
         self.check("[FR-001, FR-002, FR-003, SC-001]", "")

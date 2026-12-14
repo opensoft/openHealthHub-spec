@@ -11,7 +11,7 @@
 
 - [x] T003 Prove isolation, fresh trust and clock expiry with code/ci/delivery.py before testing and record in spec/specs/004-exchange-api/evidence.md [FR-010, SC-005]
 - [x] T004 Record read-only consistency and coverage results separately in spec/specs/004-exchange-api/analysis.md [FR-010, SC-005]
-- [ ] T005 Reproduce all 135 inherited checks and record in spec/specs/004-exchange-api/evidence.md [FR-010, SC-005]
+- [x] T005 Reproduce all 135 inherited checks and record in spec/specs/004-exchange-api/evidence.md [FR-010, SC-005]
 
 ## User Story 1 (P1)
 
