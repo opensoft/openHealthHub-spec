@@ -1,6 +1,6 @@
 # Feature Specification: Durable Delivery
 
-**Feature Branch** `003-durable-delivery` · **Created** 2026-12-14 · **Status** Selected for delivery
+**Feature Branch** `003-durable-delivery` · **Created** 2026-12-14 · **Status** [Admitted under T017](../../openspec/changes/add-exchange-runtime/003-admission.md) · Merge on hold
 
 **Input** Start Phase 2 feature 003 from the verified mains. Prove the entry gates before tests and record failures before implementation. Keep QA unchanged and leave the work unmerged.
 

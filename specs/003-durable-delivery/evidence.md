@@ -35,7 +35,7 @@ Local review covered persistence, concurrency, authority, contract mapping, clea
 - Verified the assembly pins, locked upstream revisions and schemas, then repeated the isolation, expiry and fresh trust preflight before regression testing.
 - [Tests only](https://github.com/opensoft/openHealthHub-code/commit/9a277c2458a9248225f1e722a6b3ec6bb70ab8bd) ran against the reviewed implementation. Three of 36 cases failed with `Conflict` at comparison. They covered the interrupted first send, a second destination alongside a prior acceptance, and a chain of unsent revisions. The guard against gaps, contradictory records and orphan receipts passed.
 - [Recovery correction](https://github.com/opensoft/openHealthHub-code/commit/9bbf45178b09f4e5f9110fd91338c43fdfef5766) records intake progress in the independent witness and reconstructs verified unsent work inside the paused comparison transaction. The original IDs survive repeated comparison. Approval remains scoped to the current route and generation. A conflict rolls back reconstruction.
-- `python -I code/ci/delivery.py` passed all 36 PostgreSQL cases with no skips. The 39 inherited Rust tests, launcher regression and three trace mutations also passed. This record leaves T017 open.
+- `python -I code/ci/delivery.py` passed all 36 PostgreSQL cases with no skips. The 39 inherited Rust tests, launcher regression and three trace mutations also passed. T017 was open at this point.
 
 ### Direct intake
 
@@ -43,7 +43,7 @@ Local review covered persistence, concurrency, authority, contract mapping, clea
 
 - A builder connection timeout stopped the first attempt before test execution. The [test-only revision](https://github.com/opensoft/openHealthHub-code/commit/121dc74f5ba47c9b9a4fd753c6476c5e7183cbbb) then ran 40 cases. All four new cases failed. A lost response after direct intake and a batch with one prior intent both failed comparison. Intake accepted an unavailable source and a conflicting event.
 - [The correction](https://github.com/opensoft/openHealthHub-code/commit/131569696a5643b19d99e9f245e1fc152b8b6ec7) checks all destinations against available source evidence before creating any new intent. For direct intake, publisher authorization covers both the journal and the queue in one transaction. Restore still requires agreement with the independent witness and approvals remain per route.
-- The isolated PostgreSQL rerun passed 40 of 40, including the original 32. Formatting, Clippy and the independent preflight passed. T017 remains on hold.
+- The isolated PostgreSQL rerun passed 40 of 40, including the original 32. Formatting, Clippy and the independent preflight passed. The owner had not yet admitted 003.
 
 ### Retry authority
 
@@ -55,10 +55,16 @@ The [fix](https://github.com/opensoft/openHealthHub-code/commit/6d3e670fb0476974
 
 [Review on 6d3e670](https://github.com/opensoft/openHealthHub-code/pull/2#discussion_r4914878896) found a DD4 race while resume waits for a locked hub row. The [regression](https://github.com/opensoft/openHealthHub-code/commit/a382dd79be3a7f6a4fa5b1b1a91b4fe0f20ff026) revoked the publisher and the designated approver separately during that wait. The former correctly blocked resume. The latter allowed approval, giving one failure in 42 cases.
 
-The [correction](https://github.com/opensoft/openHealthHub-code/commit/b366a12f7af4bfda82b3be2dbf12525f590f81d6) verifies both identities in the same trust domain and publishes scoped approval under its release lock. The isolated run passed all 42 cases. Revoking either identity during the wait prevents approval and leaves the queued work paused. T017 remains on hold.
+The [correction](https://github.com/opensoft/openHealthHub-code/commit/b366a12f7af4bfda82b3be2dbf12525f590f81d6) verifies both identities in the same trust domain and publishes scoped approval under its release lock. The isolated run passed all 42 cases. Revoking either identity during the wait prevents approval and leaves the queued work paused. T017 remained on hold during review.
 
 ## Limits and admission
 
 The tests use real local PostgreSQL transactions, regenerated loopback credentials and isolated synthetic actors. Interruptions are injected immediately before commit or after commit before returning. A fresh sender recovers journaled intents within the same disposable controller. Restore replaces the encrypted logical hub snapshot while the peers, independent witness and key custody remain outside it. Destruction of the controller retires the run. This does not establish recovery after loss of the entire cluster or key custody.
 
-No site credentials, clinical facts, native API parity, production retention or QA deployment are involved. Clock probes use disposable canaries. No runtime audit exports are retained. The full ADM3 exercise remains separate. Review hosted results at the three PR heads. Admission and any exception require their own decisions. Do not advance to 004 or merge.
+No site credentials, clinical facts, native API parity, production retention or QA deployment are involved. Clock probes use disposable canaries. No runtime audit exports are retained. The full ADM3 exercise remains separate. The [T017 decision](../../openspec/changes/add-exchange-runtime/003-admission.md) records the reviewed heads, checks and accepted limitations.
+
+## Integrated verification
+
+On 2026-12-14, all 135 local acceptance cases passed. The 93 inherited cases comprise 39 Rust cases, 45 upstream tests, eight comparison tests and the isolated watchdog case. The 42 delivery cases include the original 32 and ten regressions added during hosted review. The launcher cleanup and three specification trace tests also passed. The [quickstart](quickstart.md) gives the commands and isolation requirements.
+
+Hosted validation verified both private pins, strict OpenSpec and traceability, isolation, Rust and PostgreSQL delivery. The 53 private peer cases ran locally. The four code findings above were resolved and all three final reviews were clean. Brett Heap admitted 003 on the reviewed heads and accepted the cancelled SonarCloud analyses and skipped Sourcery reviews for this feature only. Leave the PRs open, keep QA unchanged and do not start 004.

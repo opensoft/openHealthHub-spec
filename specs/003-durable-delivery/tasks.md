@@ -36,7 +36,7 @@ Paths are assembly relative. T007, T009, T011 and T013 must all fail before any 
 ## Verification
 - [x] T015 Record the red and green sequence, aggregate results, retention boundaries and remaining limits in spec/specs/003-durable-delivery/evidence.md. [SC-001, SC-002, SC-003, SC-004, SC-005]
 - [x] T016 Validate the component pins and review the feature against spec/specs/003-durable-delivery/plan.md. [FR-010, SC-005]
-- [ ] T017 Obtain hosted validation and separate feature admission under spec/openspec/changes/add-exchange-runtime/tasks.md before advancing. [SC-005]
+- [x] T017 Obtain hosted validation and separate feature admission under spec/openspec/changes/add-exchange-runtime/tasks.md before advancing. [Owner admission on 2026-12-14](../../openspec/changes/add-exchange-runtime/003-admission.md). [SC-005]
 
 ## Dependencies and opportunities to parallelize
 

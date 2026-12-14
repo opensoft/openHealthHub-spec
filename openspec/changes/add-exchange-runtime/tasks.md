@@ -24,6 +24,10 @@ The owner kept merges and the start of 003 on hold.
 
 [003 plan](../../../specs/003-durable-delivery/plan.md) and [entry and test evidence](../../../specs/003-durable-delivery/evidence.md). The owner directed the start of 003 on 2026-12-14 after the 002 merges. Keep QA unchanged and leave 003 unmerged.
 
+Brett Heap [admitted feature 003 under T017](003-admission.md) on 2026-12-14.
+The decision covers the reviewed heads and accepts the SonarCloud and
+Sourcery limitations for 003 only. Merging and starting 004 remain on hold.
+
 ## 4. Feature 004 · exchange-api
 
 - [ ] 4.1 Complete feature gates with the five pinned operations, separate control and pilot ledgers, native adapters and exact expected review transitions.
