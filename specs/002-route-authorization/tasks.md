@@ -40,6 +40,13 @@ All paths are relative to the assembly.
 - [x] T012 Record isolated results, 57 regression outcomes and scope limits in `spec/specs/002-route-authorization/evidence.md`. [SC-001, SC-002, SC-003, SC-004]
 - [ ] T013 Obtain separate review, hosted checks and admission before advancing the feature in `spec/openspec/changes/add-exchange-runtime/tasks.md`. [SC-004]
 
+## Review corrections before T013
+
+- [x] T014 Exercise blocked egress, isolated trust and abandoned process cleanup before running synthetic cases in `code/route-authorization/isolated.py` and the hosted path `code/ci/validate.py`. [FR-007, SC-004]
+- [x] T015 Add failing regressions for rebinding, historical permit reuse, grant changes, duplicate identities, shared retirement and fragmented TLS in `code/route-authorization/tests/`. [FR-001, FR-002, FR-003, FR-004, FR-005, FR-006, SC-001, SC-002, SC-003]
+- [x] T016 Correct the authority and transport under `code/route-authorization/src/`, rerun all checks and record aggregate evidence. [FR-001, FR-002, FR-003, FR-004, FR-005, FR-006, FR-007, SC-001, SC-002, SC-003, SC-004]
+- [x] T017 Add hosted PR checks in `code/.github/workflows/` and `spec/.github/workflows/`. Keep admission separate. [SC-004]
+
 ## Dependencies and opportunities to parallelize
 
 T001–T005 precede the role checks. Capture all story failures before implementing

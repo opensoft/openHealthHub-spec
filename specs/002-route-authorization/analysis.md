@@ -20,3 +20,19 @@ constitution conflicts. Coverage was 11/11. The constitution checks in the
 Proceed to the isolated preflight and failing tests. Real grant providers,
 signed native adapter ingress, durable state and administration remain outside
 the proof. Separate review and hosted checks are due before advancement.
+
+## Review correction analysis
+
+The read-only follow-up selected the existing 002 package and checked it
+against the same constitution and RA1–RA3. The original 13 tasks mapped all
+11 requirements and success criteria. The original completion of OpenSpec
+1.2 conflicted with the limits of the preflight evidence. The plan also
+named the wrong rustls provider. The gate is open and the plan records
+AWS-LC for TLS and ring for test key generation.
+
+T014–T017 add verification under the same scope. All 17 tasks map to one or
+more of the 11 identifiers. There is no new capability, conflicting role
+assignment or unmapped story. Check publication, withdrawal, message,
+delivery and link IDs separately. Rebuilding a verifier cannot supersede a
+pause. Keep the original first-run gap, later storage and deletion checks,
+hosted review and T013 distinct from the [rerun evidence](evidence.md).

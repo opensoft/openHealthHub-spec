@@ -10,10 +10,13 @@ production policy writer or clinical action is part of 002.
 
 ## Technical Context
 
-Rust 2021, rustls with ring, SHA-256, serde and generated test certificates.
-Use memory only, two or more synthetic routes and controlled time. Native
-Windows Cargo tests, loopback mutual TLS and no external runtime dependencies.
-No throughput target. Limit runs to five minutes. See [research](research.md),
+Rust 2021, rustls with AWS-LC, rcgen with ring, SHA-256, serde and generated test certificates.
+Use memory only, two or more synthetic routes and controlled time. Build
+locked binaries before executing them on Linux. Run the isolated suite with
+loopback mutual TLS, a clean environment, read-only binaries and no external
+network. An independent supervisor limits the suite to five minutes. Verify
+abandoned-run teardown and the network boundary before service grants.
+No throughput target. See [research](research.md),
 [model](data-model.md), [contract](contracts/authority.md) and [reproduction](quickstart.md).
 
 ## Constitution Check

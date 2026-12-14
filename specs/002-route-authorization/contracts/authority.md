@@ -15,6 +15,13 @@ evidence independently. Never deserialize caller-supplied policy or grants.
 | Facts read | Recipient | None |
 | Pause | Scoped operator | May block any route in its scope |
 
+The role matrix is an upper bound. An active registration must also grant the
+individual operation. Pause is a separate control permission. Reject ambiguous
+active leaves, roles and subjects in the relationship. Bind historical permits
+to the original link, publication, withdrawal, message and delivery. All five
+identifiers must be distinct. Match the permit's versions against both the
+request and the independent publication record.
+
 A caller cannot choose another participant, submit a route snapshot or grant
 itself permissions. A failed check returns one opaque denial. Record a count
 only. A successful entry returns an opaque attempt. A successful completion
