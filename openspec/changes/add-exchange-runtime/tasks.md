@@ -1,15 +1,19 @@
 ## 1. Ratification and entry gates
 
 - [x] 1.1 Record the owner's P2-1, P2-2, P2-3 and P2-4 decisions, conditions, date and exact revision. Stop on unresolved choices or scope changes.
-- [ ] 1.2 Verify both assembly pins, the upstream lock and the original 57 checks. Record isolated test boundaries and preserve direct delivery. Before the first run, verify egress restrictions, disposable trust and ADM3 expiry controls with a clock test.
+- [x] 1.2 Verify both assembly pins, the upstream lock and the original 57 checks. Record isolated test boundaries and preserve direct delivery. Before the first run, verify egress restrictions, disposable trust and ADM3 expiry controls with a clock test. [Owner exception for 002 only, 2026-12-13](002-gate-1.2-exception.md) covers the missed first-run timing.
 - [ ] 1.3 For each feature below, select its named directory under spec/specs in a separate assembly worktree. Check the constitution before and after design. Specify, clarify, plan, map tasks and run read-only Spec Kit analysis before coding. Resolve conflicts first.
 - [ ] 1.4 Require recorded failing acceptance tests before implementation, then passing results, local review, hosted checks and separate admission for each feature before the next begins.
 
 ## 2. Feature 002 · route-authorization
 
-- [ ] 2.1 Specify scoped test identities, route policy, key generation and revocation with the feature entry gates.
-- [ ] 2.2 Write failing binding and cross-tenant tests for RA1, outage and mid-operation revocation tests for RA2 and historical withdrawal tests for RA3.
-- [ ] 2.3 Implement the isolated authority, authenticated checks and pause boundary. Exercise all permission denials and verify independent consumers.
+- [x] 2.1 Specify scoped test identities, route policy, key generation and revocation with the feature entry gates.
+- [x] 2.2 Write failing binding and cross-tenant tests for RA1, outage and mid-operation revocation tests for RA2 and historical withdrawal tests for RA3.
+- [x] 2.3 Implement the isolated authority, authenticated checks and pause boundary. Exercise all permission denials and verify independent consumers.
+
+Brett Heap [admitted feature 002 under T013](002-admission.md) on 2026-12-14.
+The decision covers the reviewed heads and accepted check limitations for 002 only.
+The owner kept merges and the start of 003 on hold.
 
 ## 3. Feature 003 · durable-delivery
 

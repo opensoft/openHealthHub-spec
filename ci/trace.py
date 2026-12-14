@@ -1,0 +1,66 @@
+"""Check feature 002 traceability. This does not grant admission."""
+from base64 import b64encode
+from hashlib import sha512
+import json
+from pathlib import Path
+import re
+
+ROOT = Path(__file__).resolve().parents[1]
+FEATURE = ROOT / "specs/002-route-authorization"
+GATE_EXCEPTION = ROOT / "openspec/changes/add-exchange-runtime/002-gate-1.2-exception.md"
+# opensoft/openxFactory 0d09ba75110c7cb69ff273926ea4de66b6beb5e0
+# contracts/openspec-cli-pin.yaml, lockfile_integrity (OpenSpec 1.12.0)
+PIN = "aw5lIN45tQq2WZlltd+NtSaxP9Vg3TrFGP3reqI+3bDoE0YZjW+dPIVgdxQLE+Yn0nqwEequaC3+6ff5nkCORA=="
+
+
+def require(ok, message):
+    if not ok:
+        raise SystemExit(message)
+
+
+def check_cli():
+    lock = (ROOT / "ci/package-lock.json").read_bytes()
+    require(b64encode(sha512(lock).digest()).decode() == PIN, "OpenSpec lock drift")
+    manifest = json.loads((ROOT / "ci/package.json").read_text())
+    require(manifest == json.loads(lock)["packages"][""], "OpenSpec package drift")
+
+
+def check_trace():
+    for name in ("spec", "plan", "tasks", "data-model", "research", "quickstart",
+                 "contracts/authority", "checklists/requirements", "analysis", "evidence"):
+        doc = FEATURE / (name + ".md")
+        content = doc.read_text(encoding="utf-8")
+        require(content.strip(), f"empty {name}")
+        local_links = set()
+        for url in re.findall(r"\]\(([^)]+)\)", content):
+            if not url.startswith(("https://", "#")):
+                target = (doc.parent / url.split("#")[0]).resolve()
+                require(target.is_relative_to(ROOT) and target.is_file(), f"broken link in {name}")
+                local_links.add(target)
+        if name in ("analysis", "evidence"):
+            require(GATE_EXCEPTION in local_links, f"missing gate 1.2 exception link in {name}")
+    spec = (FEATURE / "spec.md").read_text(encoding="utf-8")
+    tasks = (FEATURE / "tasks.md").read_text(encoding="utf-8")
+    ids = re.findall(r"^- \*\*((?:FR|SC)-\d+)\*\*", spec, re.M)
+    expected = [f"{prefix}-{n:03}" for prefix, count in [("FR", 7), ("SC", 4)]
+                for n in range(1, count + 1)]
+    require(ids == expected, "requirement set changed, review traceability")
+    rows = re.findall(r"^- \[[ x]\] (T\d+) (.+)$", tasks, re.M)
+    require([k for k, _ in rows] == [f"T{i:03}" for i in range(1, 18)], "missing or duplicate task")
+    coverage = {key: [] for key in ids}
+    for key, text in rows:
+        refs = set(re.findall(r"\b(?:FR|SC)-\d+\b", text))
+        require(refs and refs <= coverage.keys(), f"unmapped or unknown reference in {key}")
+        for ref in refs:
+            coverage[ref].append(key)
+    for key, tasks_for_key in coverage.items():
+        require(tasks_for_key, f"no task for {key}")
+        print(key, *tasks_for_key)
+    for story in (1, 2, 3):
+        require(f"### User Story {story} " in spec and f"[US{story}]" in tasks, "missing story")
+    print(f"{len(coverage)} covered FR/SC, {len(rows)} mapped tasks, 3 stories")
+
+
+if __name__ == "__main__":
+    check_cli()
+    check_trace()

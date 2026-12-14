@@ -1,0 +1,27 @@
+name: Specification contracts
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  spec:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    env:
+      OPENSPEC_TELEMETRY: '0'
+      DO_NOT_TRACK: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Check feature coverage and OpenSpec dependency pin
+        run: python3 -I ci/trace.py
+      - name: Install exact OpenSpec closure without package scripts
+        run: npm ci --prefix ci --ignore-scripts --no-audit --no-fund
+      - name: Strict OpenSpec validation
+        run: node ci/node_modules/@fission-ai/openspec/bin/openspec.js validate --all --strict
