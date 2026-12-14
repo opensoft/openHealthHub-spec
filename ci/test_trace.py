@@ -1,0 +1,39 @@
+"""Mutation checks for the 003 handoff. No repository writes."""
+from contextlib import redirect_stdout
+from io import StringIO
+from pathlib import Path
+import runpy
+import unittest
+from unittest.mock import patch
+
+TRACE = Path(__file__).with_name("trace.py")
+TASKS = TRACE.parents[1] / "specs/003-durable-delivery/tasks.md"
+
+
+class Trace(unittest.TestCase):
+    def check(self, old, new):
+        read = Path.read_text
+
+        def changed(path, *args, **kwargs):
+            text = read(path, *args, **kwargs)
+            if path == TASKS:
+                self.assertIn(old, text)
+                return text.replace(old, new, 1)
+            return text
+
+        with patch.object(Path, "read_text", changed), redirect_stdout(StringIO()):
+            with self.assertRaises(SystemExit):
+                runpy.run_path(str(TRACE), run_name="__main__")
+
+    def test_unmapped_task(self):
+        self.check("[FR-001, FR-002, FR-003, SC-001]", "")
+
+    def test_unrecognized_reference(self):
+        self.check("[FR-010, SC-005]", "[FR-099, SC-005]")
+
+    def test_missing_story(self):
+        self.check("T009 [US2]", "T009 [US8]")
+
+
+if __name__ == "__main__":
+    unittest.main()

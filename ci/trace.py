@@ -1,4 +1,4 @@
-"""Check feature 002 traceability. This does not grant admission."""
+"""Check 002 and 003 traceability. This does not grant admission."""
 from base64 import b64encode
 from hashlib import sha512
 import json
@@ -25,10 +25,10 @@ def check_cli():
     require(manifest == json.loads(lock)["packages"][""], "OpenSpec package drift")
 
 
-def check_trace():
+def check_trace(feature, contract, requirements, criteria, stories):
     for name in ("spec", "plan", "tasks", "data-model", "research", "quickstart",
-                 "contracts/authority", "checklists/requirements", "analysis", "evidence"):
-        doc = FEATURE / (name + ".md")
+                 f"contracts/{contract}", "checklists/requirements", "analysis", "evidence"):
+        doc = feature / (name + ".md")
         content = doc.read_text(encoding="utf-8")
         require(content.strip(), f"empty {name}")
         local_links = set()
@@ -37,12 +37,12 @@ def check_trace():
                 target = (doc.parent / url.split("#")[0]).resolve()
                 require(target.is_relative_to(ROOT) and target.is_file(), f"broken link in {name}")
                 local_links.add(target)
-        if name in ("analysis", "evidence"):
+        if feature == FEATURE and name in ("analysis", "evidence"):
             require(GATE_EXCEPTION in local_links, f"missing gate 1.2 exception link in {name}")
-    spec = (FEATURE / "spec.md").read_text(encoding="utf-8")
-    tasks = (FEATURE / "tasks.md").read_text(encoding="utf-8")
+    spec = (feature / "spec.md").read_text(encoding="utf-8")
+    tasks = (feature / "tasks.md").read_text(encoding="utf-8")
     ids = re.findall(r"^- \*\*((?:FR|SC)-\d+)\*\*", spec, re.M)
-    expected = [f"{prefix}-{n:03}" for prefix, count in [("FR", 7), ("SC", 4)]
+    expected = [f"{prefix}-{n:03}" for prefix, count in [("FR", requirements), ("SC", criteria)]
                 for n in range(1, count + 1)]
     require(ids == expected, "requirement set changed, review traceability")
     rows = re.findall(r"^- \[[ x]\] (T\d+) (.+)$", tasks, re.M)
@@ -56,11 +56,14 @@ def check_trace():
     for key, tasks_for_key in coverage.items():
         require(tasks_for_key, f"no task for {key}")
         print(key, *tasks_for_key)
-    for story in (1, 2, 3):
+    require(all(1 <= int(n) <= stories for n in re.findall(r"\[US(\d+)\]", tasks)),
+            "unknown story")
+    for story in range(1, stories + 1):
         require(f"### User Story {story} " in spec and f"[US{story}]" in tasks, "missing story")
-    print(f"{len(coverage)} covered FR/SC, {len(rows)} mapped tasks, 3 stories")
+    print(f"{feature.name} {len(coverage)} covered FR/SC, {len(rows)} mapped tasks, {stories} stories")
 
 
 if __name__ == "__main__":
     check_cli()
-    check_trace()
+    check_trace(FEATURE, "authority", 7, 4, 3)
+    check_trace(ROOT / "specs/003-durable-delivery", "delivery", 10, 5, 4)
