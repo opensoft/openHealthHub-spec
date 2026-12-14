@@ -28,3 +28,29 @@ At 16:19:37–16:19:52 UTC `python -I code/ci/delivery.py --preflight` passed in
 On a288a98 all 12 protocol and 8 native cases passed after bounding oversized request draining and writing one complete error response. The earlier run lost its no-store header on an invalid body. Reviewed against the three merged bases using local architecture, performance, authorization, QA, static analysis, contract, persistence, reliability and maintenance checks.
 
 At 9b29aff the expanded private run failed seven protocol cases (eight failed assertions including both discovery and status) and three native cases. Reproduced pending successor starvation, ambiguous native commit, adapter deadline overrun, missing grant rechecks, two conflict fences, validation after lookup, silent direct substitution, lost confirmation and source version drift after signing. At 9ee1e24 the separate bad-archive regression proved the protocol runner could start before private input verification. Each failing test preceded its fix.
+
+## Local completion · 2026-12-14
+
+Code [59e6647](https://github.com/opensoft/openHealthHub-code/commit/59e6647e2c69bc2627fd93efbf32f25258cdae4c) follows the [initial failing cases](https://github.com/opensoft/openHealthHub-code/commit/2f65a2da2a68e4913e594157b01089b144d1ba00), [behavioral regressions](https://github.com/opensoft/openHealthHub-code/commit/9b29affdb4d74ef17ee076dcf2dccd0a2c4f95d3) and [ordering test](https://github.com/opensoft/openHealthHub-code/commit/9ee1e24d8c9043126ebe25d31218764c970f2aaa). See the [reproduction commands](quickstart.md).
+
+| Local qualification | Passed | Evidence boundary |
+| --- | ---: | --- |
+| Locked Rust and authorization | 39 | Isolated build, formatting and lint |
+| PostgreSQL delivery and recovery | 42 | DD1–DD4 with isolation and expiry repeated |
+| Watchdog, native and comparison baseline | 54 | 1 + 45 + 8 on unchanged locked objects |
+| Running 004 protocol | 19 | Actual TLS and PostgreSQL with private callback fixtures |
+| Running 004 native comparison | 11 | Independent pinned pairs and live Rust service |
+| Total runtime | 165 | All 135 inherited plus 30 new |
+
+The final combined exchange run verified private pins before either suite. Also passed both launcher regressions, five spec trace mutations and two assembly path tests separately. Strict OpenSpec 1.12.0 passed both changes and the active change individually. Transient Docker builder connection failures were retried without restarting the environment. A closed-pipe cleanup error after intentionally retiring a timed-out pilot was corrected before the passing rerun.
+
+### Review disposition
+
+- Disputed submissions now reach the durable conflict fence only after independent verification. Ancestry is checked before consumption. Waiting successors resume after acknowledgment. A lost native reply permits lookup under the original lease without a second dispatch.
+- The original absolute deadline extends through the adapter call. A hung adapter retires the run. Validate request formats before lookup and recheck permission before discovery and status release.
+- Pilot selection is explicit. Native reads check current confirmation, the complete snapshot and the recipient revision again through acceptance. Negative cases assert that even the HTTP result contains no facts. Mismatched peer inputs stop qualification.
+- For each path the confirmed final yielded one current review. Correction held it and required a fresh read for the replacement. Exact withdrawal held the replacement. Each submitted case yielded correction or void review. Both paths had three successful actions and zero pending deliveries, edges or unresolved withdrawals. Repeating delivery and receipt caused no duplicate effect. The synthetic harness has no charge, submission or submitted-work write interface.
+
+### Limits
+
+One synthetic relationship per disposable service. The 003 ledger tests recovery independently. No restart under a new trust domain can resurrect the pilot. No live acceptance or site configuration. Hosted code tests deliberately exclude the private peer archives. T016 requires the assembled revision and hosted readback after this spec commit. T017 remains a separate owner decision. No prior feature exception or external-check waiver carries forward.

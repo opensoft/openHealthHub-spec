@@ -32,8 +32,10 @@ Sourcery limitations for 003 only. Merging and starting 004 remain on hold.
 
 - [x] 4.1 Complete feature gates with the five pinned operations, separate control and pilot ledgers, native adapters and exact expected review transitions.
 - [x] 4.2 Write failing request and receipt tests for API1, finality and version tests for API2 and real-process parity and isolation tests for API3.
-- [ ] 4.3 Implement authenticated loopback endpoints, fresh reads and the pilot receiver. Verify no cached or withdrawn data is released and no submitted work changes.
-- [ ] 4.4 Compare final, correction and withdrawal across both paths, including three terminal receipts per path, no pending deliveries and no duplicate effects.
+- [x] 4.3 Implement authenticated loopback endpoints, fresh reads and the pilot receiver. Verify no cached or withdrawn data is released and no submitted work changes.
+- [x] 4.4 Compare final, correction and withdrawal across both paths, including three terminal receipts per path, no pending deliveries and no duplicate effects.
+
+The owner directed 004 after all three 003 merges on 2026-12-14 and authorized publication for hosted checks. See the [004 plan](../../../specs/004-exchange-api/plan.md) and [gate, test and review evidence](../../../specs/004-exchange-api/evidence.md). Leave the three PRs unmerged. Admission and further features require separate direction.
 
 ## 5. Feature 005 · exchange-administration
 
