@@ -1,4 +1,4 @@
-"""Check 002, 003 and 004 traceability. This does not grant admission."""
+"""Check 002 through 005 traceability. This does not grant admission."""
 from base64 import b64encode
 from hashlib import sha512
 import json
@@ -68,3 +68,4 @@ if __name__ == "__main__":
     check_trace(FEATURE, "authority", 7, 4, 3)
     check_trace(ROOT / "specs/003-durable-delivery", "delivery", 10, 5, 4)
     check_trace(ROOT / "specs/004-exchange-api", "exchange", 10, 5, 4)
+    check_trace(ROOT / "specs/005-exchange-administration", "management", 10, 5, 4)

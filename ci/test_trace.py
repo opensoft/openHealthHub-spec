@@ -1,4 +1,4 @@
-"""Mutation checks for the 003 handoff. No repository writes."""
+"""Mutation checks for the Phase 2 handoffs. No repository writes."""
 from contextlib import redirect_stdout
 from io import StringIO
 from pathlib import Path
