@@ -50,11 +50,13 @@ The five-minute supervisor and isolation binary precede authorization. The
 hosted job covers the watchdog test, four checker tests and 35 route tests. The 53
 private peer checks remain a separate local qualification.
 
-The first-run gap in OpenSpec 1.2 remains open. Independent controls on
-later runs cannot establish the earlier run's conditions. There are no
-backups or runtime audit exports in this feature. Day-30 deletion and
-backup retirement remain untested. Hosted checks, review and owner
-admission are separate. T013 stays open and feature 003 has not started.
+On 2026-12-13 Brett Heap approved a [one-time exception to gate 1.2](../../openspec/changes/add-exchange-runtime/002-gate-1.2-exception.md)
+for the missed first-run verification timing in 002. The original run lacks
+independent pre-run evidence of blocked egress and externally enforced expiry.
+The owner accepted the corrected reruns as the current baseline. They cannot
+establish the original conditions. No backups or runtime audit exports were
+created. Backup retirement and day-30 deletion remain untested and required
+under ADM3. The owner held T013. Feature 003 has not started.
 
 ## Earlier revision
 
@@ -96,9 +98,9 @@ checks passed. Failure of the isolation binary prevents authorization tests.
   in a disposable network namespace with temporary storage.
 - No site, persistent storage, backups, live grants, direct delivery or QA
   settings were involved. No runtime exports were created. The later ADM3
-  storage, backup and audit retention duties remain untested. Gate 1.2 stays
-  open because the original pre-run evidence was incomplete. These reruns
-  cannot retroactively attest to the first run.
+  storage, backup and audit retention duties remain untested. Gate 1.2 remained
+  open at that revision because the original pre-run evidence was incomplete.
+  These reruns cannot retroactively attest to the first run.
 
 Hosted check results and review status belong to the PRs. Neither this evidence
 nor a successful CI run confers admission for 003.

@@ -1,7 +1,7 @@
 ## 1. Ratification and entry gates
 
 - [x] 1.1 Record the owner's P2-1, P2-2, P2-3 and P2-4 decisions, conditions, date and exact revision. Stop on unresolved choices or scope changes.
-- [ ] 1.2 Verify both assembly pins, the upstream lock and the original 57 checks. Record isolated test boundaries and preserve direct delivery. Before the first run, verify egress restrictions, disposable trust and ADM3 expiry controls with a clock test.
+- [x] 1.2 Verify both assembly pins, the upstream lock and the original 57 checks. Record isolated test boundaries and preserve direct delivery. Before the first run, verify egress restrictions, disposable trust and ADM3 expiry controls with a clock test. [Owner exception for 002 only, 2026-12-13](002-gate-1.2-exception.md) covers the missed first-run timing.
 - [ ] 1.3 For each feature below, select its named directory under spec/specs in a separate assembly worktree. Check the constitution before and after design. Specify, clarify, plan, map tasks and run read-only Spec Kit analysis before coding. Resolve conflicts first.
 - [ ] 1.4 Require recorded failing acceptance tests before implementation, then passing results, local review, hosted checks and separate admission for each feature before the next begins.
 
