@@ -45,7 +45,7 @@
 
 - [x] T014 [P] Add failing package mutations in spec/ci/test_trace.py then enforce 004 in spec/ci/trace.py [FR-010, SC-005]
 - [x] T015 Re-run isolated suites, local review and strict validation and record limits in spec/specs/004-exchange-api/evidence.md [FR-010, SC-001, SC-002, SC-003, SC-004, SC-005]
-- [ ] T016 Advance contracts/spec-pin.yaml and contracts/code-pin.yaml with gitlinks in one assembly commit and verify hosted results on the three PRs [FR-010, SC-005]
+- [x] T016 Advance contracts/spec-pin.yaml and contracts/code-pin.yaml with gitlinks in one assembly commit and verify hosted results on the three PRs [FR-010, SC-005]
 - [ ] T017 Record separate owner admission against reviewed revisions in spec/openspec/changes/add-exchange-runtime/004-admission.md before any advancement [FR-010, SC-005]
 
 ## Dependencies and opportunities to parallelize

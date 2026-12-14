@@ -53,4 +53,18 @@ The final combined exchange run verified private pins before either suite. Also 
 
 ### Limits
 
-One synthetic relationship per disposable service. The 003 ledger tests recovery independently. No restart under a new trust domain can resurrect the pilot. No live acceptance or site configuration. Hosted code tests deliberately exclude the private peer archives. T016 requires the assembled revision and hosted readback after this spec commit. T017 remains a separate owner decision. No prior feature exception or external-check waiver carries forward.
+One synthetic relationship per disposable service. The 003 ledger tests recovery independently. No restart under a new trust domain can resurrect the pilot. No live acceptance or site configuration. Hosted code tests deliberately exclude the private peer archives. The T016 record below covers the first assembled revision and hosted readback. T017 remains a separate owner decision. No prior feature exception or external-check waiver carries forward.
+
+## T016 · Hosted review and assembly verification · 2026-12-14
+
+The first assembly update advanced both component pins and both tree digests in [one commit](https://github.com/opensoft/openHealthHub/commit/ebda075f84a560c7c0f72d3b5c1f171632f3f47b). GitHub Actions fetched the private components with the existing read-only App. Both gitlinks and tree digests matched. Hosted Codex reported no findings for each exact head below. No implementation change or additional regression was needed for these reviews.
+
+| Component | Reviewed commit | Hosted Codex receipt | Project validation |
+| --- | --- | --- | --- |
+| [openHealthHub-spec #5](https://github.com/opensoft/openHealthHub-spec/pull/5) | [`f9f7f0ebaf6f1aeb12b154c5ae0dac7fc4fafc23`](https://github.com/opensoft/openHealthHub-spec/commit/f9f7f0ebaf6f1aeb12b154c5ae0dac7fc4fafc23) | [No findings](https://github.com/opensoft/openHealthHub-spec/pull/5#issuecomment-7708509581) | [Strict OpenSpec and traceability](https://github.com/opensoft/openHealthHub-spec/actions/runs/49339467967/attempts/1) |
+| [openHealthHub-code #3](https://github.com/opensoft/openHealthHub-code/pull/3) | [`59e6647e2c69bc2627fd93efbf32f25258cdae4c`](https://github.com/opensoft/openHealthHub-code/commit/59e6647e2c69bc2627fd93efbf32f25258cdae4c) | [No findings](https://github.com/opensoft/openHealthHub-code/pull/3#issuecomment-7708526398) | [Rust, delivery and HTTPS](https://github.com/opensoft/openHealthHub-code/actions/runs/49339494966/attempts/1) |
+| [openHealthHub #5](https://github.com/opensoft/openHealthHub/pull/5) | [`ebda075f84a560c7c0f72d3b5c1f171632f3f47b`](https://github.com/opensoft/openHealthHub/commit/ebda075f84a560c7c0f72d3b5c1f171632f3f47b) | [No findings](https://github.com/opensoft/openHealthHub/pull/5#issuecomment-7708508613) | [Private component pins](https://github.com/opensoft/openHealthHub/actions/runs/49339649564/attempts/1) |
+
+The hosted code run used self-contained protocol fixtures. The private native qualification is separate. SonarCloud cancelled analysis on all three original heads. Sourcery skipped private-repository review under the organization's current plan. No exception has been granted for 004.
+
+This record completes T016 for the listed revisions. Recheck the specification and assembly after advancing the spec pin to this evidence. Keep T017 open for a separate owner decision on the final reviewed heads. No QA, deployment, merge or further feature is authorized.
