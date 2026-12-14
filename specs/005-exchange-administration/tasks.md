@@ -45,7 +45,7 @@
 
 - [x] T014 Add failing 005 mutation coverage to spec/ci/test_trace.py before extending spec/ci/trace.py [FR-008, SC-005]
 - [x] T015 Validate, review and record the complete red and green counts in spec/specs/005-exchange-administration/evidence.md [SC-001, SC-002, SC-003, SC-004, SC-005]
-- [ ] T016 Verify contracts/spec-pin.yaml and contracts/code-pin.yaml with both gitlinks in one assembly commit and read back hosted results [FR-010, SC-005]
+- [x] T016 Verify contracts/spec-pin.yaml and contracts/code-pin.yaml with both gitlinks in one assembly commit and read back hosted results [FR-010, SC-005]
 - [ ] T017 Record separate owner disposition in spec/openspec/changes/add-exchange-runtime/005-admission.md before advancement [FR-010, SC-005]
 
 ## Dependencies and opportunities to parallelize

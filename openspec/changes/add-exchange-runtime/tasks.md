@@ -53,5 +53,5 @@ The owner directed 005 after all three 004 merges on 2026-12-14. See the [plan](
 ## 6. Evidence and disposition
 
 - [x] 6.1 Run all 57 existing tests and the new permission, recovery, parity and expiry suites. Record redacted counts, failures, commands and limits separately from hosted results.
-- [ ] 6.2 Revalidate OpenSpec strictly, trace every requirement, review implementation and verify both component pins in the assembly.
+- [x] 6.2 Revalidate OpenSpec strictly, trace every requirement, review implementation and verify both component pins in the assembly.
 - [x] 6.3 Record the disposition of baseline tasks 4.1 and 4.2 with evidence. Leave 4.3 and any site pilot for separate owner decisions. Do not archive incomplete scope.
