@@ -2,11 +2,11 @@
 
 ## Integrated verification
 
-2026-12-13 · [Code under review](https://github.com/opensoft/openHealthHub-code/commit/f1c8a16347dbeddf4344a6b4c1124850bbd6394d) · [Reproduction](quickstart.md)
+2026-12-13 · [Code under review](https://github.com/opensoft/openHealthHub-code/commit/04c55c9d0376cb0af313a00f968e80dd9d83c398) · [Reproduction](quickstart.md)
 
-**91 local tests passed**. The 73 original cases comprise 57 compatibility
-checks and 16 route checks. With 18 new cases the totals are 4 checker,
-45 upstream, 8 comparison, 4 isolation, 29 authorization and 1 watchdog test.
+**93 local tests passed**. The 73 original cases comprise 57 compatibility
+checks and 16 route checks. With 20 new cases the totals are 4 checker,
+45 upstream, 8 comparison, 4 isolation, 31 authorization and 1 watchdog test.
 Both upstream assemblies, all four component pins and both native schemas
 matched the original lock. The comparison ran with loopback-only networking,
 read-only inputs and disposable temporary storage. Rust 1.93.1 formatting
@@ -33,6 +33,11 @@ and Clippy with warnings denied passed for both crates.
   GNU timeout now preserves the killed child's status. The test checks a real
   child and rejects an early success, status 124 or a missing marker. This
   checks the status contract separately from namespace cleanup.
+- On `f1c8a16` a sibling authority committed a pause while the release
+  callback was still running. Serializing the check and effect exposed
+  another failure. An operator waiting for that effect could still pause
+  after its grant expired. The two-thread tests require an ordered release,
+  denial after a committed pause and grant revalidation after lock waits.
 
 ### Isolation and limits
 
@@ -42,7 +47,7 @@ rejected a connected control and an unsupervised control independently.
 A one-second PID 1 watchdog killed the probe. A new, read-only container
 allowed loopback and had no external route on either IP family.
 The five-minute supervisor and isolation binary precede authorization. The
-hosted job covers the watchdog test, four checker tests and 33 route tests. The 53
+hosted job covers the watchdog test, four checker tests and 35 route tests. The 53
 private peer checks remain a separate local qualification.
 
 The first-run gap in OpenSpec 1.2 remains open. Independent controls on

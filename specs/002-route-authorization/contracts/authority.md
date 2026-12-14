@@ -26,6 +26,10 @@ A caller cannot choose another participant, submit a route snapshot or grant
 itself permissions. A failed check returns one opaque denial. Record a count
 only. A successful entry returns an opaque attempt. A successful completion
 consumes it and permits only the bound operation under current authority.
+A sibling cannot commit a pause, revocation or retirement between the final
+revision check and the bounded local effect. The run lock covers both.
+Do not re-enter the same run or perform network I/O in that callback.
+An operator waiting for the lock still needs an unexpired pause grant.
 A retry must use an existing eligible identity. A transport retry request is
 distinct from the receipt disposition called retry in the v1 profile.
 
