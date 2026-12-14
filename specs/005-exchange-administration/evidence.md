@@ -1,4 +1,4 @@
-# 005 qualification record · 2026-12-14
+# 005 qualification record Â· 2026-12-14
 
 ## Scope and selection
 
@@ -38,7 +38,7 @@ Local review covered the contract, correctness, reliability, test coverage, main
 
 After the local review fixes, one of 60 fresh pilot sessions failed certificate verification during bootstrap. The same sample measured two backward wall-clock corrections, up to 1.124 seconds. [a78d36b](https://github.com/opensoft/openHealthHub-code/commit/a78d36b97199fee77a11d52d7562d1552f90acdb) reproduced the issue with a two-second offset using OpenSSL verification against newly issued synthetic certificates. [f240064](https://github.com/opensoft/openHealthHub-code/commit/f24006435c45865af277337b4df58cd6035e809c) gives the entire disposable chain the same validity window as the Rust test fixture, from one minute before creation to five minutes after creation. The new test and all three previously affected scenarios passed together. The runtime TLS verifier, absolute deadlines, monotonic grant expiry and watchdog are unchanged. No automatic retry or skipped case.
 
-## Local qualification
+## Initial local qualification
 
 Final results for [code f240064](https://github.com/opensoft/openHealthHub-code/commit/f24006435c45865af277337b4df58cd6035e809c) using the [reproduction steps](quickstart.md) and unchanged pinned contracts.
 
@@ -62,7 +62,7 @@ The [baseline tasks](../../openspec/changes/define-exchange-baseline/tasks.md) h
 
 Two disposable synthetic relationships exercised the Rust service. The Frappe method used a synthetic request context and scoped channel. No bench, site or live session was installed. The clock probes simulate 24 hours and day 30. A 300-second watchdog bounds actual execution. Hosted fixtures exclude the private peer inputs. T017 and OpenSpec 1.4 remain pending. No merge or archive.
 
-## T016 · Assembly and hosted validation · 2026-12-14
+## T016 Â· Assembly and hosted validation Â· 2026-12-14
 
 The [first assembly commit](https://github.com/opensoft/openHealthHub/commit/3f34f2b8e2fa2376915f39a8f756f19b582a085e) moved both gitlinks, commit pins and tree digests together. Both digest calculations agreed with the GitHub trees. The assembly workflow obtained a read-only App token, fetched both private submodules and recomputed both pins. Naming, manifest, Phase 1 coverage and two feature selection tests also passed locally.
 
@@ -75,3 +75,15 @@ The [first assembly commit](https://github.com/opensoft/openHealthHub/commit/3f3
 The hosted spec job passed all seven traceability tests and both strict changes. The hosted code workflow passed its independent preflight, 39 locked Rust cases, 44 delivery cases, 19 protocol cases and 31 administration cases with self-contained fixtures. The private profile and 11 native cases remain local.
 
 SonarCloud reported failed analysis without a reason in its GitHub summary. Sourcery skipped all three private repositories on the public-only plan. These limitations have no 005 waiver. Review was local. No hosted Codex review was requested. This record describes the initial assembled revisions. Revalidate the specification and assembly after the evidence update. T017 requires a separate owner decision on the reviewed heads.
+
+## Hosted Codex review follow-up · 2026-12-14
+
+Codex reviewed the initial [specification](https://github.com/opensoft/openHealthHub-spec/pull/6#issuecomment-7716937245) at `c253c87368654fa9738ffa871c5805fcf8cb7ef2` and [assembly](https://github.com/opensoft/openHealthHub/pull/6#issuecomment-7716937813) at `a1bbfbb99168c95161c301e8a0dfa89b9e477f76` without findings. The [code review](https://github.com/opensoft/openHealthHub-code/pull/4#discussion_r4921648271) at `f24006435c45865af277337b4df58cd6035e809c` found that a PostgreSQL lease claim could hold the control journal lock while waiting for a row, delaying direct pause or participant revocation.
+
+[6d59d00](https://github.com/opensoft/openHealthHub-code/commit/6d59d002be6844da19b0e370cf6f7b291521da01) added a blocked lease test for each control action. Both failed with a one-second timeout against the reviewed code, while the existing database-wait and retry checks passed. [fc85ae6](https://github.com/opensoft/openHealthHub-code/commit/fc85ae6c4cb412d04f74c0f23a63998884ac874d) lets the database wait proceed without holding the management lock, then acquires the existing commit fence immediately before the claim commits. It also fences the adapter send. [a201e96](https://github.com/opensoft/openHealthHub-code/commit/a201e961cc03363001882257cfc493a3fbc0b94e) removes an unnecessary mutable binding found by locked lint. All four focused cases passed.
+
+### Local rerun
+
+The preflight and private profile checks passed again, including the watchdog, 45 private peer cases and eight comparison cases. Both launcher checks and 39 locked Rust cases passed. PostgreSQL delivery passed 44. The running HTTPS service passed 19 protocol, 11 private native and 33 administration cases. Total runtime qualification was **200 of 200**, comprising 165 inherited and 35 added cases. Strict OpenSpec, seven traceability tests and assembly validation are rerun after this evidence update.
+
+Hosted code validation and review of the updated heads are recorded separately below. T017 remains pending.
