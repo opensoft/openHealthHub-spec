@@ -25,3 +25,39 @@ Before changing the runtime or tests the 165 inherited cases passed. The isolate
 ## Red checkpoints
 
 [Code 9c0f5e7](https://github.com/opensoft/openHealthHub-code/commit/9c0f5e7891124de32ffa28115578264949086138) contains the new tests and fixture changes only. `python -IB code/ci/exchange.py` passed all 19 earlier protocol cases and failed all 16 administration cases. The pilot started enabled, had no management operations, client or irreversible custody interface. Several scenarios stopped at their first missing draft prerequisite. In the locked Docker build stage, `cargo test --no-run --offline --locked --test delivery` failed E0599 for missing Ledger::recovery_audit. [Spec c2e2846](https://github.com/opensoft/openHealthHub-spec/commit/c2e284629688163550e6b6f4bc30b2de67230a61) failed the two new mutations under `python -IB spec/ci/test_trace.py` because 005 was absent from the checker. These failures preceded implementation.
+
+## Local review and additional red checkpoints
+
+Local review covered the contract, correctness, reliability, test coverage, maintainability, project conventions, performance, static checks and control boundaries. Findings were exercised against the candidate before correction.
+
+- [3c3fc16](https://github.com/opensoft/openHealthHub-code/commit/3c3fc165c0006f47f397f72e151db3d32387895e) failed two cases for the session channel and an unsent lease during pause. Both passed after [2f00e5f](https://github.com/opensoft/openHealthHub-code/commit/2f00e5ffbc944f5219ed3bf1c7d9f3c1b9924898).
+- [331db1f](https://github.com/opensoft/openHealthHub-code/commit/331db1ffa159ade51328cfd615fa03de751efc7e) added twelve administration cases and one delivery case. Six of the first seven failed on unregistered access, journal limits, malformed client results or pause during a partial request or database wait. The historical case already passed. Unknown retry, receipt recovery, interrupted input and expired operator checks failed. One initial TLS setup error on the absence case was excluded as behavioral evidence. The isolated repeat failed at its expected assertion. The delivery run passed 43 and failed one unrecordable restore.
+- [445283d](https://github.com/opensoft/openHealthHub-code/commit/445283dbcd8931957b05f582a57fc2b4e6abcd10) rechecks authority at commit, reserves journal capacity, isolates control requests and reconciles expired work with receiver evidence. A partial adapter response ends the session. The Frappe method checks the user and validates the response projection. No run credentials or private input were published.
+
+### Fixture timing regression
+
+After the local review fixes, one of 60 fresh pilot sessions failed certificate verification during bootstrap. The same sample measured two backward wall-clock corrections, up to 1.124 seconds. [a78d36b](https://github.com/opensoft/openHealthHub-code/commit/a78d36b97199fee77a11d52d7562d1552f90acdb) reproduced the issue with a two-second offset using OpenSSL verification against newly issued synthetic certificates. [f240064](https://github.com/opensoft/openHealthHub-code/commit/f24006435c45865af277337b4df58cd6035e809c) gives the entire disposable chain the same validity window as the Rust test fixture, from one minute before creation to five minutes after creation. The new test and all three previously affected scenarios passed together. The runtime TLS verifier, absolute deadlines, monotonic grant expiry and watchdog are unchanged. No automatic retry or skipped case.
+
+## Local qualification
+
+Final results for [code f240064](https://github.com/opensoft/openHealthHub-code/commit/f24006435c45865af277337b4df58cd6035e809c) using the [reproduction steps](quickstart.md) and unchanged pinned contracts.
+
+| Suite | Inherited | Added | Passed |
+| --- | ---: | ---: | ---: |
+| Isolated watchdog, private profile and comparison | 54 | 0 | 54 |
+| Locked Rust qualification | 39 | 0 | 39 |
+| Durable delivery with PostgreSQL | 42 | 2 | 44 |
+| Running HTTPS protocol | 19 | 0 | 19 |
+| Private native comparison | 11 | 0 | 11 |
+| Exchange Administration | 0 | 31 | 31 |
+| Total | 165 | 33 | 198 |
+
+Separate checks passed for both launchers, formatting and lint, seven traceability cases and strict OpenSpec validation of both changes with the locked 1.12.0 CLI. All ten functional requirements and five success criteria map to 17 tasks and four stories.
+
+The private profile build initially timed out connecting to the builder before any case ran. An unchanged repeat passed. In one combined run the pause-at-grant case failed its activation prerequisite. It passed five fresh repeats. The following combined run passed that case but failed two other cases during TLS setup. The first activation failure could not be attributed conclusively.
+
+## Disposition and limits
+
+The [baseline tasks](../../openspec/changes/define-exchange-baseline/tasks.md) have separate evidence. For 4.1 the authenticated services, encrypted PostgreSQL replay state and administration API passed synthetic qualification. For 4.2 the running Rust service and separate pilot receiver passed the [004 parity scenarios](../004-exchange-api/evidence.md) again with explicit administration. Both are submitted for owner disposition. No change to the historical checklist or site routing. Task 4.3, OpenEMR assessment and any site pilot remain outside this decision.
+
+Two disposable synthetic relationships exercised the Rust service. The Frappe method used a synthetic request context and scoped channel. No bench, site or live session was installed. The clock probes simulate 24 hours and day 30. A 300-second watchdog bounds actual execution. Hosted fixtures exclude the private peer inputs. T017 and OpenSpec 1.4 remain pending. No merge or archive.

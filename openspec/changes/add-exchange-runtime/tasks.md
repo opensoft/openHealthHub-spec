@@ -45,13 +45,13 @@ heads only. Merging and starting 005 remain on hold.
 
 - [x] 5.1 Complete feature gates with an actor permission matrix, management contracts, redaction allowlist and expiry controls.
 - [x] 5.2 Write failing independent approval and revision tests for ADM1, outage and least-privilege tests for ADM2 and purge and audit tests for ADM3.
-- [ ] 5.3 Implement the Rust controls and minimal Frappe client. Test two tenants, operator pause during a Frappe outage and refusal of unauthorized resume or retry.
-- [ ] 5.4 Verify teardown, abandoned-run cleanup, backup expiry and 30-day audit deletion with controlled clocks.
+- [x] 5.3 Implement the Rust controls and minimal Frappe client. Test two tenants, operator pause during a Frappe outage and refusal of unauthorized resume or retry.
+- [x] 5.4 Verify teardown, abandoned-run cleanup, backup expiry and 30-day audit deletion with controlled clocks.
 
 The owner directed 005 after all three 004 merges on 2026-12-14. See the [plan](../../../specs/005-exchange-administration/plan.md), [read-only analysis](../../../specs/005-exchange-administration/analysis.md) and [entry and qualification record](../../../specs/005-exchange-administration/evidence.md). Publication for hosted checks is authorized. Keep QA unchanged and leave all three PRs unmerged.
 
 ## 6. Evidence and disposition
 
-- [ ] 6.1 Run all 57 existing tests and the new permission, recovery, parity and expiry suites. Record redacted counts, failures, commands and limits separately from hosted results.
+- [x] 6.1 Run all 57 existing tests and the new permission, recovery, parity and expiry suites. Record redacted counts, failures, commands and limits separately from hosted results.
 - [ ] 6.2 Revalidate OpenSpec strictly, trace every requirement, review implementation and verify both component pins in the assembly.
-- [ ] 6.3 Record the disposition of baseline tasks 4.1 and 4.2 with evidence. Leave 4.3 and any site pilot for separate owner decisions. Do not archive incomplete scope.
+- [x] 6.3 Record the disposition of baseline tasks 4.1 and 4.2 with evidence. Leave 4.3 and any site pilot for separate owner decisions. Do not archive incomplete scope.

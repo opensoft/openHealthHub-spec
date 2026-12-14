@@ -21,3 +21,9 @@ The Frappe method forwards only editor, approver, operator or auditor actions us
 - Audit and export fields are exactly `time`, `run`, `role`, `revision`, `operation`, `outcome`, `counts`. Use internal aliases, finite operation and outcome names, and numeric time and counts. No request values, tenant names, service addresses, payloads or credentials. No arbitrary log or export path.
 
 The controller accepts no management commands for clock changes, recovery override, retention extension or access to facts. The worker validates route revision again at each effect and before release.
+
+## Bounds used in qualification
+
+The disposable controller has four listener workers and one serialized delivery channel. Each service keeps at most 64 in-memory decisions. It reserves space for an in-flight result and a terminal denial. Loss of recording capacity retires the route. The auditor may still inspect the retained decisions while authorized. Run authority lasts at most 240 seconds. A fixture can shorten the operator grant at provisioning. No request can extend it.
+
+The delivery budget remains three attempts with a 30-second lease and 2- then 4-second backoff. An authenticated receiver receipt settles a known effect. Only independently established absence permits another attempt after expiry and backoff. No response or an unverifiable response leaves the original delivery unresolved. The retry request cannot supply the proof.
