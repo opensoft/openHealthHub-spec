@@ -28,6 +28,15 @@ Local review covered persistence, concurrency, authority, contract mapping, clea
 - The simulated Docker disconnect and the three specification trace mutations failed before their fixes and passed afterward. Run `python -IB code/ci/test_delivery.py` and `python -IB spec/ci/test_trace.py`. The latter covers a lost mapping, an unknown reference and an invalid story.
 - Traceability covers 10 functional requirements, five success criteria, 17 tasks and four stories for 003. Run [the quickstart](quickstart.md) for strict OpenSpec, assembly checks and the earlier feature suites.
 
+## Hosted review on 2026-12-14
+
+[Code review on aa928f5](https://github.com/opensoft/openHealthHub-code/pull/2#discussion_r4914472552) identified a DD1 and DD4 interruption. A source transaction could commit before its first successful sweep. Comparison required an existing delivery for every intent, so even an unrelated acknowledged route could remain paused.
+
+- Verified the assembly pins, locked upstream revisions and schemas, then repeated the isolation, expiry and fresh trust preflight before regression testing.
+- [Tests only](https://github.com/opensoft/openHealthHub-code/commit/9a277c2458a9248225f1e722a6b3ec6bb70ab8bd) ran against the reviewed implementation. Three of 36 cases failed with `Conflict` at comparison. They covered the interrupted first send, a second destination alongside a prior acceptance, and a chain of unsent revisions. The guard against gaps, contradictory records and orphan receipts passed.
+- [Recovery correction](https://github.com/opensoft/openHealthHub-code/commit/9bbf45178b09f4e5f9110fd91338c43fdfef5766) records intake progress in the independent witness and reconstructs verified unsent work inside the paused comparison transaction. The original IDs survive repeated comparison. Approval remains scoped to the current route and generation. A conflict rolls back reconstruction.
+- `python -I code/ci/delivery.py` passed all 36 PostgreSQL cases with no skips. The 39 inherited Rust tests, launcher regression and three trace mutations also passed. This record leaves T017 open.
+
 ## Limits and admission
 
 The tests use real local PostgreSQL transactions, regenerated loopback credentials and isolated synthetic actors. Interruptions are injected immediately before commit or after commit before returning. A fresh sender recovers journaled intents within the same disposable controller. Restore replaces the encrypted logical hub snapshot while the peers, independent witness and key custody remain outside it. Destruction of the controller retires the run. This does not establish recovery after loss of the entire cluster or key custody.
