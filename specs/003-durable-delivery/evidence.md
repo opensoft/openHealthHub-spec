@@ -37,6 +37,14 @@ Local review covered persistence, concurrency, authority, contract mapping, clea
 - [Recovery correction](https://github.com/opensoft/openHealthHub-code/commit/9bbf45178b09f4e5f9110fd91338c43fdfef5766) records intake progress in the independent witness and reconstructs verified unsent work inside the paused comparison transaction. The original IDs survive repeated comparison. Approval remains scoped to the current route and generation. A conflict rolls back reconstruction.
 - `python -I code/ci/delivery.py` passed all 36 PostgreSQL cases with no skips. The 39 inherited Rust tests, launcher regression and three trace mutations also passed. This record leaves T017 open.
 
+### Direct intake
+
+[Follow-up review on 9bbf451](https://github.com/opensoft/openHealthHub-code/pull/2#discussion_r4914610782) identified a second interruption. Direct intake could commit without source or witness history, making the resulting delivery unverifiable on restore.
+
+- A builder connection timeout stopped the first attempt before test execution. The [test-only revision](https://github.com/opensoft/openHealthHub-code/commit/121dc74f5ba47c9b9a4fd753c6476c5e7183cbbb) then ran 40 cases. All four new cases failed. A lost response after direct intake and a batch with one prior intent both failed comparison. Intake accepted an unavailable source and a conflicting event.
+- [The correction](https://github.com/opensoft/openHealthHub-code/commit/131569696a5643b19d99e9f245e1fc152b8b6ec7) checks all destinations against available source evidence before creating any new intent. For direct intake, publisher authorization covers both the journal and the queue in one transaction. Restore still requires agreement with the independent witness and approvals remain per route.
+- The isolated PostgreSQL rerun passed 40 of 40, including the original 32. Formatting, Clippy and the independent preflight passed. T017 remains on hold.
+
 ## Limits and admission
 
 The tests use real local PostgreSQL transactions, regenerated loopback credentials and isolated synthetic actors. Interruptions are injected immediately before commit or after commit before returning. A fresh sender recovers journaled intents within the same disposable controller. Restore replaces the encrypted logical hub snapshot while the peers, independent witness and key custody remain outside it. Destruction of the controller retires the run. This does not establish recovery after loss of the entire cluster or key custody.

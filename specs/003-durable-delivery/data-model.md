@@ -1,6 +1,6 @@
 # Durable delivery model
 
-- **Source.** Tenant, source and source-event ID identify immutable encounter and ordered change. The change and send intent commit together. A sweep preserves message and delivery IDs after a missed response.
+- **Source.** Tenant, source and source-event ID identify immutable encounter and ordered change. The change and send intent commit together. A sweep preserves message and delivery IDs after a missed response. For direct intake in the synthetic harness, the verified publisher records the source event and intent with the delivery in a single transaction. Unavailable or contradictory source evidence prevents intake.
 - **Hub.** One ingestion per source identity. One delivery and outbox entry per source event, route and destination. Bind tenant, source, destination, route, verified link, profile, purpose and pins. Unique message and delivery identities. An identical retry returns the original identity. A collision durably holds affected work without modifying immutable content.
 - **Lane.** Tenant, source, route, destination and encounter define order. Require the immediately preceding accepted revision, the same binding and exactly matching targets. A correction advances each version. Withdrawal closes the chain. An unresolved predecessor blocks only its lane.
 - **Outbox.** Queued → leased → acknowledged after verified acceptance. An ambiguous or expired assignment requires reconciliation. Only confirmed absence permits retrying after backoff. Exhaustion, gaps and conflicts hold. Accepted evidence is monotone.
