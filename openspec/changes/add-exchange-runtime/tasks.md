@@ -11,6 +11,10 @@
 - [x] 2.2 Write failing binding and cross-tenant tests for RA1, outage and mid-operation revocation tests for RA2 and historical withdrawal tests for RA3.
 - [x] 2.3 Implement the isolated authority, authenticated checks and pause boundary. Exercise all permission denials and verify independent consumers.
 
+Brett Heap [admitted feature 002 under T013](002-admission.md) on 2026-12-14.
+The decision covers the reviewed heads and accepted check limitations for 002 only.
+The owner kept merges and the start of 003 on hold.
+
 ## 3. Feature 003 · durable-delivery
 
 - [ ] 3.1 Complete feature gates with transaction boundaries, numeric lease and retry limits, independent recovery generation and controlled clocks.

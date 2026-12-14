@@ -33,7 +33,9 @@ reopened gate 1.2 because the first run lacked independent pre-run evidence
 of blocked egress and enforced expiry. On 2026-12-13 the owner approved
 a [one-time exception for 002](../../openspec/changes/add-exchange-runtime/002-gate-1.2-exception.md)
 for the missed verification timing. The historical gap remains documented.
-All future entry gates and ADM3 obligations still apply. T013 remains on hold.
+All future entry gates and ADM3 obligations still apply. The owner held T013
+at that point and [admitted 002](../../openspec/changes/add-exchange-runtime/002-admission.md)
+on 2026-12-14.
 
 T014–T017 add verification under the same scope. All 17 tasks map to one or
 more of the 11 identifiers. There is no new capability, conflicting role

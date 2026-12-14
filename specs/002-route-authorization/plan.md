@@ -29,7 +29,8 @@ No throughput target. See [research](research.md),
 | IV | No grace or hidden trust | Two checks, opaque attempt, epoch invalidation and publication match |
 | V | Test-first workflow required | Analyze first, capture failures, test and review before admission |
 
-Design is consistent. Execution evidence and independent admission are still due.
+Design review found the plan consistent. See the subsequent
+[execution evidence](evidence.md) and [T013 owner admission](../../openspec/changes/add-exchange-runtime/002-admission.md).
 
 ## Project Structure
 
@@ -43,10 +44,10 @@ in `tests/isolation.rs` and `tests/authorization.rs`.
 Run prerequisites and analyze tasks. Establish the test-only isolation gate
 first, then fail and pass each story's checks in order. Recheck baseline and
 record limitations separately. Stop at 002 for review. Discard the local
-test process to retire trust. Assembly main continues to select the original
-code until a separate admission.
+test process to retire trust. Admission leaves the assembly's main branch
+unchanged. A merge requires separate authorization.
 
 ## Complexity Tracking
 
-No exception requested. A separate crate avoids adding transport dependencies
-to the offline checker. Deferred integrations are enumerated in the contract.
+No design exception was requested. A separate crate avoids adding transport
+dependencies to the offline checker. The contract lists deferred integrations.

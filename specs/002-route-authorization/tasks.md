@@ -38,7 +38,7 @@ All paths are relative to the assembly.
 ## Verification
 
 - [x] T012 Record isolated results, 57 regression outcomes and scope limits in `spec/specs/002-route-authorization/evidence.md`. [SC-001, SC-002, SC-003, SC-004]
-- [ ] T013 Obtain separate review, hosted checks and admission before advancing the feature in `spec/openspec/changes/add-exchange-runtime/tasks.md`. [SC-004]
+- [x] T013 Obtain separate review, hosted checks and admission before advancing the feature in `spec/openspec/changes/add-exchange-runtime/tasks.md`. [Owner admission on 2026-12-14](../../openspec/changes/add-exchange-runtime/002-admission.md). [SC-004]
 
 ## Review corrections before T013
 

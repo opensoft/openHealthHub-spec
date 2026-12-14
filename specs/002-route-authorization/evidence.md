@@ -56,7 +56,12 @@ independent pre-run evidence of blocked egress and externally enforced expiry.
 The owner accepted the corrected reruns as the current baseline. They cannot
 establish the original conditions. No backups or runtime audit exports were
 created. Backup retirement and day-30 deletion remain untested and required
-under ADM3. The owner held T013. Feature 003 has not started.
+under ADM3. The owner held T013 pending separate review.
+
+On 2026-12-14 Brett Heap [admitted 002 under T013](../../openspec/changes/add-exchange-runtime/002-admission.md)
+on the reviewed heads and accepted the SonarCloud and Sourcery limitations.
+All 93 tests passed again on the same code revision. QA stays unchanged.
+Merging and starting 003 remain on hold.
 
 ## Earlier revision
 
