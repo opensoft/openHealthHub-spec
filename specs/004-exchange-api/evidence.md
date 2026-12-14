@@ -22,3 +22,9 @@ At 16:19:37–16:19:52 UTC `python -I code/ci/delivery.py --preflight` passed in
 
 - At spec b98d4d5, `python -IB spec/ci/test_trace.py` failed both new mutations. A missing reference and an impossible 004 story passed unchecked. The prior three passed.
 - At code 2f65a2d, after repeating the independent entry preflight, copied tests only onto the unmodified Dockerfile.delivery gate stage. Ran `python3 -I /retention.py` and from /tests `python3 -B -m unittest -v test_exchange test_native` under the isolated launcher. All 12 public-contract and 8 native scenarios failed the explicit missing running service assertion. This initial red run established service absence, not separate behavioral failures. No endpoint, pilot adapter or trace implementation had been added.
+
+## Local pre-PR review and focused failures
+
+On a288a98 all 12 protocol and 8 native cases passed after bounding oversized request draining and writing one complete error response. The earlier run lost its no-store header on an invalid body. Reviewed against the three merged bases using local architecture, performance, authorization, QA, static analysis, contract, persistence, reliability and maintenance checks.
+
+At 9b29aff the expanded private run failed seven protocol cases (eight failed assertions including both discovery and status) and three native cases. Reproduced pending successor starvation, ambiguous native commit, adapter deadline overrun, missing grant rechecks, two conflict fences, validation after lookup, silent direct substitution, lost confirmation and source version drift after signing. At 9ee1e24 the separate bad-archive regression proved the protocol runner could start before private input verification. Each failing test preceded its fix.
