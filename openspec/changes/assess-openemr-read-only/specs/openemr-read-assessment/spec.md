@@ -37,6 +37,12 @@ source observation.
 - **THEN** neither the label nor the status establishes a signature or a revision
 - **AND** a generic author or organization without exact attestation cannot establish clinician confirmation
 
+#### Scenario: Verification defaults to confirmed
+
+- **WHEN** a diagnosis with no recorded verification and one with explicit clinician confirmation both appear confirmed
+- **THEN** the shared value alone cannot establish the clinician's decision
+- **AND** the report identifies any independent evidence binding that decision to the exact revision or marks it unproven
+
 #### Scenario: Explicit attestation
 
 - **WHEN** the source distinguishes signing and identifies the responsible clinician, encounter and confirmed fact revision

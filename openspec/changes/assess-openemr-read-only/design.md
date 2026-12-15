@@ -27,6 +27,8 @@ for the release asset `openemr-8.6.0.tar.gz`. Check its bytes before use,
 pin runtime dependencies and verify the installed version. A moving tag or
 hosted demo would make an unexplained change indistinguishable from a
 capability difference. Record the exact configuration with the result.
+See the [input review](input-review.md) for source observations and the
+controls needed to distinguish defaults from clinical decisions.
 
 Prepare dependencies separately. At execution use loopback only, no
 published ports, shared database, host data mounts or external egress.
