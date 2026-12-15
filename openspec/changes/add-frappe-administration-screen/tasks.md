@@ -2,13 +2,13 @@
 
 - [x] 1.1 Record the owner's decision on the exact proposed revision in [decision.md](decision.md). Verify the revision, limits and continuing applicability of the constitution, Phase 2 decisions and 006 disposition before implementation.
 - [x] 1.2 Verify all three starting commits and matching branches under the 008-only checkout exception. Set `SPECIFY_FEATURE=008-frappe-administration-screen` and `SPECIFY_FEATURE_DIRECTORY=spec/specs/008-frappe-administration-screen` explicitly. Check the original 002 snapshot and verify exact restoration after every run.
-- [ ] 1.3 Complete Spec Kit specify, clarify, plan and tasks in order. Verify both constitution checks, the requirements checklist, prerequisites with tasks and a task and check for every requirement. Record read-only analysis separately and resolve conflicts before implementation.
+- [x] 1.3 Complete Spec Kit specify, clarify, plan and tasks in order. Verify both constitution checks, the requirements checklist, prerequisites with tasks and a task and check for every requirement. Record read-only analysis separately and resolve conflicts before implementation.
 
 ## 2. Before any test suite
 
-- [ ] 2.1 Record strict OpenSpec validation and ordered input checks. Verify both assembly gitlinks and tree digests, 11 protected files, 10 Spec Kit hashes, the contract lock and mapping, six independent peer heads, four peer gitlinks, two canonical schemas and both peers' copies.
-- [ ] 2.2 Verify immutable sources, dependency archives, installed inventories and runtime identities for the [inherited suites](../../../specs/007-frappe-integration/quickstart.md), browser, automation driver and disposable site. Stop on drift, unverified input, external endpoints or shared state.
-- [ ] 2.3 Independently verify confinement, browser sandbox, blocked external IPv4 and IPv6 traffic, private loopback, volatile storage, least privilege, fresh trust, bounded lifetime, normal and abandoned cleanup and retention deadlines under each intended configuration. Block testing on any failed or missing result.
+- [x] 2.1 Record strict OpenSpec validation and ordered input checks. Verify both assembly gitlinks and tree digests, 11 protected files, 10 Spec Kit hashes, the contract lock and mapping, six independent peer heads, four peer gitlinks, two canonical schemas and both peers' copies.
+- [x] 2.2 Verify immutable sources, dependency archives, installed inventories and runtime identities for the [inherited suites](../../../specs/007-frappe-integration/quickstart.md), browser, automation driver and disposable site. Stop on drift, unverified input, external endpoints or shared state.
+- [x] 2.3 Independently verify confinement, browser sandbox, blocked external IPv4 and IPv6 traffic, private loopback, volatile storage, least privilege, fresh trust, bounded lifetime, normal and abandoned cleanup and retention deadlines under each intended configuration. Block testing on any failed or missing result.
 
 ## 3. Qualification and disposition
 
