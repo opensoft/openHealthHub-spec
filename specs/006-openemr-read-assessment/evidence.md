@@ -193,3 +193,16 @@ path tests, phase 1, repository naming and the manifest passed. Strict OpenSpec
 validation passed for the selected change and all three changes. The source
 exercise remains local. Assembly verification of both component commits
 is separate from hosted validation, T017 and baseline 4.3 disposition.
+
+## Remaining controls · 2026-12-15 entry
+
+Under the [remaining 006 checkout authority](../../openspec/changes/assess-openemr-read-only/owner-ratification.md#remaining-006-checkout-authority)
+verified the preserved 002 inventory and three origin main refs. Selected
+clean 006 assembly d147d34, spec cbd4a2d and code dc88eaf. Before testing
+rechecked 1.0.0, prerequisite paths, checklist, analysis, ten core hashes,
+15 identifiers, 17 tasks, the assembly pins, 11 shape hashes and three
+strict OpenSpec changes. Reverified all six private heads, four gitlinks,
+both schema copies for each peer, lock, mapping and the original release,
+Composer inventory, runtime image and platform inputs. Both preflights
+passed including independent watchdog expiry and removal, read-only root,
+blocked egress, loopback, isolated trust and custody clocks.

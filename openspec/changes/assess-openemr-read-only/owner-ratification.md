@@ -61,3 +61,13 @@ On 2026-12-15 Brett Heap directed the following in the project conversation.
 This is limited to a second use of the existing Linux checkout, for the
 disposable patient workflow under decision A. It leaves admission, live access,
 QA, publication and merge outside this run.
+
+## Remaining 006 checkout authority
+
+On 2026-12-15 Brett Heap chose A in the project conversation.
+
+> Approve reuse for the remaining 006 work, with exact 002 restoration after each run
+
+This replaces the one-time placement limitation for remaining feature 006 work
+only. Verify the original state and restore it exactly after every run. No
+approval for QA, publication, admission or merge is included.

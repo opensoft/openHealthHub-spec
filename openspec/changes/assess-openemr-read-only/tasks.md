@@ -1,7 +1,7 @@
 ## 1. Owner decision and entry gates
 
 - [x] 1.1 Record [decision A](owner-ratification.md) and the [accepted baseline items](../define-exchange-baseline/tasks.md). Keep 4.3 open for evidence and disposition.
-- [x] 1.2 Under the [one-time checkout exception](owner-ratification.md#one-time-checkout-exception-for-006), from verified main, select only `006-openemr-read-assessment` and `spec/specs/006-openemr-read-assessment` with matching component branches. Record all three base commits, clean starting state and explicit selection.
+- [x] 1.2 Under the [006 checkout authority](owner-ratification.md#remaining-006-checkout-authority), from verified main, select only `006-openemr-read-assessment` and `spec/specs/006-openemr-read-assessment` with matching component branches. Record all three base commits, clean starting state and explicit selection.
 - [x] 1.3 Run Spec Kit specify, clarify, plan and tasks in order. Check the constitution before and after design, review the complete package with read-only analysis and record mapping, resolved conflicts and prerequisites separately.
 - [x] 1.4 Before the first test run, verify assembly gitlinks, tree digests, shape files, six peer heads, four peer gitlinks, both schema copies, lock and mapping pins, and immutable OpenEMR inputs. Stop on drift. Record the inputs and ordered checks.
 - [x] 1.5 Before acceptance, verify independent isolation, disposable trust, expiry clocks, teardown and abandoned-run cleanup. Require loopback and blocked egress. Record preflight evidence before running any suite.
