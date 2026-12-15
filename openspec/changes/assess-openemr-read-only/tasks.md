@@ -1,10 +1,10 @@
 ## 1. Owner decision and entry gates
 
 - [x] 1.1 Record [decision A](owner-ratification.md) and the [accepted baseline items](../define-exchange-baseline/tasks.md). Keep 4.3 open for evidence and disposition.
-- [ ] 1.2 In a dedicated assembly worktree from verified main, select only `006-openemr-read-assessment` and `spec/specs/006-openemr-read-assessment` with matching component branches. Record all three base commits, clean starting state and explicit selection.
-- [ ] 1.3 Run Spec Kit specify, clarify, plan and tasks in order. Check the constitution before and after design, review the complete package with read-only analysis and record mapping, resolved conflicts and prerequisites separately.
-- [ ] 1.4 Before the first test run, verify assembly gitlinks, tree digests, shape files, six peer heads, four peer gitlinks, both schema copies, lock and mapping pins, and immutable OpenEMR inputs. Stop on drift. Record the inputs and ordered checks.
-- [ ] 1.5 Before acceptance, verify independent isolation, disposable trust, expiry clocks, teardown and abandoned-run cleanup. Require loopback and blocked egress. Record preflight evidence before running any suite.
+- [x] 1.2 Under the [one-time checkout exception](owner-ratification.md#one-time-checkout-exception-for-006), from verified main, select only `006-openemr-read-assessment` and `spec/specs/006-openemr-read-assessment` with matching component branches. Record all three base commits, clean starting state and explicit selection.
+- [x] 1.3 Run Spec Kit specify, clarify, plan and tasks in order. Check the constitution before and after design, review the complete package with read-only analysis and record mapping, resolved conflicts and prerequisites separately.
+- [x] 1.4 Before the first test run, verify assembly gitlinks, tree digests, shape files, six peer heads, four peer gitlinks, both schema copies, lock and mapping pins, and immutable OpenEMR inputs. Stop on drift. Record the inputs and ordered checks.
+- [x] 1.5 Before acceptance, verify independent isolation, disposable trust, expiry clocks, teardown and abandoned-run cleanup. Require loopback and blocked egress. Record preflight evidence before running any suite.
 - [ ] 1.6 Run the inherited 201 cases and separate launcher checks under the [005 procedure](../../../specs/005-exchange-administration/quickstart.md) with the 006 selection. Record counts and stop on discrepancies.
 
 ## 2. Exercise the read boundary

@@ -37,3 +37,17 @@ document it. Technical choices and later results are subject to review.
 Scope changes require another owner decision. Baseline 4.3 remains open.
 There is no feature admission, permission for QA or live access, routing
 change, deployment, merge or archive in this decision.
+
+## One-time checkout exception for 006
+
+On 2026-12-14 Brett Heap chose A in the same conversation.
+
+> I approve the one-time exception to reuse the existing Linux checkout for 006. Verify all remaining entry gates before testing, write failing tests first and restore 002 exactly afterward. Keep QA unchanged. Do not merge.
+
+Only the separate worktree requirement in entry task 1.2 changes. The three
+verified main commits above were clean together before selection. The spec
+branch continues the approved proposal from 4f042c1. All three branches use
+`006-openemr-read-assessment` with `SPECIFY_FEATURE` set to that name and
+`SPECIFY_FEATURE_DIRECTORY=spec/specs/006-openemr-read-assessment`.
+The 002 commits, index state, pending edits, untracked files, modes and
+ignored selection were inventoried separately for exact restoration.

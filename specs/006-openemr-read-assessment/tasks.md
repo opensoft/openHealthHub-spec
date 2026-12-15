@@ -1,0 +1,59 @@
+# Tasks for 006
+
+Use the [specification](spec.md), [plan](plan.md) and [approved change](../../openspec/changes/assess-openemr-read-only/proposal.md).
+All file paths start at the assembly root.
+
+## Setup
+
+- [x] T001 Verify the approved release scope, base commits and checkout exception in spec/openspec/changes/assess-openemr-read-only/owner-ratification.md [FR-001]
+
+## Foundation
+
+- [x] T002 Record constitution, trace coverage, prerequisites and all input and isolation gates in spec/specs/006-openemr-read-assessment/evidence.md before any suite [FR-001, FR-010, SC-005]
+- [ ] T003 Reproduce the 201 cases and launcher checks using spec/specs/005-exchange-administration/quickstart.md [FR-010, SC-005]
+
+## User Story 1 (P1)
+
+Independently reject the wrong release, patient or scope before any observer use.
+
+- [ ] T004 [US1] Write failing identity, reference and grant cases in code/assessment/test_assess.py [FR-001, FR-002, FR-003, SC-001]
+- [ ] T005 [US1] Implement restricted reads and current binding checks in code/assessment/assess.py [FR-001, FR-002, FR-003, SC-001]
+- [ ] T006 [US1] Provision the source and verify two distinct authorized histories with code/assessment/source.py [FR-001, FR-002, FR-003, SC-001]
+
+## User Story 2 (P2)
+
+Compare identical labels against different controlled states without crediting defaults.
+
+- [ ] T007 [US2] Write failing finality, confirmation and attribution controls in code/assessment/test_assess.py [FR-004, FR-005, SC-002]
+- [ ] T008 [US2] Compare signed and unsigned evidence and exact clinician targets in code/assessment/assess.py [FR-004, FR-005, SC-002]
+
+## User Story 3 (P2)
+
+Verify a changed assertion against a stable repeat and a known withdrawn set.
+
+- [ ] T009 [US3] Write failing lineage, repeat, stale and absence controls in code/assessment/test_assess.py [FR-006, FR-007, SC-003]
+- [ ] T010 [US3] Classify predecessor, successor and retracted targets independently in code/assessment/assess.py [FR-006, FR-007, SC-003]
+
+## User Story 4 (P1)
+
+Independently lose authority between read and use and interrupt the launcher.
+
+- [ ] T011 [US4] Write failing revocation, output and teardown cases in code/assessment/test_assess.py [FR-008, FR-009, FR-010, SC-004, SC-005]
+- [ ] T012 [US4] Enforce fresh decisions and bounded reports in code/assessment/assess.py [FR-008, FR-009, SC-004, SC-005]
+- [ ] T013 [US4] Enforce isolation and verified cleanup in code/assessment/source.py [FR-010, SC-005]
+
+## Verification
+
+- [ ] T014 [P] Require all 006 mappings in spec/ci/trace.py after failing mutations in spec/ci/test_trace.py [FR-009, SC-005]
+- [ ] T015 Record source controls, observed gaps, reruns, strict validation and local review in spec/specs/006-openemr-read-assessment/evidence.md [SC-001, SC-002, SC-003, SC-004, SC-005]
+- [ ] T016 Verify both updated contracts/spec-pin.yaml and contracts/code-pin.yaml with gitlinks in one assembly revision and confirm hosted results after publication [FR-001, SC-005]
+- [ ] T017 Obtain independent admission and baseline 4.3 disposition in spec/openspec/changes/assess-openemr-read-only/tasks.md [FR-009, SC-005]
+
+## Dependencies and opportunities to parallelize
+
+T001–T003 block every suite except the entry probes and baseline in their stated order.
+Write all story tests before implementation. Start with US1 and enforce US4 before
+source exercise. US2 and US3 can be checked separately against independent controls.
+T014 is independent after baseline. T015 precedes T016 and T017. Keep partial source
+execution and unavailable hosted checks visible. The first useful increment is a
+verified two-subject read without publication.
