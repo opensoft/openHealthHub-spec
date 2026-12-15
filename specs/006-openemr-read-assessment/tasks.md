@@ -10,13 +10,13 @@ All file paths start at the assembly root.
 ## Foundation
 
 - [x] T002 Record constitution, trace coverage, prerequisites and all input and isolation gates in spec/specs/006-openemr-read-assessment/evidence.md before any suite [FR-001, FR-010, SC-005]
-- [ ] T003 Reproduce the 201 cases and launcher checks using spec/specs/005-exchange-administration/quickstart.md [FR-010, SC-005]
+- [x] T003 Reproduce the 201 cases and launcher checks using spec/specs/005-exchange-administration/quickstart.md [FR-010, SC-005]
 
 ## User Story 1 (P1)
 
 Independently reject the wrong release, patient or scope before any observer use.
 
-- [ ] T004 [US1] Write failing identity, reference and grant cases in code/assessment/test_assess.py [FR-001, FR-002, FR-003, SC-001]
+- [x] T004 [US1] Write failing identity, reference and grant cases in code/assessment/test_assess.py [FR-001, FR-002, FR-003, SC-001]
 - [ ] T005 [US1] Implement restricted reads and current binding checks in code/assessment/assess.py [FR-001, FR-002, FR-003, SC-001]
 - [ ] T006 [US1] Provision the source and verify two distinct authorized histories with code/assessment/source.py [FR-001, FR-002, FR-003, SC-001]
 
@@ -24,21 +24,21 @@ Independently reject the wrong release, patient or scope before any observer use
 
 Compare identical labels against different controlled states without crediting defaults.
 
-- [ ] T007 [US2] Write failing finality, confirmation and attribution controls in code/assessment/test_assess.py [FR-004, FR-005, SC-002]
+- [x] T007 [US2] Write failing finality, confirmation and attribution controls in code/assessment/test_assess.py [FR-004, FR-005, SC-002]
 - [ ] T008 [US2] Compare signed and unsigned evidence and exact clinician targets in code/assessment/assess.py [FR-004, FR-005, SC-002]
 
 ## User Story 3 (P2)
 
 Verify a changed assertion against a stable repeat and a known withdrawn set.
 
-- [ ] T009 [US3] Write failing lineage, repeat, stale and absence controls in code/assessment/test_assess.py [FR-006, FR-007, SC-003]
+- [x] T009 [US3] Write failing lineage, repeat, stale and absence controls in code/assessment/test_assess.py [FR-006, FR-007, SC-003]
 - [ ] T010 [US3] Classify predecessor, successor and retracted targets independently in code/assessment/assess.py [FR-006, FR-007, SC-003]
 
 ## User Story 4 (P1)
 
 Independently lose authority between read and use and interrupt the launcher.
 
-- [ ] T011 [US4] Write failing revocation, output and teardown cases in code/assessment/test_assess.py [FR-008, FR-009, FR-010, SC-004, SC-005]
+- [x] T011 [US4] Write failing revocation, output and teardown cases in code/assessment/test_assess.py [FR-008, FR-009, FR-010, SC-004, SC-005]
 - [ ] T012 [US4] Enforce fresh decisions and bounded reports in code/assessment/assess.py [FR-008, FR-009, SC-004, SC-005]
 - [ ] T013 [US4] Enforce isolation and verified cleanup in code/assessment/source.py [FR-010, SC-005]
 
