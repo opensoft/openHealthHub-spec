@@ -10,7 +10,7 @@ All paths are assembly-relative. Record evidence under `spec/specs/007-frappe-in
 
 ## Foundation
 
-- [ ] T003 Verify all pins, immutable installations and independent containment and expiry preflights in spec/specs/007-frappe-integration/evidence.md before any suite [FR-009, FR-010, SC-005]
+- [x] T003 Verify all pins, immutable installations and independent containment and expiry preflights in spec/specs/007-frappe-integration/evidence.md before any suite [FR-009, FR-010, SC-005]
 - [ ] T004 Reproduce the inherited cases and separate launcher checks in spec/specs/007-frappe-integration/evidence.md [FR-005, FR-006, SC-003]
 - [ ] T005 Show a failing 007 coverage mutation in spec/ci/test_trace.py before extending spec/ci/trace.py and proving rejection [FR-001, SC-001]
 

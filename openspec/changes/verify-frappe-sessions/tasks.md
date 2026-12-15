@@ -6,9 +6,9 @@
 
 ## 2. Before the first test run
 
-- [ ] 2.1 Record ordered evidence of strict OpenSpec validation, both assembly gitlinks and tree digests, 11 shape and 10 Spec Kit hashes, the lock and mapping, six independent peer heads, four peer gitlinks and both peers' copies of both schemas. Stop on drift.
-- [ ] 2.2 Record immutable source, dependency and runtime inputs for the inherited suites and the disposable Frappe installation. Verify digests, installed versions and absence of shared services, site credentials and external endpoints. Block on missing inputs.
-- [ ] 2.3 Verify independent containment and expiry preflights under each intended runtime configuration before any suite. Record loopback, blocked IPv4 and IPv6 egress, private volatile storage, least privilege, fresh trust, normal and abandoned cleanup, and retention boundaries. Require the independent observer to verify the outcome.
+- [x] 2.1 Record ordered evidence of strict OpenSpec validation, both assembly gitlinks and tree digests, 11 shape and 10 Spec Kit hashes, the lock and mapping, six independent peer heads, four peer gitlinks and both peers' copies of both schemas. Stop on drift.
+- [x] 2.2 Record immutable source, dependency and runtime inputs for the inherited suites and the disposable Frappe installation. Verify digests, installed versions and absence of shared services, site credentials and external endpoints. Block on missing inputs.
+- [x] 2.3 Verify independent containment and expiry preflights under each intended runtime configuration before any suite. Record loopback, blocked IPv4 and IPv6 egress, private volatile storage, least privilege, fresh trust, normal and abandoned cleanup, and retention boundaries. Require the independent observer to verify the outcome.
 
 ## 3. Qualification and disposition
 
