@@ -49,3 +49,21 @@ ID computed from the archived bytes matched the same path at the pinned commit.
 These findings constrain the [assessment](specs/openemr-read-assessment/spec.md).
 None demonstrates how a running source responds, whether further evidence
 exists elsewhere, or whether an administrative action took effect in time.
+
+## PHP dependencies in the release archive
+
+The root `composer.json` allows PHP 8.4.0. The shipped autoloader checks
+`PHP_VERSION_ID >= 80401`. Five locked Symfony packages (error-handler,
+stopwatch, string, var-dumper and var-exporter) require at least 8.4.1.
+Select a pinned PHP runtime satisfying that floor and check all 33 declared
+extensions and transitive platform requirements before exercising the instance.
+
+The SHA-256 of the archived `composer.lock` is
+`9f942cc2652ed8e3e0b072c9094e3f0d3f47c54ff4e6c257fdf4141ae0d1f301`.
+The archived `vendor/composer/installed.json` has SHA-256
+`143efb8d28ffd34ac22c81aec8a6a657b867e52be06423fafaaeb810edc7e8bc`.
+For reproduction, compare the lock's production packages with the installed
+inventory by name, version, source reference and distribution reference.
+All 187 matched, with no extra packages. The inventory marks development
+mode off. This verifies archive metadata only. The PHP runtime, extensions
+and disposable database still need qualification.
