@@ -1,4 +1,4 @@
-"""Mutation checks for the 003 handoff. No repository writes."""
+"""Mutation checks for the Phase 2 handoffs. No repository writes."""
 from contextlib import redirect_stdout
 from io import StringIO
 from pathlib import Path
@@ -24,6 +24,14 @@ class Trace(unittest.TestCase):
         with patch.object(Path, "read_text", changed), redirect_stdout(StringIO()):
             with self.assertRaises(SystemExit):
                 runpy.run_path(str(TRACE), run_name="__main__")
+
+    def test_management_audit(self):
+        self.check("[FR-006, FR-007, FR-008, SC-003]", "[FR-099]",
+                   TRACE.parents[1] / "specs/005-exchange-administration/tasks.md")
+
+    def test_management_story(self):
+        self.check("T012 [US4]", "T012 [US8]",
+                   TRACE.parents[1] / "specs/005-exchange-administration/tasks.md")
 
     def test_exchange_unmapped(self):
         self.check("[FR-005, FR-006, SC-003]", "",
