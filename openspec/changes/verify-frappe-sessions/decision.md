@@ -7,9 +7,14 @@ Brett Heap selected the following direction in the project conversation.
 > B. Frappe integration — verify the administration app with real framework sessions in a disposable synthetic installation
 
 The [proposal](proposal.md), [design](design.md), [requirements](specs/frappe-session-integration/spec.md)
-and [handoff gates](tasks.md) are submitted for a separate owner decision.
-**Ratification pending.** No test execution, implementation, publication,
-admission, merge or archive follows from this selection.
+and [handoff gates](tasks.md) were ratified by Brett Heap on 2026-12-15 in the project conversation
+at local specification commit `3b00cf835d7c2929974178c3ad8c7f195fba3544`.
+The decision applies to those exact files as proposed.
+
+> A. Ratify 007 as written and continue under the approved checkout exception
+
+This permits Spec Kit and test-first work subject to every entry gate.
+QA changes, publication, admission, merge and archive remain on hold.
 
 ## Checkout exception
 

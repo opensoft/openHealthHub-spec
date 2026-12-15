@@ -1,9 +1,6 @@
 # Feature 007 · Verify Exchange Administration with real Frappe sessions
 
-**Proposed 2026-12-15 · Owner ratification pending.** Brett selected option B
-for this proposal and approved [checkout reuse for 007 only](decision.md).
-The selection authorizes preparation. Implementation requires a decision
-on this revision.
+**Ratified 2026-12-15.** See the [decision and 007 checkout exception](decision.md).
 
 ## Why
 
