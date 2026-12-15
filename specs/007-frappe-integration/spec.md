@@ -1,6 +1,6 @@
 # Feature specification · Frappe integration
 
-**Branch** `007-frappe-integration` · **Date** 2026-12-15 · **Status** Ratified scope, qualification pending
+**Branch** `007-frappe-integration` · **Date** 2026-12-15 · **Status** [Synthetic qualification admitted](../../openspec/changes/verify-frappe-sessions/decision.md#t017-admission)
 
 Source [FS1–FS6](../../openspec/changes/verify-frappe-sessions/specs/frappe-session-integration/spec.md)
 and [owner decision](../../openspec/changes/verify-frappe-sessions/decision.md).

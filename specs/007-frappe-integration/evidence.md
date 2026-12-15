@@ -169,7 +169,7 @@ checks passed. The locked 80-package npm installation with scripts disabled
 ran OpenSpec 1.12.0 under Node 22.24.0. Strict validation passed for 007 and
 all four changes. Local code and spec commits are on `007-frappe-integration`.
 At local qualification the assembly still pinned the main revisions.
-Admission, clinical use, merge and archive remain outside this record.
+At that point, admission, clinical use, merge and archive were outside scope.
 
 ## T016 hosted validation
 
@@ -213,8 +213,7 @@ returned six failure annotations and two warnings. See the follow-up below.
 - The Dockerfile warnings requested a shorter install line and sorted packages.
 
 Sourcery skipped all three private repositories under its public-only plan.
-No 006 exception carries over. T017 remains on hold pending independent
-admission on reviewed revisions with the outstanding limits recorded.
+No 006 exception carried over. T017 was on hold during initial publication.
 
 ## 007 review follow-up · 2026-12-15
 
@@ -286,7 +285,7 @@ Local review found no outstanding issues in these corrections.
 The [SonarCloud check on c29fecf](https://github.com/opensoft/openHealthHub-code/runs/152886873482)
 returned zero annotations. GitHub still reports a cancelled analysis. There
 is no passing SonarCloud quality gate. Sourcery skipped private review.
-No external service exception has been granted for 007.
+The external service limitations were outstanding at the end of review.
 
 The incoming head and final code `c29fecf` each passed all 349 local runtime
 cases. The two inherited launcher cases and the 29 current 007 checks are
@@ -308,4 +307,36 @@ zero targets. OpenEMR 8.6.0 remains ineligible.
 The [code workflow](https://github.com/opensoft/openHealthHub-code/actions/runs/49640723639)
 exercises the repository fixtures in isolation. Installed Frappe,
 installed OpenEMR, private peer comparisons and local structural checks
-remain separate from that hosted coverage. T017 remains on hold.
+remain separate from that hosted coverage.
+
+## T017 admission
+
+On 2026-12-15 Brett Heap [admitted the reviewed 007 revisions](../../openspec/changes/verify-frappe-sessions/decision.md#t017-admission)
+and accepted the cancelled SonarCloud analyses and skipped Sourcery reviews
+for 007 only. The decision covers the qualification of the installed
+administration client under the disposable synthetic conditions above.
+OpenEMR 8.6.0 remains ineligible on the assessed interface. There is no
+change to QA, live access, routing or deployment. Merge, archive and
+feature 008 remain outside this decision.
+
+### Admission rerun
+
+The [entry procedure](quickstart.md) on 2026-12-15 verified the reviewed
+assembly pins, all 10 Spec Kit core hashes, 11 protected files, six private
+peer heads, the contract copies, both dependency archives and installed
+inventories. The rebuilt exchange image matched the reviewed runtime layers
+and configuration. Both the normal and abandoned paired preflights passed
+with independent removal checks.
+
+On unchanged code `c29fecf`, all 333 inherited runtime cases and all 16
+installed Frappe scenarios passed. Both runtime containers were removed.
+The two inherited launcher checks, 19 launcher and observer checks and 10
+structural checks passed separately. The independent 006 CLI reproduced
+12 provenance refusals, 36 rejected bindings and zero targets. The
+installed assessment suite passed all 132 cases without a skip.
+
+The [fresh hosted code run](https://github.com/opensoft/openHealthHub-code/actions/runs/49640723639/attempts/2)
+passed preflight, Rust, delivery and exchange. The hosted offline assessment
+reported one skip. The installed suites and private peer comparisons ran
+locally. Strict OpenSpec validation passed for all four changes, along with
+11 traceability checks and two feature-path checks.
