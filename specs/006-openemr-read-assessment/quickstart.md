@@ -21,16 +21,20 @@ as required in step 2.
 ## Disposable source procedure
 
 Use the [recorded Linux image and release](evidence.md) on the approved local builder.
-The dependency recipe lives in `code/assessment/Dockerfile`. It has a pinned base,
-but package repositories can move. Verify the exact image ID and package inventory
-before reuse. A rebuilt image with a different ID needs a fresh input review.
-No credentials, live addresses or host mounts are accepted. After the gates,
-set `OPENEMR_ARCHIVE` to the path of the verified release outside Git.
-Export it so both commands and their child processes see the same input.
+The dependency recipe in `code/assessment/Dockerfile` pins the Debian base
+by digest. Package repositories can move. A rebuild is a candidate only.
+Verify the exact image ID and package inventory before reuse. A different
+ID needs a fresh input review. No credentials, live addresses or host
+mounts are accepted.
+
+Keep the verified release at the fixed location below, outside Git in the
+operator's private Linux cache. Use real directories and a regular file.
+The argument confirms that location. Other paths and symbolic links are
+refused. Both the CLI and the opt-in tests use the same archive. The
+launcher checks its size and digest before starting the instance.
 
 ```sh
-: "${OPENEMR_ARCHIVE:?Set OPENEMR_ARCHIVE to the verified archive}"
-export OPENEMR_ARCHIVE
+export OPENEMR_ARCHIVE="$HOME/.cache/openhealthhub-006/openemr-8.6.0.tar.gz"
 python3 -IB code/assessment/source.py "$OPENEMR_ARCHIVE"
 python3 -IB -m unittest discover -s code/assessment
 ```

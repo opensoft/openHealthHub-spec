@@ -657,3 +657,107 @@ Recheck the project workflows on the updated heads. The T016 record
 above identifies the original published revisions. SonarCloud and Sourcery
 limitations remain open for this feature. T017 and explicit baseline 4.3
 disposition remain pending. No deployment, merge or archive is authorized.
+
+## Follow-up to SonarCloud annotations · 2026-12-15
+
+Brett Heap chose option C in the project conversation. Address the nine
+annotations and repeat local review before admission. This grants no
+exception for third-party checks. T017 and baseline 4.3 remain open.
+
+### Inputs before regression testing
+
+Started from assembly 0d86883, specification 4b693bd and code 838e4f7
+on the three matching 006 branches. Checked the explicit feature selection,
+five checklist items, ten core files, 12 planning and OpenSpec artifacts,
+15 requirement and outcome identifiers and 17 task mappings. Strict
+validation passed for the assessment and all three changes. Both gitlinks,
+both tree digests, 11 shape files, six peer heads, four peer gitlinks,
+both schemas and their copies, lock and mapping matched. The pinned
+8.6.0 release, 187 production packages, 40 platform checks and dependency
+image inventory matched the [original inputs](#entry-order-on-2026-12-14). Both preflights
+passed before the inherited suite. They verified blocked egress, fresh
+trust, retention clocks, normal cleanup and independent watchdog removal.
+
+### Baseline and regression evidence
+
+The inherited run passed 54 private cases, 39 locked Rust cases and 44
+delivery cases plus both launcher checks. The first combined exchange
+run reported three administration failures and a Docker status timeout.
+An isolated retry reported four protocol failures before the 300-second
+watchdog expired. Host I/O pressure was elevated. The cause of those
+failures is unconfirmed. Verified that no worker remained. With the same
+code, limits and private inputs after I/O pressure subsided, 19 protocol,
+11 native and 34 administration tests passed in one run. The inherited
+total was 201 before the new tests.
+
+The [previous code revision](https://github.com/opensoft/openHealthHub-code/commit/838e4f70acad350a38b1cfded995aa96f01d5568)
+had three failure-level annotations and six warnings. In 795b02f nine
+of ten checks added to `code/assessment/test_launcher.py` were red. Three cases reached hashing through an
+alternate path, parent traversal or redirected parent directory. The leaf
+symlink check already passed. Other failures exposed deferred callbacks
+sharing the last loop values, the missing keyword logging form, the
+missing separate initial-failure validator and three dependency recipe
+checks. The original callbacks ran synchronously. The deferred test is
+a regression control. After adjusting the callback mocks in 08e4bae
+to cover capture as well as invocation, the old code still failed.
+
+Revision b2735f7 restricted archive selection to the [verified release
+location](quickstart.md#disposable-source-procedure), bound each probe
+and its cleanup at creation, documented silent logging and separated
+early failure validation from general receipt handling. The recipe now
+uses only the base digest, sorts the same 18 explicit packages and removes
+apt lists in the installation layer. A separate candidate build with
+empty context produced image
+`sha256:1d5aa084b667734117b4befdc6d78e3326665641b83cd70f5451c85013014f69`.
+The 229-package digest matched. The configured user was `nobody` and
+apt lists were empty. The candidate did not replace the reviewed image.
+All 130 release-enabled cases passed before follow-up corrections.
+
+### Follow-up local review
+
+Local reviewers identified a leaked descriptor when the archive name
+was a directory and acceptance of surplus command-line arguments,
+including a trailing preflight flag. The new tests in c41ca69 observed
+three retained descriptors after three refusals and archive access for
+both surplus argument cases. Revision 68cca60 assigns descriptor
+ownership at open and accepts exactly one argument. Both regressions
+passed. The revised launcher also passed independent expiry, normal
+exit and removal on the pinned image. No authority, scope, release,
+clinical disposition, exchange protocol or running site changed.
+
+### Option C qualification
+
+On [68cca60](https://github.com/opensoft/openHealthHub-code/commit/68cca6064e9b44efd79aab58589c07e4c5d54ec9)
+the [release procedure](quickstart.md#disposable-source-procedure) passed
+132 assessment cases with no skips. The 126 offline cases include 12 new
+launcher and recipe tests. Six installation tests require the pinned
+source. The separate CLI also exited 0 without diagnostic output. Both
+installations rejected all 36 invalid local bindings, refused 12 patient
+Provenance reads and yielded zero readable targets. Valid reads took
+43–60 ms. Denials after permission loss took 28–33 ms. Local link
+decisions took less than one millisecond. Cleanup left no worker.
+The assessment was complete and the direct clinical evidence remained
+incomplete. OpenEMR 8.6.0 remains ineligible on this interface.
+
+The final sequential rerun of [the 005 procedure](../005-exchange-administration/quickstart.md)
+passed 54 private comparisons, 39 Rust tests, 44 delivery tests, 19 protocol
+tests, 11 native comparisons and 34 administration tests. Together with
+the assessment cases this is 333 local runtime cases, plus both launcher
+checks. The local recheck of the changed implementation found no outstanding
+functional issue. Review of these changes was local. Earlier hosted Codex
+receipts apply only to the revisions they identify.
+
+The reporting refactor returned identical results or identical exception
+types and messages for 2,001 comparisons with 838e4f7. The inputs covered
+complete, partial and interrupted receipts and variations with missing
+or incorrectly typed values. This was an additional local comparison.
+
+The [code workflow](https://github.com/opensoft/openHealthHub-code/actions/runs/49599273841)
+passed. Hosted offline discovery ran 126 cases and skipped the opt-in
+installation class. The [previous SonarCloud check](https://github.com/opensoft/openHealthHub-code/runs/152710199617)
+had nine annotations. The [new code check](https://github.com/opensoft/openHealthHub-code/runs/152738103416)
+reported zero. Both were cancelled. The service provided no passing
+analysis or cause through GitHub. Sourcery skipped the private repository.
+Neither limitation is accepted for 006. Recheck the specification and
+assembly workflows on their updated revisions. T017 and baseline 4.3
+remain pending. No QA change, live use, archive or merge is authorized.
