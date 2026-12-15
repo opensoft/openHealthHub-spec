@@ -24,3 +24,34 @@
    complete baseline, traceability, strict validation, assembly checks and
    local review. Record commands and disposition separately. Restore the
    exact 002 snapshot after each run. No site, QA or external traffic.
+
+## Screen commands
+
+From the assembly root, after the gates and the inherited suite above,
+use the fixed verified cache and the local driver. No site URL, session,
+account, or service configuration is accepted.
+
+```sh
+python3 -IB code/frappe_qualification/test_screen.py
+python3 -IB code/frappe_qualification/screen_run.py --interactions
+python3 -IB code/frappe_qualification/screen_run.py
+python3 -IB spec/ci/test_trace.py
+python3 -IB spec/ci/trace.py
+```
+
+Expect 18 boundary and launcher checks, 18 isolated Chromium checks
+and 11 installed scenarios. The interaction command uses controlled
+replies for error and keyboard coverage. Only the final screen command
+starts the actual synthetic site and independent Rust observer. It must
+report all 11 names once and confirm removal of the three runtimes.
+A missing result, disabled sandbox, leaked marker or leftover runtime
+blocks qualification. Run the [007 checks](../007-frappe-integration/quickstart.md)
+again on the final sources. Report direct HTTP and browser counts separately.
+
+Run `openspec validate add-frappe-administration-screen --strict --no-interactive`
+and `openspec validate --all --strict --no-interactive` from `spec/` with
+the locked CLI. Run `python3 -B scripts/validate-pins.py` at the assembly.
+Until publication, the recorded gitlinks refer to merged 007. Select
+the two local 008 branches explicitly for this work. After separate
+publication approval, push both legs before advancing the assembly
+gitlinks and pin files together and verifying private fetches.
