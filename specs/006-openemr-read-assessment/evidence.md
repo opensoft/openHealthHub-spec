@@ -26,3 +26,15 @@ case. This establishes missing implementation only. Per-behavior checks require
 the actual assertions to run. In spec, `python3 -IB ci/test_trace.py` showed
 seven prior passes and two new failures because the invalid story and unmapped
 task for 006 were silently accepted.
+
+## Comparison and review controls
+
+The 15 observer, ten comparison and five report cases passed after implementing
+the first comparison boundary. The remaining five were still red for the source
+launcher. Then 34 standalone cases passed. All nine trace mutations passed.
+Local review added three regressions before correction. One unverified provenance
+target and generic verdict combinations were accepted, and a failed grant lookup
+escaped unsanitized. Two failures and one error turned green after requiring a
+fresh same-subject versioned target, typed result combinations and bounded errors.
+The standalone suite now passes 37 cases. No synthetic comparison qualifies the
+source. The hosted command excludes the opt-in release exercise.
