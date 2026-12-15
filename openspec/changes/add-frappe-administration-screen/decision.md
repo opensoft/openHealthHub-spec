@@ -42,5 +42,15 @@ The [Phase 2 decisions](../add-exchange-runtime/owner-ratification.md)
 and [007 admission](../verify-frappe-sessions/decision.md#t017-admission)
 remain in force. External check exceptions for earlier features do not
 apply to 008. The owner required failing tests first, exact 002 restoration,
-unchanged QA and no merge. No publication, admission, archival or live
-activity is authorized by these choices.
+unchanged QA and no merge. The original decisions reserved publication, admission,
+archival and live activity for separate authorization.
+
+## T016 publication
+
+Brett Heap approved publication in the project conversation on 2026-12-15.
+
+> A. I approve publishing all three 008 PRs for T016. Update the assembly pins, run hosted checks, verify private component access and report remaining blockers. Restore 002 exactly. Hold T017, keep QA unchanged and do not merge or start 009.
+
+This authorizes the three PRs and the [hosted verification record](../../../specs/008-frappe-administration-screen/evidence.md#t016-publication-and-hosted-checks).
+Admission and acceptance of any external limitations remain undecided.
+No QA changes, merge, archive, live access or start of 009.

@@ -163,7 +163,7 @@ remained the same verified image.
   Prerequisites, core checks, manifest, naming, baseline gitlinks, both
   tree digests and 11 protected shape files matched. No whitespace errors.
 
-## Remaining gates
+## Status before publication
 
 Assembly plan commit `cf469327337f96cb23a15cd4fb6cba88c35f720b`
 keeps the two published 007 pins. All three main branches still matched
@@ -173,3 +173,66 @@ assembly pin commit, private fetch verification, hosted checks and review
 of the resulting assembly. Earlier exceptions have no effect on 008.
 T017 requires explicit admission on reviewed revisions. No authorization
 for QA changes, deployment, real accounts, merge or archive.
+
+## T016 publication and hosted checks
+
+On 2026-12-15 the owner [authorized publication](../../openspec/changes/add-frappe-administration-screen/decision.md#t016-publication).
+The following results identify the first published revisions. This
+evidence update follows those runs. Its own specification and assembly
+checks are tracked on the respective PRs.
+
+| Pull request | First published head | Hosted verification |
+| --- | --- | --- |
+| [Spec #9](https://github.com/opensoft/openHealthHub-spec/pull/9) | `634eb90565b5d300a7161ef71218e8bf7bf92efe` | [Specification contracts](https://github.com/opensoft/openHealthHub-spec/actions/runs/49659467750) passed all 14 trace tests and all five strict OpenSpec changes |
+| [Code #7](https://github.com/opensoft/openHealthHub-code/pull/7) | `abf91c1e1fe60f2be3d3d78d54ac9e40808335cf` | [Rust acceptance](https://github.com/opensoft/openHealthHub-code/actions/runs/49659471289) passed preflight, Rust, delivery and exchange |
+| [Assembly #9](https://github.com/opensoft/openHealthHub/pull/9) | `27ef0d26c99df4321767c8ae0922f7fbe84360a3` | [Validation](https://github.com/opensoft/openHealthHub/actions/runs/49659725229/job/152954714593) passed naming, manifest and lockstep pins |
+
+The component PRs were open on the exact locally qualified commits
+before assembly publication. Both gitlinks, commit fields and tree
+digests moved in one commit. There were no workflow references to move.
+Local assembly review verified the plan link and the four pin changes
+against main with no actionable finding. All 280 published file and
+gitlink entries matched the local trees, including path, mode, type and
+object ID.
+
+The hosted job used the App with read-only contents permission and
+reported the App as credential source. Its two submodule checkouts
+matched the full component IDs above. The validator recomputed the
+specification tree beginning `62c824e110ba` and the code tree beginning
+`0c73cad95ed3`, verified both gitlinks and all 11 protected shape files.
+The unavailable-components fallback was skipped and the pin check ran.
+
+The hosted code jobs passed isolation and expiry preflight, the timeout
+and launcher checks, 39 Rust tests, 44 delivery cases, 19 exchange cases
+and 34 administration cases. The offline assessment reported 126 tests
+and one skip. The installed source class requires the separately verified
+OpenEMR archive. No installed OpenEMR or private peer coverage is inferred
+from that job. The 16 installed Frappe HTTP scenarios and 11 installed
+browser scenarios also remain local evidence on the same code commit.
+
+### Findings still open
+
+On these heads the assembly and specification passed SonarCloud.
+The [code analysis](https://github.com/opensoft/openHealthHub-code/runs/152954224737)
+ended cancelled. The provider reported a failed analysis without
+establishing its cause. It returned 36 annotations on code `abf91c1`.
+The annotations alone do not explain the cancellation.
+
+| File in the code repository | Failure annotations | Warning annotations | Review focus |
+| --- | ---: | ---: | --- |
+| `frappe_qualification/browser.js` | 2 | 6 | Absolute driver import and temporary path, collection checks, regular expressions, helper placement and async startup |
+| `frappe_qualification/test_interaction.js` | 3 | 3 | Absolute import and two temporary paths, redirect fixture and startup |
+| `frappe_qualification/screen_run.py` | 1 | 0 | Handshake complexity 16 against a limit of 15 |
+| `exchange_admin/exchange_admin/screen.py` | 1 | 2 | Header name flagged as a potential secret, loopback HTTP and cookie transport |
+| `exchange_admin/exchange_admin/screen.js` | 0 | 14 | Membership checks, pending operation comparisons, error messages and promise handling |
+| `exchange_admin/exchange_admin/screen.html` | 0 | 2 | Status element and dialog heading |
+| `frappe_qualification/test_screen.py` | 0 | 2 | Mock return value and exception assertion |
+
+The line 18 `TOKEN` literal names the CSRF header. The actual token
+comes from the current session. Browser driver paths refer to isolated
+volatile storage. HTTP is confined to the disposable environment.
+These observations do not dismiss findings or approve exceptions.
+Sourcery skipped all three private repositories under its public-only
+plan. GitHub Actions also warned about actions targeting Node 20 being
+run on Node 24. No exception from a previous feature applies.
+T017 remains on hold. QA, merge and 009 remain outside this work.

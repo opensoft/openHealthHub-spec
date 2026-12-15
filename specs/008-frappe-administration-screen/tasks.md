@@ -45,7 +45,7 @@
 - [x] T013 [P] Require the new coverage first in `spec/ci/test_trace.py`, then update `spec/ci/trace.py` and verify rejection of incomplete mappings [FR-010, SC-001, SC-002, SC-003, SC-004, SC-005]
 - [x] T014 Recheck the full installed and inherited suites, cleanup, strict validation and traceability in `spec/specs/008-frappe-administration-screen/evidence.md` [FR-010, SC-001, SC-002, SC-003, SC-004, SC-005]
 - [x] T015 Record local reviews and test-first resolution of findings in `spec/specs/008-frappe-administration-screen/evidence.md` [FR-009, FR-010, SC-005]
-- [ ] T016 With publication approval verify hosted checks and private fetches, both gitlinks and `contracts/spec-pin.yaml` and `contracts/code-pin.yaml` together, and review the resulting assembly [FR-010, SC-005]
+- [x] T016 With publication approval verify hosted checks and private fetches, both gitlinks and `contracts/spec-pin.yaml` and `contracts/code-pin.yaml` together, and review the resulting assembly [FR-010, SC-005]
 - [ ] T017 Record explicit owner admission on reviewed revisions and outstanding limitations in `spec/openspec/changes/add-frappe-administration-screen/decision.md` [FR-010, SC-005]
 
 ## Dependencies and opportunities to parallelize
@@ -53,5 +53,5 @@
 T001–T004 precede the first independent increment, authorized login and sign-out.
 Stage each story with failing tests first. Use separate synthetic fixtures
 to exercise stories independently. T013 can run alongside stories after
-the baseline. T014–T017 run in sequence. Publication and admission remain
-on hold. No QA changes or merge.
+the baseline. T014–T017 run in sequence. Publication was authorized for T016.
+T017 remains on hold. No QA changes, merge or start of 009.
