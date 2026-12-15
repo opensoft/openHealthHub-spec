@@ -49,6 +49,15 @@ Independently lose authority between read and use and interrupt the launcher.
 - [ ] T016 Verify both updated contracts/spec-pin.yaml and contracts/code-pin.yaml with gitlinks in one assembly revision and confirm hosted results after publication [FR-001, SC-005]
 - [ ] T017 Obtain independent admission and baseline 4.3 disposition in spec/openspec/changes/assess-openemr-read-only/tasks.md [FR-009, SC-005]
 
+The [release-backed evidence](evidence.md#controlled-observations--2026-12-15)
+covers T006–T013. In addition to the offline classifiers, the tests in
+`code/assessment/test_history.py` exercise the comparisons in
+`code/assessment/history.py`, the binding in `code/assessment/consent.py`
+and partial reports from `code/assessment/instance.py`. The source controller
+in `code/assessment/fixture.php` supplies independent actions. Implementation
+of these checks does not close the outstanding patient-scoped Provenance
+requirement or admit this feature.
+
 ## Dependencies and opportunities to parallelize
 
 T001–T003 block every suite except the entry probes and baseline in their stated order.

@@ -11,15 +11,20 @@
 
 - [x] 2.1 Record failing OA1 cases for mismatched release, issuer, subject, link and grant scope before implementing the observer. Show each intended failure in isolation.
 - [ ] 2.2 Implement fixture provisioning and restricted reads. Verify the pinned running source with two separate subjects and demonstrate that OA1 passes without a clinical write by the reader.
-  [T006 evidence](../../../specs/006-openemr-read-assessment/evidence.md#2026-12-15--patient-authentication-and-consent) covers two authorized Patient and Encounter histories. Keep 2.2 open until assertion and provenance targets are also correlated on this surface.
+  [Controlled evidence](../../../specs/006-openemr-read-assessment/evidence.md#blocking-source-behavior) covers Patient, Encounter and Condition for both histories. Patient-scoped Provenance was refused on every attempt. No target could be correlated.
 - [x] 2.3 Record failing OA2 and OA3 cases for constant status and version, default confirmation, incomplete attribution, stale data, missing predecessors, repeat reads and ambiguous absence before implementing classification.
-- [ ] 2.4 Implement the comparisons. Show the passing cases and record the observed signing, confirmation, provenance, correction and withdrawal results against independent controls.
+- [x] 2.4 Implement the comparisons. Show the passing cases and record the observed signing, confirmation, provenance, correction and withdrawal results against independent controls.
 - [x] 2.5 Record failing OA4 cases for lost permission, ended link, incomplete evidence, unsafe output and interrupted cleanup before implementing decision and reporting logic.
-- [ ] 2.6 Implement the report and cleanup. Verify denial at the next decision, measured permission timing, no disclosure or publication, bounded retention and successful teardown on interruption.
+- [x] 2.6 Implement the report and cleanup. Verify denial at the next decision, measured permission timing, no disclosure or publication, bounded retention and successful teardown on interruption.
+
+The [observations](../../../specs/006-openemr-read-assessment/evidence.md#controlled-observations--2026-12-15)
+record the completed comparisons. Provenance remains unproven and prevents
+instance qualification. Neither the controller nor the offline positive
+controls can substitute for a patient-authorized target.
 
 ## 3. Qualification and disposition
 
 - [ ] 3.1 Exercise [all scenarios](specs/openemr-read-assessment/spec.md) against the disposable instance. Report each outcome with its controls, limits and redacted reason. Separate any unexecuted transitions and unit-only evidence.
-- [ ] 3.2 Rerun inherited and new cases. Require complete traceability and strict OpenSpec validation for this change and all changes. Record results and resolve local review findings with failing tests first.
+- [x] 3.2 Rerun inherited and new cases. Require complete traceability and strict OpenSpec validation for this change and all changes. Record results and resolve local review findings with failing tests first.
 - [ ] 3.3 Update both component pins together after the component revisions are available. Verify assembly checks, both private fetches and hosted results when published. Separate hosted coverage from local source and peer evidence.
 - [ ] 3.4 Obtain independent admission and explicit baseline 4.3 disposition on the reviewed revisions. Record outstanding limitations. Leave merge, site access, QA changes and archive outside this decision.

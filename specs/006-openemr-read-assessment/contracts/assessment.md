@@ -37,8 +37,10 @@ redirect or login cannot establish consent by itself.
 Only the generated patient's own access token may accompany a read. The
 reader checks the returned patient context against its independent fixture
 binding and checks scope and expiry. Its resource client carries no browser
-cookies. Restrict the real read exercise to two known resource paths for each
-patient. Verify each returned resource identity and encounter subject. Compare
+cookies. Restrict each patient to the known Patient, Encounter, Condition and
+Condition-specific Provenance resource paths. Validate the resource type,
+identifier, subject, encounter and any target. Reject duplicate JSON members
+and contradictory reference types. Compare
 the current binding again after the read and before use. An ended link refuses
 the held observation even when source permission may still exist. Keep patient
 denial, local link termination and source revocation distinct.
@@ -50,3 +52,41 @@ can include the nonce marker. Neither variation changes the required patient
 read scopes. Reject wider, missing or unrecognized privileges. Discard credentials,
 form data and responses in the disposable run. Only closed aggregate fields
 may leave it.
+
+## T008–T013 · Clinical controls and loss measurements
+
+The isolated controller authenticates the generated installation user, checks
+the source issue, signing and administration permissions and uses the release
+services. It selects the sole synthetic facility as the primary organization.
+Create an unsigned encounter and linked diagnosis without verification for
+each patient. Keep the second history unchanged. For the first, sign the
+encounter, explicitly confirm the diagnosis, correct it, repeat the read
+without a source action and finally set the correction to entered-in-error.
+Read back each action and verify signature ownership, signature integrity and
+the unchanged source control. The signing act and explicit diagnosis decision
+are separate synthetic actions. Neither establishes a real clinician identity.
+
+At each of six checkpoints, compare both patients' authorized Encounter,
+Condition and Provenance results. Keep fixture title markers distinct from
+coded clinical facts. Verify the confirmation terminology system. An
+unversioned target can contribute only to a negative comparison. Require
+stable organization references for that comparison. Do not treat source
+refusal as generic authorship or as evidence that an assertion was withdrawn.
+A missing target prevents completion. Keep the separate version-specific
+observer strict.
+
+Measure the following intervals with the monotonic clock, in whole milliseconds.
+
+* **baseline** covers a successful scoped read immediately before source revocation.
+* **permission** covers the first decision request after the controller verifies
+  that the source removed the selected grant and retained the other grant.
+  Discard any returned content and end that reader. The other patient must
+  remain readable.
+* **link** covers ending an independent local binding and checking it again
+  before using the held observation. The other binding remains valid.
+
+These are local request or decision durations. They do not bound revocation
+propagation in any deployment. An incomplete observation carries no inferred
+duration or credit for that decision. A controller or transport failure may
+retain earlier verified aggregate controls. A failed cleanup suppresses the
+report entirely.

@@ -206,3 +206,89 @@ both schema copies for each peer, lock, mapping and the original release,
 Composer inventory, runtime image and platform inputs. Both preflights
 passed including independent watchdog expiry and removal, read-only root,
 blocked egress, loopback, isolated trust and custody clocks.
+
+The inherited rerun passed 54 private cases, 39 Rust, 44 delivery,
+19 protocol, 11 native and 34 administration (201), plus both launcher
+checks. Before implementation the release run passed 62 of 72. The two
+new instance assertions found no scoped clinical counts and no permission
+clock. The existing completion check stayed red. Five boundary and two
+comparison tests lacked the reader controls and history module. A further
+receipt test rejected a valid expanded result, giving eight isolated
+test errors in the fast suite. Authentication and consent still passed.
+
+## Controlled observations · 2026-12-15
+
+Implemented T006–T013 against the same verified 8.6.0 archive. The CLI
+controller used the generated installer identity through the source's API
+password check, required signing, issue and administrative privileges, and
+selected the one fixture facility as the primary organization. All application
+state was disposable. The observer held only the four approved patient read
+scopes. No release patches, wider grant, alternate identity, search or exchange
+publication were used to obtain evidence.
+
+The controller used the [signature service](https://github.com/openemr/openemr/blob/0900a6230f1186322dd5c68cb807a58e9eca5aea/library/ESign/Api.php),
+[issue service](https://github.com/openemr/openemr/blob/0900a6230f1186322dd5c68cb807a58e9eca5aea/src/Services/PatientIssuesService.php)
+and [grant service](https://github.com/openemr/openemr/blob/0900a6230f1186322dd5c68cb807a58e9eca5aea/src/Services/TrustedUserService.php).
+The reader compared both histories at all [six checkpoints](contracts/assessment.md).
+The independent comparison history stayed unsigned, with no verification
+recorded and the original diagnosis. All observations below are specific to
+the patient-authorized interface in this release.
+
+| Scenario | Controlled observation and limit |
+| --- | --- |
+| OA1 · distinct histories | Supported for two authorized patients, distinct visits and distinct linked diagnoses. Each subject and encounter reference matched its known binding. Zero provenance targets could be read. Full OA1 stays open. |
+| OA1 · uncertain audience, subject or grant | Real unauthenticated requests and declined consent failed. Wrong build, changed authority, excess scope, conflicting types, duplicate members and incorrect targets use offline negative controls. No demographics were used for linking. |
+| OA2 · signing | Unsupported inference from status or version. The encounter remained finished with version 1 across an independently checked signature. |
+| OA2 · verification | Unsupported inference from verification alone. Both missing source verification and explicit source confirmation projected as confirmed in the same terminology system. |
+| OA2 · attribution | Unproven. Both histories received the exact patient-access refusal at every checkpoint. Neither an organization nor a clinician and revision could be observed. Positive attestation comparisons are offline only. |
+| OA3 · correction and repeat | Unsupported inference from version. The corrected text marker changed on the same assertion and repeated unchanged. The projected version stayed 1. There was no distinct predecessor and successor pair in that field. No code was inferred from free text. |
+| OA3 · withdrawal and absence | Unsupported inference from version. Explicit entered-in-error was visible but the label remained 1 and could not identify the exact retired revisions. A missing resource never substitutes for a retraction. Exact synthetic target sets and absence cases are offline controls. |
+| OA4 · separate losses | Supported for the measured decisions. The first request after verified revocation was denied. The unaffected patient's independent grant stayed usable. Ending a separate local link blocked use of an observation already held. |
+| OA4 · incomplete observation | Both real runs reported missing provenance, retained the independent results and withheld completion. Offline faults covered transport, controller failure, interruption, unexpected output and unverified teardown. |
+| OA4 · cleanup | Under the normal isolation settings, a separate interruption harness added only a checkpoint and pause in the in-memory worker after both grants and initial reads. The launcher propagated the interrupt, and an independent Docker query confirmed the namespace absent. This probe supplied no clinical evidence. The independent watchdog and retention probes also passed. |
+
+### Blocking source behavior
+
+All twelve direct Provenance reads in the six paired comparisons returned
+HTTP 400 with the release's exact patient-scoped access refusal. The
+[direct route](https://github.com/openemr/openemr/blob/0900a6230f1186322dd5c68cb807a58e9eca5aea/apis/routes/_rest_routes_fhir_r4_us_core_3_1_0.inc.php#L1279)
+passes the patient binding. The
+[shared reader](https://github.com/openemr/openemr/blob/0900a6230f1186322dd5c68cb807a58e9eca5aea/src/Services/FHIR/FhirServiceBase.php)
+requires a declared patient access model that the
+[Provenance service](https://github.com/openemr/openemr/blob/0900a6230f1186322dd5c68cb807a58e9eca5aea/src/Services/FHIR/FhirProvenanceService.php)
+does not supply. Reject unrelated errors and malformed successes.
+Do not infer missing authorship from denied access. A different release
+or read scope would require separate review and an owner decision.
+
+### Local review and rerun
+
+The initial failing tests are at code 43e55fc. Follow-up tests at 14b47fc
+distinguished generated title markers, the exact denial and incomplete
+receipts. Local review of e521473 covered architecture, runtime cost, privacy,
+tests, static quality, contracts, integrity, reliability and maintainability.
+The red review checkpoint ec47233 had four failures and ten errors before
+the fixes. Code 1586a04 now checks terminology and references in memory,
+rejects duplicate members and non-boolean attestation, measures all three
+intervals, bounds partial reports, suppresses diagnostics and streams the
+verified archive into the payload. The tests also check the exact action
+sequence, target ambiguity, cleanup predicate, label, removal and recheck.
+A provenance failure no longer masks the four other clinical assertions.
+
+On 1586a04 all 83 offline cases passed. With the verified archive, 87 of
+88 passed, none skipped. Only test_disposable_source failed, as required
+by the missing target. The observed baseline, post-loss and local checks
+were 31, 24 and 0 ms respectively. A separate CLI run returned 2 with no
+stderr and the same verdicts at 30, 23 and 0 ms. Zero represents under
+one millisecond at the reporting resolution. Both runs confirmed teardown.
+These results do not establish exchange eligibility, a deployment latency
+guarantee, or evidence about a live site.
+
+The final inherited rerun on code 1586a04 passed all 201 cases (54 private,
+39 Rust, 44 delivery, 19 protocol, 11 native, 34 administration) and both
+launcher checks. All 15 identifiers and 17 tasks mapped, nine trace mutation
+tests and both path tests passed. Naming, manifest, phase 1, prerequisites,
+strict validation of the selected change and all three OpenSpec changes
+passed. The local assembly references both components together. Hosted
+verification, T017 admission and baseline 4.3 disposition remain open.
+The local rerun does not close the failed instance gate or authorize
+publication, QA changes or merge.

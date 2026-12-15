@@ -31,10 +31,14 @@ python3 -IB -m unittest discover -s code/assessment -k test_patient_authenticati
 
 A fresh run must see both unauthenticated reads denied, a patient denial
 with no issued code, two independently approved patient grants and two
-matched Patient and Encounter pairs. End the first local link between
-read and use. The second patient must remain readable. Registration alone
-is insufficient. Keep the full clinical assertion enabled. It still fails
-while the remaining controls are unproven. For independent offline controls run
+matched Patient, Encounter and Condition histories. Check both histories at
+the [six checkpoints](contracts/assessment.md). End one independent local
+link between read and use. Separately withdraw the source grant for the first
+patient and require the other patient to remain readable. Inspect all three
+relative times. Keep the full clinical assertion enabled. The pinned release
+refuses patient-scoped Provenance reads, so a successful test of that refusal
+still leaves the full qualification test red. Never expand the patient scopes
+or substitute controller evidence. For independent offline controls run
 `env -u OPENEMR_ARCHIVE python3 -IB -m unittest discover -s code/assessment`.
 A skipped instance never counts as a completed assessment. Destroy each namespace
 after its run. Never attempt to reuse a previous identity or transfer run data.
