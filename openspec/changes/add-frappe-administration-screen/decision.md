@@ -6,8 +6,16 @@ Brett Heap selected the following direction in the project conversation.
 
 > A. Frappe administration screen for the seven existing operations, verified with synthetic browser sessions
 
-This selects the subject of the [proposal](proposal.md). Ratification of
-the proposal, design, capability requirements and handoff gates is pending.
+This selects the subject of the [proposal](proposal.md). Brett Heap ratified the
+[exact proposed revision](https://github.com/opensoft/openHealthHub-spec/tree/373cc42275b28cf3efd3a2b675b0a1c0d43ffb10/openspec/changes/add-frappe-administration-screen)
+in the project conversation on 2026-12-15 at local specification commit
+`373cc42275b28cf3efd3a2b675b0a1c0d43ffb10`.
+
+> A. Ratify 008 as written and continue under the approved checkout exception
+
+This covers the proposal, design, six requirements with fourteen scenarios
+and the handoff gates. Spec Kit follows this decision. Qualification
+requires all entry gates before tests and failing tests before each change.
 
 ## Temporary checkout exception
 

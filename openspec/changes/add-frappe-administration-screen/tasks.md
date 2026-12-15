@@ -1,7 +1,7 @@
 ## 1. Authority and Spec Kit handoff
 
-- [ ] 1.1 Record the owner's decision on the exact proposed revision in [decision.md](decision.md). Verify the revision, limits and continuing applicability of the constitution, Phase 2 decisions and 006 disposition before implementation.
-- [ ] 1.2 Verify all three starting commits and matching branches under the 008-only checkout exception. Set `SPECIFY_FEATURE=008-frappe-administration-screen` and `SPECIFY_FEATURE_DIRECTORY=spec/specs/008-frappe-administration-screen` explicitly. Check the original 002 snapshot and verify exact restoration after every run.
+- [x] 1.1 Record the owner's decision on the exact proposed revision in [decision.md](decision.md). Verify the revision, limits and continuing applicability of the constitution, Phase 2 decisions and 006 disposition before implementation.
+- [x] 1.2 Verify all three starting commits and matching branches under the 008-only checkout exception. Set `SPECIFY_FEATURE=008-frappe-administration-screen` and `SPECIFY_FEATURE_DIRECTORY=spec/specs/008-frappe-administration-screen` explicitly. Check the original 002 snapshot and verify exact restoration after every run.
 - [ ] 1.3 Complete Spec Kit specify, clarify, plan and tasks in order. Verify both constitution checks, the requirements checklist, prerequisites with tasks and a task and check for every requirement. Record read-only analysis separately and resolve conflicts before implementation.
 
 ## 2. Before any test suite

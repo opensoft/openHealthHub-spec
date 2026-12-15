@@ -1,6 +1,6 @@
 # Feature 008 · Frappe administration screen
 
-**Proposed 2026-12-15.** The [owner record](decision.md) distinguishes
+**Ratified 2026-12-15.** The [owner record](decision.md) distinguishes
 scope selection and checkout permission from ratification of this change.
 
 ## Why
