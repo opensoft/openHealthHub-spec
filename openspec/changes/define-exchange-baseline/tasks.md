@@ -26,5 +26,8 @@
 Brett Heap accepted the synthetic evidence for 4.1 and 4.2 on 2026-12-14.
 [Decision A](../assess-openemr-read-only/owner-ratification.md) authorizes
 the [read-only assessment](../assess-openemr-read-only/proposal.md) under
-4.3. The assessment and its disposition remain open. Site access, QA changes
-and routing require separate authority.
+4.3. The [2026-12-15 amendment](../assess-openemr-read-only/owner-ratification.md#006-amendment--negative-assessment-of-openemr-860)
+records OpenEMR 8.6.0 as ineligible on the assessed interface. The negative
+assessment is complete. Closure of 4.3 awaits independent admission and
+explicit disposition on the reviewed revisions under T017. Site access,
+QA changes and routing require separate authority.

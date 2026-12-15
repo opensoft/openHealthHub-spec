@@ -26,7 +26,7 @@ admission. Proceed to input verification and isolated preflight before testing.
 
 This record follows the separate read-only analysis of the approved 006
 amendment. The original record above describes the earlier proposal.
-All 11 scope and implementation artifacts aligned with the selected path,
+All 12 artifacts (five OpenSpec and seven Spec Kit) aligned with the selected path,
 four stories, 15 FR/SC identifiers and 17 tasks. Coverage was 100 percent.
 No duplicate identifiers, unmapped tasks, unresolved ambiguities, broken
 local links, critical findings or constitution conflicts were found.

@@ -18,11 +18,11 @@ No shared database access for the observer, write scope, export or exchange sink
 | Source permission | First post-loss denial after success with unaffected control | Transport loss supplies no denial |
 | Local link | Fresh denial between read and use | A cached grant cannot extend authority |
 
-Report only enumerated capabilities, verdicts and reason codes and bounded relative
-times in milliseconds. A result is complete only with all required source exercises
-and verified cleanup. Never echo raw errors. Discard all raw materials at teardown,
-always within 24 hours. Do not persist per-run reports. Redacted audit output expires
-within 30 days. Commit reproducible procedures and aggregate conclusions only.
+Report only fixed aggregate controls and counts, enumerated capabilities,
+verdicts, reason codes and bounded relative times in milliseconds. A completed
+assessment requires all source exercises and verified cleanup. Never echo raw
+errors. Discard all raw materials at teardown, always within 24 hours. Do not
+persist per-run reports. Redacted audit output expires within 30 days. Commit reproducible procedures and aggregate conclusions only.
 
 ## T006 · Patient consent in the disposable release
 
@@ -126,6 +126,7 @@ cannot substitute for the six-step comparison or the exact refusal reason.
 | `disposition` | ineligible | inconclusive |
 | `clinical_eligible` | false | false |
 | `report.complete` | false, because no target was read | Original direct evidence check |
+| `provenance_refusals` | 12 after verifying six per patient | Omit unless both counts and the full paired comparison are verified |
 | Provenance | unproven, patient-scope-denied | Only the actual observation may be credited |
 
 Exit 0 only for a verified negative assessment. Exit 2 for a reportable

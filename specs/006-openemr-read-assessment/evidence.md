@@ -388,3 +388,71 @@ retention boundaries and independent watchdog removal. Checked constitution
 updating the scope, decision, plan and task descriptions, completed
 [read-only analysis](analysis.md#amendment-analysis--2026-12-15) and strict
 OpenSpec validation for the selected change and all three changes.
+
+## Verified negative assessment of 8.6.0
+
+**OpenEMR 8.6.0 is ineligible as a trusted clinical source on the tested
+patient-authorized interface.** This completes the amended assessment only.
+The [owner decision](../../openspec/changes/assess-openemr-read-only/owner-ratification.md#006-amendment--negative-assessment-of-openemr-860)
+keeps every clinical evidence requirement in force.
+
+### Tests and observations on 2026-12-15
+
+After the entry checks, the 201 inherited cases and both launcher checks
+passed. With the amended specification at 92d6619, the first run of the new
+tests against a1d02a0 ran 103 cases with three failures and seven errors.
+The earlier reporter lacked the separate outcome and subject counts and
+accepted a denial label alone. Two additional focused cases reproduced
+acceptance of a duplicate verdict and a numeric cleanup receipt. All failing
+tests were committed in 53f946c before the implementation in 2c0b268.
+
+On 2c0b268 all 99 offline cases passed. Enabling the verified release ran
+105 tests with zero failures, errors or skips. A separate installation
+through the [command line](quickstart.md#disposable-source-procedure)
+independently reproduced the same outcome and exited 0. Both runs verified
+cleanup, reported `assessment_complete=true`, `disposition=ineligible`,
+`clinical_eligible=false` and `report.complete=false`. Exit 0 means the
+controlled negative finding was reproduced. It carries no clinical authority.
+
+| Requirement | Result on both disposable installations |
+| --- | --- |
+| OA1 | Two distinct, authorized histories. All 36 mismatched bindings rejected locally. Six exact patient-scope refusals per patient. Zero readable Provenance targets. |
+| OA2 | Constant fields failed to distinguish signing and explicit confirmation. Provenance remained unproven with reason `patient-scope-denied`. No clinician or revision was inferred. |
+| OA3 | Correction, repeated read and withdrawal were exercised with an unchanged control. Constant labels established neither succession nor the withdrawal set. |
+| OA4 | The first decision after source withdrawal and the separate link check both denied use. The other patient retained access. No clinical event was published. |
+
+The successful pre-withdrawal reads took 44–54 ms. The first post-withdrawal
+decisions took 26–30 ms. Both local link decisions took less than one
+millisecond at the measured resolution. These observations are local to the
+fixtures. No deployment timing guarantee follows.
+
+Explicit revision-bound clinical attestation was never observed. Positive
+classifier controls, alternate response patterns and ambiguous or missing
+predecessors remain offline evidence. A separate offline sweep varied the
+two refusal counts independently from 0 through 12 with all other controls
+fixed. Of 169 pairs, 168 were rejected and only six per subject reproduced
+the negative outcome. No patient-scoped target was supplied by those checks.
+
+### Local review and validation of the amendment
+
+A separate interruption after both subjects authenticated propagated the
+cancellation and removed the disposable instance. Local review checked
+the typed refusal counters, receipt fields, rejection of duplicate keys,
+cleanup and the distinction between assessment and direct evidence. The
+clinical predicate, history comparison, fixture controller, router and
+shared clinical contracts match the pre-amendment revision byte for byte.
+The earlier panel review covered its recorded revision only.
+
+The final rerun on 2c0b268 passed 201 inherited cases across 54 private
+comparisons, 39 Rust cases, 44 delivery cases, 19 protocol cases, 11 native
+cases and 34 administration cases. Both launcher checks passed separately.
+The 105 assessment cases bring the total to 306. Trace validation covered
+all 15 identifiers, 17 tasks and four stories. Nine trace tests, two path
+tests, naming, manifest, Phase 1 and prerequisite checks passed. Strict
+OpenSpec passed for the selected change and for all three changes.
+
+[OpenSpec 2.2 and 3.1](../../openspec/changes/assess-openemr-read-only/tasks.md)
+are complete under the amendment. T016 and OpenSpec 3.3 still require hosted
+verification of the paired revisions. T017, OpenSpec 3.4 and baseline 4.3
+await independent admission and explicit baseline disposition. No publication,
+clinical use, QA change, merge or archive is authorized by this result.

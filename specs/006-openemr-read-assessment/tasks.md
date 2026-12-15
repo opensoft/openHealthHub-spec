@@ -38,8 +38,8 @@ Verify a changed assertion against a stable repeat and a known withdrawn set.
 
 Independently lose authority between read and use and interrupt the launcher.
 
-- [x] T011 [US4] Write failing revocation, negative disposition, output and teardown cases in code/assessment/test_assess.py and code/assessment/test_history.py [FR-008, FR-009, FR-010, SC-004, SC-005]
-- [x] T012 [US4] Enforce fresh decisions and bounded evidence in code/assessment/assess.py and the approved negative assessment in code/assessment/source.py and code/assessment/consent.py [FR-008, FR-009, SC-004, SC-005]
+- [x] T011 [US4] Write failing revocation, negative disposition, output and teardown cases in code/assessment/test_assess.py, code/assessment/test_history.py and code/assessment/test_disposition.py [FR-008, FR-009, FR-010, SC-004, SC-005]
+- [x] T012 [US4] Enforce fresh decisions and bounded evidence in code/assessment/assess.py and the approved negative assessment in code/assessment/source.py, code/assessment/instance.py and code/assessment/consent.py [FR-008, FR-009, SC-004, SC-005]
 - [x] T013 [US4] Enforce isolation and verified cleanup in code/assessment/source.py [FR-010, SC-005]
 
 ## Verification
