@@ -1,4 +1,4 @@
-# 005 qualification record Â· 2026-12-14
+# 005 qualification record Ã‚Â· 2026-12-14
 
 ## Scope and selection
 
@@ -62,7 +62,7 @@ The [baseline tasks](../../openspec/changes/define-exchange-baseline/tasks.md) h
 
 Two disposable synthetic relationships exercised the Rust service. The Frappe method used a synthetic request context and scoped channel. No bench, site or live session was installed. The clock probes simulate 24 hours and day 30. A 300-second watchdog bounds actual execution. Hosted fixtures exclude the private peer inputs. T017 and OpenSpec 1.4 remain pending. No merge or archive.
 
-## T016 Â· Assembly and hosted validation Â· 2026-12-14
+## T016 Ã‚Â· Assembly and hosted validation Ã‚Â· 2026-12-14
 
 The [first assembly commit](https://github.com/opensoft/openHealthHub/commit/3f34f2b8e2fa2376915f39a8f756f19b582a085e) moved both gitlinks, commit pins and tree digests together. Both digest calculations agreed with the GitHub trees. The assembly workflow obtained a read-only App token, fetched both private submodules and recomputed both pins. Naming, manifest, Phase 1 coverage and two feature selection tests also passed locally.
 
@@ -76,7 +76,7 @@ The hosted spec job passed all seven traceability tests and both strict changes.
 
 SonarCloud reported failed analysis without a reason in its GitHub summary. Sourcery skipped all three private repositories on the public-only plan. These limitations have no 005 waiver. Review was local. No hosted Codex review was requested. This record describes the initial assembled revisions. Revalidate the specification and assembly after the evidence update. T017 requires a separate owner decision on the reviewed heads.
 
-## Hosted Codex review follow-up · 2026-12-14
+## Hosted Codex review follow-up - 2026-12-14
 
 Codex reviewed the initial [specification](https://github.com/opensoft/openHealthHub-spec/pull/6#issuecomment-7716937245) at `c253c87368654fa9738ffa871c5805fcf8cb7ef2` and [assembly](https://github.com/opensoft/openHealthHub/pull/6#issuecomment-7716937813) at `a1bbfbb99168c95161c301e8a0dfa89b9e477f76` without findings. The [code review](https://github.com/opensoft/openHealthHub-code/pull/4#discussion_r4921648271) at `f24006435c45865af277337b4df58cd6035e809c` found that a PostgreSQL lease claim could hold the control journal lock while waiting for a row, delaying direct pause or participant revocation.
 
@@ -86,4 +86,6 @@ Codex reviewed the initial [specification](https://github.com/opensoft/openHealt
 
 The preflight and private profile checks passed again, including the watchdog, 45 private peer cases and eight comparison cases. Both launcher checks and 39 locked Rust cases passed. PostgreSQL delivery passed 44. The running HTTPS service passed 19 protocol, 11 private native and 33 administration cases. Total runtime qualification was **200 of 200**, comprising 165 inherited and 35 added cases. Strict OpenSpec, seven traceability tests and assembly validation are rerun after this evidence update.
 
-Hosted code validation and review of the updated heads are recorded separately below. T017 remains pending.
+The [fresh specification review](https://github.com/opensoft/openHealthHub-spec/pull/6#issuecomment-7718035915) at `09200d4e5ffcac8d35d4526c7ebf8a2725487781` found no issues. The [fresh code review](https://github.com/opensoft/openHealthHub-code/pull/4#pullrequestreview-6341828772) at `a201e961cc03363001882257cfc493a3fbc0b94e` identified a first-attempt queued retry that could dispatch after the initiating operator grant expired. [8aeae67](https://github.com/opensoft/openHealthHub-code/commit/8aeae67cd7a8f1b25693abee87db2cde58f10112) added an expiry-during-grant test. It failed because one dispatch occurred. [8064e7e](https://github.com/opensoft/openHealthHub-code/commit/8064e7e89ae3a9855a93f1aa4f00e0e0f52c8029) requires the operator grant at the claim commit even for a first attempt and rechecks the initiating identity under the send fence. The targeted expiry and contention tests passed.
+
+The final preflight, watchdog, 45 private peer and eight comparison cases passed on committed code `8064e7e`. Both launchers, all 39 locked Rust cases, 44 PostgreSQL delivery cases, 19 protocol cases, 11 native cases and **34 administration cases** passed. Total runtime qualification was **201 of 201**, with 165 inherited and 36 added. Strict OpenSpec and assembly pins require another check after this evidence update. Hosted code validation and review of the latest heads remain subject to readback. T017 remains pending.
