@@ -19,6 +19,17 @@
 
 ## 4. Deferred to a separate implementation change
 
-- [ ] 4.1 Implement authenticated services, durable PostgreSQL replay state and an administration API.
-- [ ] 4.2 Prove behavior through the running Rust server and a separate pilot receiver before any routing decision.
-- [ ] 4.3 Assess OpenEMR read-only capabilities after first-pair parity.
+- [x] 4.1 Implement authenticated services, durable PostgreSQL replay state and an administration API.
+- [x] 4.2 Prove behavior through the running Rust server and a separate pilot receiver before any routing decision.
+- [x] 4.3 Assess OpenEMR read-only capabilities after first-pair parity.
+
+Brett Heap accepted the synthetic evidence for 4.1 and 4.2 on 2026-12-14.
+[Decision A](../assess-openemr-read-only/owner-ratification.md) authorizes
+the [read-only assessment](../assess-openemr-read-only/proposal.md) under
+4.3. The [2026-12-15 amendment](../assess-openemr-read-only/owner-ratification.md#006-amendment--negative-assessment-of-openemr-860)
+records OpenEMR 8.6.0 as ineligible on the assessed interface.
+
+On 2026-12-15 Brett Heap [admitted feature 006 under T017 and closed
+4.3](../assess-openemr-read-only/006-admission.md) as a completed negative
+assessment on the reviewed revisions. The clinical evidence remains
+incomplete. Site access, QA changes and routing require separate authority.

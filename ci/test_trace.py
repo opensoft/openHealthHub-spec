@@ -25,6 +25,14 @@ class Trace(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 runpy.run_path(str(TRACE), run_name="__main__")
 
+    def test_assessment_unmapped(self):
+        self.check("[FR-008, FR-009, SC-004, SC-005]", "",
+                   TRACE.parents[1] / "specs/006-openemr-read-assessment/tasks.md")
+
+    def test_assessment_story(self):
+        self.check("T009 [US3]", "T009 [US8]",
+                   TRACE.parents[1] / "specs/006-openemr-read-assessment/tasks.md")
+
     def test_management_audit(self):
         self.check("[FR-006, FR-007, FR-008, SC-003]", "[FR-099]",
                    TRACE.parents[1] / "specs/005-exchange-administration/tasks.md")
