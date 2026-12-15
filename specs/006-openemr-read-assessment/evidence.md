@@ -292,3 +292,19 @@ passed. The local assembly references both components together. Hosted
 verification, T017 admission and baseline 4.3 disposition remain open.
 The local rerun does not close the failed instance gate or authorize
 publication, QA changes or merge.
+
+## Direct-read refusal and identity controls · 2026-12-15 entry
+
+Rechecked [checkout authority](../../openspec/changes/assess-openemr-read-only/owner-ratification.md#remaining-006-checkout-authority)
+and preserved all three 002 commits and 13 pending files. The three origin
+main references still matched the approved baseline. Started with clean
+006 assembly cdcdbe1, spec 8bdc589 and code 1586a04. Before testing verified
+the explicit selection, constitution 1.0.0, prerequisites, five checklist
+items, read-only analysis, ten core hashes, all 15 identifiers and 17 tasks.
+Both gitlinks and tree digests, all 11 shape files, lock, mapping, six peer
+heads, four links and both copies of each schema matched. Strict OpenSpec
+passed on the selected change and on all three changes. Reverified the
+release and runtime digests, 187 packages and 40 platform checks. The exact
+source image and delivery preflights passed including loopback, no external
+routes, fresh trust, bounded retention, independent expiry and removal.
+The approved release, patient grant and direct-read paths stay fixed.
