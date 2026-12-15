@@ -168,5 +168,50 @@ checks, both feature-path cases, manifest, repository naming and Phase 1
 checks passed. The locked 80-package npm installation with scripts disabled
 ran OpenSpec 1.12.0 under Node 22.24.0. Strict validation passed for 007 and
 all four changes. Local code and spec commits are on `007-frappe-integration`.
-The assembly's main pins remain unchanged until authorized publication.
-No hosted result, admission, clinical use, merge or archive is claimed.
+At local qualification the assembly still pinned the main revisions.
+Admission, clinical use, merge and archive remain outside this record.
+
+## T016 hosted validation
+
+The [publication decision](../../openspec/changes/verify-frappe-sessions/decision.md#t016-publication)
+covers these three ready-for-review PRs against the verified main branches.
+The following runs cover the initial publication, before this evidence
+update. The PR checks show subsequent runs on the updated specification
+and its assembly pin. The code revision stays fixed.
+
+| PR | Initial commit | Project workflow |
+| --- | --- | --- |
+| [Specification #8](https://github.com/opensoft/openHealthHub-spec/pull/8) | [0b4fb59](https://github.com/opensoft/openHealthHub-spec/commit/0b4fb5977d44d5742d1c7bceccf77ba3223e8bb5) | [Specification contracts passed](https://github.com/opensoft/openHealthHub-spec/actions/runs/49635175611) |
+| [Code #6](https://github.com/opensoft/openHealthHub-code/pull/6) | [4a64ed0](https://github.com/opensoft/openHealthHub-code/commit/4a64ed0f9d1c168941e455549c9f491321634a68) | [Rust acceptance passed](https://github.com/opensoft/openHealthHub-code/actions/runs/49635182597) |
+| [Assembly #8](https://github.com/opensoft/openHealthHub/pull/8) | [a41afea](https://github.com/opensoft/openHealthHub/commit/a41afeadb6a5f8ec8dfacf6567fd285b19819dab) | [Private pin validation passed](https://github.com/opensoft/openHealthHub/actions/runs/49635322026) |
+
+The code workflow ran preflight, Rust, delivery and exchange on 2026-12-15.
+The exchange log records 19 protocol cases and 34 administration cases
+with zero failures. The installed
+Frappe run and its 14 launcher and input checks remain local evidence.
+The offline assessment job reported one skip. No hosted result is claimed
+for installed OpenEMR or private peer comparisons.
+
+The assembly advanced both gitlinks, both commit fields and both recursive
+tree digests in one commit. The read-only GitHub App fetched both private
+revisions. The log confirmed both gitlinks, both digests and all 11 protected
+files. Local review found no assembly issues. The diff from main contains
+only the plan link, the two gitlinks and the two manifests. All 254 published
+tree entries matched their local counterparts.
+
+### Open issues before admission
+
+SonarCloud cancelled all three checks. GitHub reported that the last
+analysis failed without establishing a cause. The specification and assembly
+checks returned zero annotations. The [code check](https://github.com/opensoft/openHealthHub-code/runs/152867111426)
+returned six failure annotations and two warnings. These remain open.
+
+- Cognitive complexity exceeds 15 in `frappe_qualification/run.py`
+  (`cleanup` 21, `main` 27), `exchange_admin/exchange_admin/api.py`
+  (`submit` 20) and `exchange_admin/exchange_admin/session.py` (`protect` 36).
+- The launcher repeats the literals `site.py` and `controller.py` three times each.
+- The Dockerfile warnings request a shorter install line and sorted packages.
+
+Sourcery skipped all three private repositories under its public-only plan.
+No 006 exception carries over. T017 remains on hold pending independent
+admission on reviewed revisions with the outstanding limits recorded.

@@ -14,7 +14,7 @@ The decision applies to those exact files as proposed.
 > A. Ratify 007 as written and continue under the approved checkout exception
 
 This permits Spec Kit and test-first work subject to every entry gate.
-QA changes, publication, admission, merge and archive remain on hold.
+At ratification, QA changes, publication, admission, merge and archive were on hold.
 
 ## Checkout exception
 
@@ -41,3 +41,13 @@ The [Phase 2 decisions](../add-exchange-runtime/owner-ratification.md)
 and [006 admission](../assess-openemr-read-only/006-admission.md) supply
 constraints and historical evidence. Previous check exceptions do not carry
 forward. Keep QA, live routes and site access unchanged.
+
+## T016 publication
+
+On 2026-12-15 Brett Heap authorized publication in the project conversation.
+
+> I approve publishing all three 007 PRs for T016. Update the assembly pins, run hosted checks and report remaining blockers. Restore 002 exactly. Hold T017, keep QA unchanged and do not merge or start 008.
+
+The [hosted results and outstanding issues](../../../specs/007-frappe-integration/evidence.md#t016-hosted-validation)
+are recorded separately from local qualification. T017 remains on hold.
+No exception for 007, merge, archive, live access or QA change was approved.

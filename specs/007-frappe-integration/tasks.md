@@ -46,7 +46,7 @@ All paths are assembly-relative. Record evidence under `spec/specs/007-frappe-in
 
 - [x] T014 Repeat inherited and installed cases, evidence and negative checks in spec/specs/007-frappe-integration/evidence.md [SC-001, SC-002, SC-003, SC-004, SC-005]
 - [x] T015 Verify strict OpenSpec and traceability, review both component branches and record findings and retests in spec/specs/007-frappe-integration/evidence.md [SC-001, SC-004]
-- [ ] T016 When authorized publish, update contracts/spec-pin.yaml and contracts/code-pin.yaml with both gitlinks, review assembly and verify hosted private reads [FR-009, SC-005]
+- [x] T016 When authorized publish, update contracts/spec-pin.yaml and contracts/code-pin.yaml with both gitlinks, review assembly and verify hosted private reads [FR-009, SC-005]
 - [ ] T017 Obtain and record independent admission in spec/openspec/changes/verify-frappe-sessions/decision.md on the reviewed revisions [SC-001, SC-002, SC-003, SC-004, SC-005]
 
 ## Dependencies and opportunities to parallelize
