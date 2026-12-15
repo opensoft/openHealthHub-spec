@@ -573,3 +573,87 @@ This records the runs on the revisions above. Revalidate the specification
 and assembly after committing this evidence. No hosted Codex review was
 requested. T017 and baseline 4.3 require separate decisions. The clinical
 exclusion remains in force. No QA change, merge or archive.
+
+## 006 review follow-up · 2026-12-15 entry
+
+Before testing, confirmed all three main revisions, 002 inventory and
+published heads. Selected 006 at assembly 61ae555, code be9b121 and
+specification d2d55d0. The 12 scope and implementation artifacts, constitution,
+ten core hashes, five checklist items, explicit prerequisites, all 15 identifiers
+and all 17 task mappings checked out. Strict OpenSpec passed for this change
+and all three changes. Recomputed both pins and tree digests, 11 shape hashes,
+six private heads, four gitlinks, schemas and copies, lock, mapping, release,
+187 dependencies, 40 platform requirements and image inventory. Both isolation
+preflights passed, including loopback, blocked egress, new trust, retention
+limits, normal cleanup and watchdog removal after forced expiry. T017 is
+still open. The review work falls under OA4 and T011–T015.
+
+### Local review of all three PRs
+
+Reviewed [specification #7](https://github.com/opensoft/openHealthHub-spec/pull/7),
+[code #5](https://github.com/opensoft/openHealthHub-code/pull/5) and
+[assembly #7](https://github.com/opensoft/openHealthHub/pull/7) locally
+against their respective main revisions. The PR panel covered architecture,
+resource use, privacy, test coverage, static quality, contracts, data
+integrity, reliability and maintainability. It examined the changed Python
+and PHP paths, acceptance tests, OpenSpec and Spec Kit records, workflow
+coverage and both component pins. There were no unresolved hosted threads
+on the original heads.
+
+The already requested hosted reviews reported no major findings on
+[specification d2d55d0](https://github.com/opensoft/openHealthHub-spec/pull/7#issuecomment-7741387850),
+[code be9b121](https://github.com/opensoft/openHealthHub-code/pull/5#issuecomment-7741396134)
+and [assembly 61ae555](https://github.com/opensoft/openHealthHub/pull/7#issuecomment-7741381411).
+Those receipts apply only to those commits. The follow-up review is local.
+No hosted review or automated check supplies admission.
+
+### Review findings and tests first
+
+After all 201 inherited cases and both launcher checks passed, 40189a8
+reproduced a conflicting grant reported as a missing control and an
+operator exit converted into a controller refusal. The private-storage and
+observer tests also lacked their implementation. An independent disposable
+launch confirmed that the worker used the shared temporary root directly.
+The two assessment-image preflight tests in 2ad6eac then failed because
+the command was absent.
+
+Implementation f609bf9 preserves ambiguous identity with zero history or
+clock credit and propagates operator exits. A failed fixture still ends
+the affected exercise. The launcher uses a fresh owner-only working
+directory under the private volatile mount. The [preflight command](quickstart.md#assessment-image-preflight)
+and [observer measurement](contracts/assessment.md#observer-check) are
+now reproducible from the repository. On follow-up, both controller-file
+cases in d4dc94d failed. Revision 838e4f7 added those paths to the
+measurement. All four observer tests passed. The local recheck found no
+remaining issue with those corrections.
+
+The review also identified exception assertions that could pass on
+fixture construction. A local syntax-tree check counted 16 such assertions
+on be9b121. The revised tests each isolate the operation under test.
+Report assembly and HTTP request preparation were split into smaller
+functions. A local comparison of 1,745 complete, partial and altered
+receipt variants found identical classifications before and after the
+reporting refactor. The image, release, clinical eligibility decision,
+patient scopes and peer contracts did not change.
+
+### Local validation after review
+
+The final 838e4f7 release run passed 120 cases with zero skips, comprising
+114 offline tests and six installation tests. The separate CLI reproduced
+the ineligible outcome and exited 0. Both installations denied all 12
+Provenance reads, rejected all 36 mismatched local bindings, supplied zero
+targets and removed the disposable worker. The successful reads took
+48–53 ms, the next requests after grant loss took 32–45 ms and local
+denials took less than one millisecond. No clinical authority resulted.
+
+The inherited rerun passed 54 private comparisons, 39 Rust cases, 44 delivery
+cases, 19 exchange cases, 11 native and 34 administration cases, plus both
+separate launcher checks. The final observer-file extension touched only
+the assessment and its tests. Total local runtime qualification was 321
+cases. The assessment-image preflight independently verified expiry at
+137, normal exit at 0 and removal of both namespaces. No worker remained.
+
+Recheck the project workflows on the updated heads. The T016 record
+above identifies the original published revisions. SonarCloud and Sourcery
+limitations remain open for this feature. T017 and explicit baseline 4.3
+disposition remain pending. No deployment, merge or archive is authorized.

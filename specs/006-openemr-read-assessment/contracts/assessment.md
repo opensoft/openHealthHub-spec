@@ -89,13 +89,33 @@ These are local request or decision durations. They do not bound revocation
 propagation in any deployment. An incomplete observation carries no inferred
 duration or credit for that decision. A controller or transport failure may
 retain earlier verified aggregate controls. A failed cleanup suppresses the
-report entirely.
+report entirely. A controller process returning failure leaves the
+exercise incomplete. An operator exit propagates and triggers teardown.
+
+## Observer check
+
+Each worker uses a new owner-only directory in volatile storage for the
+archive, transient controller files, private database, sessions and trust.
+Inside the worker, a Python audit hook operates from the start of the
+observation through its last decision. It counts connections to the fixed
+TLS front and its loopback backend. It requires the five controller actions
+in order (sign, confirm, correct, withdraw and revoke) on a completed run.
+An unexpected connection, process launch or direct Python open under the
+source, database or controller paths invalidates the observation. A stopped run earns
+no credit for any unexecuted step. No raw event, address, file or argument
+is included in the report.
+
+The hook measures Python events during this interval. It cannot establish
+OS isolation between roles, inspect native code or substitute for the
+independent image preflight. The observer and controller run under the
+same unprivileged OS account. Follow the [reproduction procedure](../quickstart.md#assessment-image-preflight).
 
 ## Complete reads and initial failures
 
 Both the loopback server and client must receive the complete declared
 response before accepting any result. A short body is a transport failure,
-even when its contents parse. An initial identity contradiction reports
+even when its contents parse. A grant naming another patient or any
+other initial identity contradiction reports
 `ambiguous`. An initial transport failure reports `transport`. Neither
 earns evidence, a history count or a duration. For the offline versioned
 observer, require the expected encounter independently of the Condition
