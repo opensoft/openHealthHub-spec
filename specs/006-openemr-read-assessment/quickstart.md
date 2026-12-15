@@ -5,3 +5,24 @@
 3. Run `python3 -IB code/ci/delivery.py --preflight`. Stop on any drift or missing probe. Follow steps 3–4 of [005](../005-exchange-administration/quickstart.md) including the private check with the selection above. Require 201 runtime cases plus separate launcher checks.
 4. Run the independent assessment cases with `python3 -IB -m unittest discover -s code/assessment` and follow the source qualification procedure in the evidence record. Never supply a site address, identity or secret.
 5. Repeat the regression suite and [005 validation](../005-exchange-administration/quickstart.md) with strict OpenSpec checks for all changes and `assess-openemr-read-only`. Review the component commits, update both pins together and verify hosted checks separately on publication. Admission and baseline 4.3 remain independent.
+
+## Disposable source procedure
+
+Use the [recorded Linux image and release](evidence.md) on the approved local builder.
+The dependency recipe lives in `code/assessment/Dockerfile`. It has a pinned base,
+but package repositories can move. Verify the exact image ID and package inventory
+before reuse. A rebuilt image with a different ID needs a fresh input review.
+No credentials, live addresses or host mounts are accepted. After the gates,
+set OPENEMR_ARCHIVE to the path of the verified release outside Git.
+
+```sh
+python3 -IB code/assessment/source.py "$OPENEMR_ARCHIVE"
+python3 -IB -m unittest discover -s code/assessment
+```
+
+The first command reports only aggregate controls and exits 2 on incomplete
+assessment. With the archive selected, the second runs the instance assertion
+and currently has one known failure. For the independent offline controls run
+`env -u OPENEMR_ARCHIVE python3 -IB -m unittest discover -s code/assessment`.
+A skipped instance never counts as a completed assessment. Destroy each namespace
+after its run. Never attempt to reuse a previous identity or transfer run data.

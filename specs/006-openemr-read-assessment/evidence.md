@@ -38,3 +38,74 @@ escaped unsanitized. Two failures and one error turned green after requiring a
 fresh same-subject versioned target, typed result combinations and bounded errors.
 The standalone suite now passes 37 cases. No synthetic comparison qualifies the
 source. The hosted command excludes the opt-in release exercise.
+
+## Pinned source run and remaining boundary
+
+At code `70c612b0f088255f04ec928861bde9776588f2d6` the count-only run
+installed the archived application via its Installer, using private MariaDB on
+a Unix socket. The initial installation stopped at PHP state storage on the
+read-only root. A regression required a private session directory on tmpfs.
+A separate regression removed a collection request in favor of the known
+synthetic resource. Both now pass. The controller used the release's
+PatientService and EncounterService to create two distinct generated subjects
+and two visits. No site database or patient data was imported. The controller
+has no route to the exchange. The observer never wrote clinical state.
+
+The source returned a CapabilityStatement over loopback TLS. OpenID discovery
+matched the expected issuer, authorization, token and registration endpoints.
+An ungranted read of a specific generated patient was denied. An initial public
+registration specifying an unsupported optional method failed. A failing test
+preceded its removal. Registration then succeeded with the requested patient
+read scopes and no request for offline, bulk, user, system or write privileges.
+A PKCE authorization request returned HTTP 307 to the exact local login form.
+The launcher did not follow the redirect or supply clinician authority. The
+[documented patient authentication and consent step](https://github.com/openemr/openemr/blob/0900a6230f1186322dd5c68cb807a58e9eca5aea/Documentation/api/AUTHENTICATION.md)
+has not been implemented in the fixture flow. Registration, discovery and a
+negative read do not establish authorized patient access.
+
+| Capability | Instance verdict | Missing control |
+| --- | --- | --- |
+| Subject binding | Unproven | Two independently granted patient reads with verified references |
+| Finality | Unproven | Same visit before and after signing plus an unchanged visit |
+| Confirmation | Unproven | Explicit clinician confirmation versus default verification |
+| Provenance | Unproven | Clinician and precise assertion revision on a real response |
+| Correction | Unproven | Demonstrated predecessor and successor and a stable repeat |
+| Withdrawal | Unproven | Explicit retraction and exact controlled set |
+| Permission | Unproven | Prior success, confirmed permission loss, first decision and unaffected subject |
+| Local link | Unproven | Actual authorized observation followed by link termination and timed recheck |
+
+No source or link duration was measured. Unit tests exercise positive, negative
+and ambiguous outcomes independently. They cannot establish limitations of the
+product. No trusted event, route, clinical decision, claim or persisted raw record
+was produced. The host verified removal. The source image passed the independent
+abandonment probe. A full authenticated interruption remains unexercised.
+
+## Local review and validation
+
+Reviewed the three local branches against origin/main. No hosted 006 PR exists.
+The 35 initial cases grew to 46 after review and source integration. The complete
+run with OPENEMR_ARCHIVE passed 45 controls and failed the one instance assertion
+`controlled patient reads incomplete`. The standalone run omits that exercise.
+The reporting path intentionally returns non-success when the data is incomplete.
+Twenty single-fault in-memory comparisons each produced an isolated assertion
+failure without an import error. They covered release, issuer, audience, subject,
+link, write and bulk scope, loss during a read, references, constant status and
+default verification, incomplete and stale attestation, predecessor, repeat,
+ambiguous withdrawal, outage, missing evidence, unsafe output and interruption.
+These later checks supplement the initial red record. They do not replace it.
+
+The remaining implementation starts at synthetic patient enrollment, interactive
+consent and a patient-scoped read using the approved issuer. Complete the real
+transition and timing exercises only after two authorized reads succeed. No
+provider impersonation, alternate grant or inferred authorization is in scope.
+Leave T006, source qualification, hosted verification and T017 open. No admission,
+baseline 4.3 closure, deployment or merge.
+
+The final inherited rerun on code 70c612b passed 201/201. Counts were 54
+private profile, 39 Rust, 44 delivery, 19 protocol, 11 native and 34
+administration. The two independent launcher checks also passed. Nine trace
+mutations, 15/15 mapped identifiers for 006, both assembly path checks, naming,
+manifest and phase 1 validation passed. Strict OpenSpec validation passed for
+006 and for all three changes. Neither hosted checks nor independent admission
+has run for this local checkpoint. The assembly must reference both local
+component commits together. The image and report limitations above remain.

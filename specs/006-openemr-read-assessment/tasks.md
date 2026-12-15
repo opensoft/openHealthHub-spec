@@ -40,12 +40,12 @@ Independently lose authority between read and use and interrupt the launcher.
 
 - [x] T011 [US4] Write failing revocation, output and teardown cases in code/assessment/test_assess.py [FR-008, FR-009, FR-010, SC-004, SC-005]
 - [x] T012 [US4] Enforce fresh decisions and bounded reports in code/assessment/assess.py [FR-008, FR-009, SC-004, SC-005]
-- [ ] T013 [US4] Enforce isolation and verified cleanup in code/assessment/source.py [FR-010, SC-005]
+- [x] T013 [US4] Enforce isolation and verified cleanup in code/assessment/source.py [FR-010, SC-005]
 
 ## Verification
 
 - [x] T014 [P] Require all 006 mappings in spec/ci/trace.py after failing mutations in spec/ci/test_trace.py [FR-009, SC-005]
-- [ ] T015 Record source controls, observed gaps, reruns, strict validation and local review in spec/specs/006-openemr-read-assessment/evidence.md [SC-001, SC-002, SC-003, SC-004, SC-005]
+- [x] T015 Record source controls, observed gaps, reruns, strict validation and local review in spec/specs/006-openemr-read-assessment/evidence.md [SC-001, SC-002, SC-003, SC-004, SC-005]
 - [ ] T016 Verify both updated contracts/spec-pin.yaml and contracts/code-pin.yaml with gitlinks in one assembly revision and confirm hosted results after publication [FR-001, SC-005]
 - [ ] T017 Obtain independent admission and baseline 4.3 disposition in spec/openspec/changes/assess-openemr-read-only/tasks.md [FR-009, SC-005]
 
