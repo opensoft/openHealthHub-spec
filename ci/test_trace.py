@@ -25,6 +25,14 @@ class Trace(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 runpy.run_path(str(TRACE), run_name="__main__")
 
+    def test_frappe_unmapped(self):
+        self.check("[FR-001, FR-002, FR-003, SC-001]", "",
+                   TRACE.parents[1] / "specs/007-frappe-integration/tasks.md")
+
+    def test_frappe_invalid_story(self):
+        self.check("T012 [US4]", "T012 [US5]",
+                   TRACE.parents[1] / "specs/007-frappe-integration/tasks.md")
+
     def test_assessment_unmapped(self):
         self.check("[FR-008, FR-009, SC-004, SC-005]", "",
                    TRACE.parents[1] / "specs/006-openemr-read-assessment/tasks.md")
