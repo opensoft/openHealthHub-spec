@@ -91,6 +91,17 @@ duration or credit for that decision. A controller or transport failure may
 retain earlier verified aggregate controls. A failed cleanup suppresses the
 report entirely.
 
+## Complete reads and initial failures
+
+Both the loopback server and client must receive the complete declared
+response before accepting any result. A short body is a transport failure,
+even when its contents parse. An initial identity contradiction reports
+`ambiguous`. An initial transport failure reports `transport`. Neither
+earns evidence, a history count or a duration. For the offline versioned
+observer, require the expected encounter independently of the Condition
+target and verify the subject, encounter and revision before reading
+Provenance.
+
 ## Paired identity and refusal checks
 
 At each checkpoint, use the authorized Encounter and Condition already

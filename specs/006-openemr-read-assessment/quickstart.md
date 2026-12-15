@@ -13,17 +13,20 @@ The dependency recipe lives in `code/assessment/Dockerfile`. It has a pinned bas
 but package repositories can move. Verify the exact image ID and package inventory
 before reuse. A rebuilt image with a different ID needs a fresh input review.
 No credentials, live addresses or host mounts are accepted. After the gates,
-set OPENEMR_ARCHIVE to the path of the verified release outside Git.
+set `OPENEMR_ARCHIVE` to the path of the verified release outside Git.
+Export it so both commands and their child processes see the same input.
 
 ```sh
+: "${OPENEMR_ARCHIVE:?Set OPENEMR_ARCHIVE to the verified archive}"
+export OPENEMR_ARCHIVE
 python3 -IB code/assessment/source.py "$OPENEMR_ARCHIVE"
 python3 -IB -m unittest discover -s code/assessment
 ```
 
 The first command reports only aggregate controls and exits 2 on incomplete
 assessment. With the archive selected, the second exercises both the consent
-boundary and the full clinical assessment. For a separate T006 run, export
-OPENEMR_ARCHIVE and use the command below.
+boundary and the full clinical assessment. Require all six Installation cases
+and zero skips. For a separate T006 run use the same exported value below.
 
 ```sh
 python3 -IB -m unittest discover -s code/assessment -k test_patient_authentication_and_consent -v

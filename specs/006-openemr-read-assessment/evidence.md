@@ -276,10 +276,10 @@ A provenance failure no longer masks the four other clinical assertions.
 
 On 1586a04 all 83 offline cases passed. With the verified archive, 87 of
 88 passed, none skipped. Only test_disposable_source failed, as required
-by the missing target. The observed baseline, post-loss and local checks
-were 31, 24 and 0 ms respectively. A separate CLI run returned 2 with no
-stderr and the same verdicts at 30, 23 and 0 ms. Zero represents under
-one millisecond at the reporting resolution. Both runs confirmed teardown.
+by the missing target. A separate CLI run returned 2 with no stderr
+and the same verdicts. Across both runs baseline reads took 30–31 ms,
+post-loss decisions 23–24 ms and local checks under one millisecond at
+the reporting resolution. Both runs confirmed teardown.
 These results do not establish exchange eligibility, a deployment latency
 guarantee, or evidence about a live site.
 
@@ -326,9 +326,7 @@ On a1d02a0 all 88 offline tests passed. With the verified archive enabled
 in `test_disposable_source` was the only failure. All six paired checkpoints
 exercised the [identity checks](contracts/assessment.md#paired-identity-and-refusal-checks)
 on real disposable responses. All 36 wrong bindings were rejected locally.
-There were no requests for another patient's record. Timing was 45 ms for
-the successful read, 24 ms for the next request after verified revocation
-and less than 1 ms for the local refusal.
+There were no requests for another patient's record.
 
 Each of the twelve authorized direct reads of Provenance returned the
 exact patient-access refusal. The aggregate records unproven provenance
@@ -343,9 +341,10 @@ release substitution or grant expansion was attempted.
 
 A separate CLI run confirmed all 36 rejected bindings, the same eight
 outcomes, zero targets, verified removal and exit 2 with empty stderr.
-Intervals were 27 ms, 22 ms and under 1 ms respectively. The local command
-used by the hosted offline workflow also passed with the opt-in instance
-omitted. Hosted coverage is still unverified.
+Across both runs the successful reads took 27–45 ms, post-revocation
+requests took 22–24 ms and local decisions took less than 1 ms. The local
+command used by the hosted offline workflow also passed with the opt-in
+instance omitted. Hosted coverage was still unverified at this point.
 
 Additional offline check, excluded from suite totals. Using the six records
 per history from `test_history.Comparisons`, enumerate all 4,096 Boolean
@@ -456,3 +455,82 @@ are complete under the amendment. T016 and OpenSpec 3.3 still require hosted
 verification of the paired revisions. T017, OpenSpec 3.4 and baseline 4.3
 await independent admission and explicit baseline disposition. No publication,
 clinical use, QA change, merge or archive is authorized by this result.
+
+## Publication review · 2026-12-15 entry
+
+Brett Heap approved publication of all three 006 PRs for hosted checks,
+leaving admission, QA, merge and hosted Codex review requests on hold.
+Before testing, confirmed the three unchanged main revisions and verified
+the checkout inventory. Selected the matching 006 branches at assembly
+a33e76c, specification a37ce36 and code 2c0b268. Both pin pairs, 11 shape
+files, all peer heads, links, schemas, lock and mapping matched. Rechecked
+constitution 1.0.0, the ten core hashes, OpenSpec context, Spec Kit
+prerequisites, all five checklist items, 15 identifiers and 17 tasks.
+Strict OpenSpec passed for the change and all three changes. Verified the
+release, 187 dependencies, 40 platform requirements, image and package
+inventory. The assessment and delivery preflights verified loopback,
+blocked egress, fresh trust, expiry boundaries, watchdog termination and
+removal of abandoned state.
+
+### Local panel review and regressions
+
+The local pre-PR panel examined the three 006 revisions above against their
+verified main bases. The review covered boundaries, clinical integrity,
+performance, privacy, test coverage, static quality, API behavior, reliability
+and maintainability. This was a local review, outside T017.
+
+After the 201-case baseline and both launcher checks passed, the tests in
+18bd58d reproduced three incorrect acceptances. The offline observer allowed
+an assertion target without the expected encounter. Both HTTP layers accepted
+an incomplete response with a parseable body. Six subcases needed the new
+encounter argument and four initial-read subcases surfaced exceptions without
+bounded reasons. These were observed before the fixes in be9b121.
+
+A simulated two-millisecond baseline broke the old interrupted-read test.
+The corrected test supplies a deterministic clock and checks that the actual
+elapsed value survives. Omitting the clinical-row check in memory left the
+old generic-verdict test green. The new test starts with a complete control,
+then detects the omission independently for each of the five capabilities.
+The observer cases now vary the patient, encounter, resource kind and revision
+individually. A partial response receives no refusal credit. Initial identity
+and transport failures retain distinct reasons with no observations or clocks.
+
+The reproduction instructions now export the release path for both commands.
+Two older timing summaries are consolidated into ranges. Checks for both
+documentation conditions failed before editing and passed afterward.
+
+### Reproduction on be9b121
+
+All 103 offline cases passed. With the verified archive selected, 109 cases
+passed with no skips, including the six installation cases. The separate CLI
+run exited 0 with no diagnostic output. Both installations confirmed the
+ineligible outcome, 36 rejected local bindings, six refusals per patient,
+no Provenance targets, an incomplete direct evidence report and verified
+cleanup. Successful reads took 61–66 ms, post-loss decisions took 40–48 ms
+and local denials took less than 1 ms. The direct evidence, exact attestation,
+lineage and paired comparison predicates were unchanged.
+
+The full inherited rerun also passed on be9b121. The 54 private comparisons,
+39 Rust, 44 delivery, 19 protocol, 11 native and 34 administration cases
+give 201 inherited and 310 total cases. Both launcher checks passed
+separately. The trace and path test suites, strict validation of the
+selected change and all three changes, and Spec Kit prerequisites passed.
+
+### Observer boundary
+
+A separate disposable exercise instrumented the Python observation interval
+in memory. An audit hook counted socket connections, opens under the source
+and data directories or database socket, and subprocess launches by category
+only. The first probe compared the argument list to a tuple and stopped
+without a usable result. After correcting that comparison, a fresh run
+observed 67 connections to the TLS front, 67 to its loopback backend and
+the five expected PHP controller transitions. It observed no other
+connections or subprocesses and no direct source or database file opens
+by the observer. The same negative outcome and teardown were verified.
+
+The reader receives its binding and scoped HTTP transport. The synthetic
+controller invokes the release services separately. Both operate under the
+same unprivileged OS identity inside the disposable environment. The
+measurement verifies the observed paths and provides no guarantee of OS
+isolation between these roles. Neither the instrumentation nor the
+controller can supply a missing patient-authorized target.
