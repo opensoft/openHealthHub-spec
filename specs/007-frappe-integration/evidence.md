@@ -177,7 +177,7 @@ The [publication decision](../../openspec/changes/verify-frappe-sessions/decisio
 covers these three ready-for-review PRs against the verified main branches.
 The following runs cover the initial publication, before this evidence
 update. The PR checks show subsequent runs on the updated specification
-and its assembly pin. The code revision stays fixed.
+and its assembly pin. That first evidence update left the code revision fixed.
 
 | PR | Initial commit | Project workflow |
 | --- | --- | --- |
@@ -199,19 +199,113 @@ files. Local review found no assembly issues. The diff from main contains
 only the plan link, the two gitlinks and the two manifests. All 254 published
 tree entries matched their local counterparts.
 
-### Open issues before admission
+### Findings at initial publication
 
 SonarCloud cancelled all three checks. GitHub reported that the last
 analysis failed without establishing a cause. The specification and assembly
 checks returned zero annotations. The [code check](https://github.com/opensoft/openHealthHub-code/runs/152867111426)
-returned six failure annotations and two warnings. These remain open.
+returned six failure annotations and two warnings. See the follow-up below.
 
-- Cognitive complexity exceeds 15 in `frappe_qualification/run.py`
+- Cognitive complexity exceeded 15 in `frappe_qualification/run.py`
   (`cleanup` 21, `main` 27), `exchange_admin/exchange_admin/api.py`
   (`submit` 20) and `exchange_admin/exchange_admin/session.py` (`protect` 36).
-- The launcher repeats the literals `site.py` and `controller.py` three times each.
-- The Dockerfile warnings request a shorter install line and sorted packages.
+- The launcher repeated the literals `site.py` and `controller.py` three times each.
+- The Dockerfile warnings requested a shorter install line and sorted packages.
 
 Sourcery skipped all three private repositories under its public-only plan.
 No 006 exception carries over. T017 remains on hold pending independent
 admission on reviewed revisions with the outstanding limits recorded.
+
+## 007 review follow-up · 2026-12-15
+
+The first corrections on [code 2a834bb](https://github.com/opensoft/openHealthHub-code/commit/2a834bb56f80d2f2d36ca356ee885c9a19ff3ec5)
+address the eight annotations on the initial publication. No framework,
+database, cache, package set, service protocol or approval rule changed.
+
+### Reproduction and repairs
+
+Rechecked the ratified scope and 007 selection, Spec Kit analysis and prerequisites,
+all ten core hashes, both component pins, all 11 protected files and strict
+OpenSpec validation. The lock, mapping, six private peer heads, four gitlinks
+and schema copies matched. Both dependency archives and installed inventories
+matched the original inputs. The exchange image includes the app. Compared
+with the pre-implementation image, only that source layer changed. Verified
+all seven app files against Git and all 12 preceding layers and runtime
+configuration against the original. Repeated the inherited and paired
+isolation probes before testing. The observer confirmed normal exit, forced
+expiry and removal for both sides.
+
+On code `dacee63`, `python3 -IB code/frappe_qualification/test_quality.py`
+failed eight of eight assertions on the original implementation. The two
+new cleanup controls passed, covering a stuck client and a missing or
+ambiguous ownership match. At `4e5ae3d` the same eight assertions passed.
+
+| Function | Initial local score | Revised local score |
+| --- | ---: | ---: |
+| `cleanup` | 21 | 6 |
+| `main` | 27 | 8 |
+| `submit` | 20 | 8 |
+| `protect` | 36 | 9 |
+
+The local structural checks reproduce the four original scores and enforce
+the 15-point limit for the affected functions. They do not certify a hosted
+quality gate. The launcher now shares each entry point name across the
+allowlist, transfer and execution. The installation command uses shorter
+lines and sorted packages. The disposable run still uses the verified offline
+image. The revised recipe was not used to replace that image.
+
+### Rerun of local review
+
+Reviewers found two further coverage gaps. A pre-dispatch refusal could
+stand in for a losing approval. Two worker names alone could not establish
+that different tenants shared a worker or that their requests overlapped. Three
+controls failed at `47132bd` in `python3 -IB code/frappe_qualification/test_run.py`.
+The worker path duplication check also failed at `370841f`.
+
+At `f9adfa2`, the isolated observer requires both requests to arrive within
+a bounded interval before either proceeds. The two matching approvals must
+receive one Rust success and one refusal. Each paired tenant read needs
+two successful service replies and the expected distinct results.
+The site records worker names and temporary tenant aliases on authenticated
+dispatch. Reuse requires one worker to have served both tenants. No account,
+cookie, credential or request body is included in the worker record.
+The follow-up review confirmed both gaps closed. A final check found three
+copies of one test worker label. The fixture now shares it.
+
+### Check results after the corrections
+
+[SonarCloud on 2a834bb](https://github.com/opensoft/openHealthHub-code/runs/152885728051)
+omitted all eight original annotations and raised four warnings about
+exception assertions in `test_run.py`. At `592036b` a new local check
+failed at each of the four locations and one inherited assertion. The
+[revised tests](https://github.com/opensoft/openHealthHub-code/commit/c29fecf1abccd2d6427d3ad14e2eec2c859e982d)
+now separate fixture setup and check the intended failure message.
+All 19 launcher, observer and input checks and 10 quality checks passed.
+Local review found no outstanding issues in these corrections.
+
+The [SonarCloud check on c29fecf](https://github.com/opensoft/openHealthHub-code/runs/152886873482)
+returned zero annotations. GitHub still reports a cancelled analysis. There
+is no passing SonarCloud quality gate. Sourcery skipped private review.
+No external service exception has been granted for 007.
+
+The incoming head and final code `c29fecf` each passed all 349 local runtime
+cases. The two inherited launcher cases and the 29 current 007 checks are
+separate from that total. See the [quickstart](quickstart.md) for commands.
+
+| Local suite | Passed |
+| --- | ---: |
+| Isolated runner, profile and private comparisons | 1 + 45 + 8 |
+| Rust authorization | 4 + 31 + 4 |
+| Durable delivery | 44 |
+| Exchange, native peers and administration | 19 + 11 + 34 |
+| Installed assessment | 132 |
+| Installed Frappe sessions | 16 |
+
+All 16 named scenarios passed with paired teardown. The independent 006
+assessment again counted 12 provenance refusals, 36 rejected bindings and
+zero targets. OpenEMR 8.6.0 remains ineligible.
+
+The [code workflow](https://github.com/opensoft/openHealthHub-code/actions/runs/49640723639)
+exercises the repository fixtures in isolation. Installed Frappe,
+installed OpenEMR, private peer comparisons and local structural checks
+remain separate from that hosted coverage. T017 remains on hold.

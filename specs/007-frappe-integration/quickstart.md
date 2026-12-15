@@ -50,8 +50,16 @@ digests. The Dockerfile documents the build origin. Repository updates
 can produce a different ID. Stop on a mismatch. No automatic pull or
 substitution is permitted. A different installation needs a new input review.
 
-Run `python3 -IB code/frappe_qualification/test_run.py` before the installed
-launcher. Expect 14 local checks. The installed launcher accepts no site
+Before running the installed launcher, run both local checks from the
+assembly root after the entry gates.
+
+```sh
+python3 -IB code/frappe_qualification/test_run.py
+python3 -IB code/frappe_qualification/test_quality.py
+```
+
+Expect 19 launcher, input and observer checks plus 10 structural checks.
+Review the actual hosted annotations separately. The installed launcher accepts no site
 arguments. It sends selected files and generated authority over anonymous
 pipes to two unprivileged containers. The Rust container has no external
 network and the web container shares only that private loopback. Check the
