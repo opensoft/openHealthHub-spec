@@ -19,6 +19,12 @@
 
 ## 4. Deferred to a separate implementation change
 
-- [ ] 4.1 Implement authenticated services, durable PostgreSQL replay state and an administration API.
-- [ ] 4.2 Prove behavior through the running Rust server and a separate pilot receiver before any routing decision.
+- [x] 4.1 Implement authenticated services, durable PostgreSQL replay state and an administration API.
+- [x] 4.2 Prove behavior through the running Rust server and a separate pilot receiver before any routing decision.
 - [ ] 4.3 Assess OpenEMR read-only capabilities after first-pair parity.
+
+Brett Heap accepted the synthetic evidence for 4.1 and 4.2 on 2026-12-14.
+[Decision A](../assess-openemr-read-only/owner-ratification.md) authorizes
+the [read-only assessment](../assess-openemr-read-only/proposal.md) under
+4.3. The assessment and its disposition remain open. Site access, QA changes
+and routing require separate authority.

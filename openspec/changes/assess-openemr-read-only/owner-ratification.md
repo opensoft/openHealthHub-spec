@@ -1,0 +1,39 @@
+# Decision A for baseline 4.1–4.2 and feature 006
+
+Brett Heap, project owner, chose **A** on 2026-12-14 in the project conversation.
+The choice was “Accept the synthetic evidence for 4.1–4.2 and approve the
+proposed read-only OpenEMR assessment for 006.” He then directed the team to
+record the decision, follow OpenSpec and Spec Kit, verify entry gates before
+the first test run, write failing tests first, keep QA unchanged and leave
+the work unmerged. This is a transcription of that decision.
+
+## Evidence accepted
+
+The accepted baseline is [assembly 2e27a5b](https://github.com/opensoft/openHealthHub/commit/2e27a5b2e83a351928686fe6724bd519dd94a46c)
+with [spec 5ce4e9a](https://github.com/opensoft/openHealthHub-spec/commit/5ce4e9a0c32f23064b649ed59addcf4e81ea265e)
+and [code 9a69fe0](https://github.com/opensoft/openHealthHub-code/commit/9a69fe01f8a23e75eae751766d039cae1fae779f).
+
+| [Baseline item](../define-exchange-baseline/tasks.md) | Accepted synthetic evidence |
+| --- | --- |
+| 4.1 | [Route authority](../../../specs/002-route-authorization/evidence.md), [PostgreSQL recovery](../../../specs/003-durable-delivery/evidence.md) and [authenticated administration](../../../specs/005-exchange-administration/evidence.md) |
+| 4.2 | [Running exchange and separate receiver](../../../specs/004-exchange-api/evidence.md) compared final, corrected and withdrawn evidence with direct peers. The [005 admission](../add-exchange-runtime/005-admission.md) records the rerun with administration. |
+
+The [code](https://github.com/opensoft/openHealthHub-code/actions/runs/49437900440)
+and [private pin](https://github.com/opensoft/openHealthHub/actions/runs/49437900482)
+workflows ran on the merged commits. Private peer comparison was local.
+The existing 005 limitations apply only to that admission.
+
+## Scope approved
+
+For 4.3, assess one pinned OpenEMR version with a disposable instance,
+synthetic records and read-only access. Evaluate source and patient identity,
+signed finality, exact correction and withdrawal lineage, provenance and
+timely revocation. Distinguish supported, unsupported and unproven evidence.
+An unproven state must never become a trusted exchange event.
+
+The decision applies to the scope proposed in the conversation. The
+[proposal](proposal.md), [design](design.md) and [capability](specs/openemr-read-assessment/spec.md)
+document it. Technical choices and later results are subject to review.
+Scope changes require another owner decision. Baseline 4.3 remains open.
+There is no feature admission, permission for QA or live access, routing
+change, deployment, merge or archive in this decision.
