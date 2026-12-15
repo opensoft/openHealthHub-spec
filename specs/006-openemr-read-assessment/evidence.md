@@ -308,3 +308,64 @@ release and runtime digests, 187 packages and 40 platform checks. The exact
 source image and delivery preflights passed including loopback, no external
 routes, fresh trust, bounded retention, independent expiry and removal.
 The approved release, patient grant and direct-read paths stay fixed.
+
+### Paired identity checks and explicit refusal
+
+The inherited entry rerun passed 201 cases and both launcher checks.
+Before implementation, the release run passed 81 of 92, with four assertion
+failures and seven errors. The new checks found no local mismatch count,
+an indistinct missing-control result for the actual denial and supported
+identity even after an ambiguous reference. The existing completion gate
+also failed. The missing comparison and receipt interfaces accounted for
+the errors. A further offline check reproduced the missing reason code.
+Tests were committed at 3c2a74e. Two additional failures at 979887e
+covered a late contradictory patient result and a nonstandard reason type.
+
+On a1d02a0 all 88 offline tests passed. With the verified archive enabled
+93 of 94 passed with no skips or errors. The full qualification assertion
+in `test_disposable_source` was the only failure. All six paired checkpoints
+exercised the [identity checks](contracts/assessment.md#paired-identity-and-refusal-checks)
+on real disposable responses. All 36 wrong bindings were rejected locally.
+There were no requests for another patient's record. Timing was 45 ms for
+the successful read, 24 ms for the next request after verified revocation
+and less than 1 ms for the local refusal.
+
+Each of the twelve authorized direct reads of Provenance returned the
+exact patient-access refusal. The aggregate records unproven provenance
+with `patient-scope-denied`. This distinguishes a completed attempt from
+an unavailable control. It cannot establish any source attestation. Both
+positive and negative reference checks used only the original four patient
+read permissions. The [8.6.0 scope reference](https://github.com/openemr/openemr/blob/0900a6230f1186322dd5c68cb807a58e9eca5aea/Documentation/api/AUTHORIZATION.md#L71-L95)
+distinguishes reads from searches. The search example in the
+[release guide](https://github.com/openemr/openemr/blob/0900a6230f1186322dd5c68cb807a58e9eca5aea/Documentation/api/FHIR_API.md#L1084-L1090)
+does not demonstrate patient-authorized diagnosis provenance. No search,
+release substitution or grant expansion was attempted.
+
+A separate CLI run confirmed all 36 rejected bindings, the same eight
+outcomes, zero targets, verified removal and exit 2 with empty stderr.
+Intervals were 27 ms, 22 ms and under 1 ms respectively. The local command
+used by the hosted offline workflow also passed with the opt-in instance
+omitted. Hosted coverage is still unverified.
+
+Additional offline check, excluded from suite totals. Using the six records
+per history from `test_history.Comparisons`, enumerate all 4,096 Boolean
+masks over the twelve actor fields twice. Set true positions to
+`Provenance.SCOPE_DENIED` and false positions first to missing and then to
+one stable organization tuple. All 8,188 mixed sequences stopped. The four
+uniform cases across the two runs gave the expected outcomes,
+including the repeated all-refused case. This is classification evidence
+only.
+
+The [OpenSpec tasks](../../openspec/changes/assess-openemr-read-only/tasks.md)
+remain open for 2.2, 3.1, 3.3 and 3.4. Neither the new reason nor the
+synthetic pairing checks supply the required Provenance target. No admission,
+baseline 4.3 disposition or live eligibility is inferred.
+
+The final inherited rerun on a1d02a0 passed all 201 cases, comprising 54
+private comparisons, 39 Rust cases, 44 delivery cases, 19 protocol cases,
+11 native cases and 34 administration cases. Both launcher checks passed.
+The local review of the new checks covered the direct-read response,
+both subject and parent comparisons, a mismatch after revocation, rejected
+receipt variants and the unchanged completion predicate. The previous
+panel review applied to its recorded revision. No independent admission
+has occurred on these revisions.

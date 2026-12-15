@@ -37,7 +37,10 @@ link between read and use. Separately withdraw the source grant for the first
 patient and require the other patient to remain readable. Inspect all three
 relative times. Keep the full clinical assertion enabled. The pinned release
 refuses patient-scoped Provenance reads, so a successful test of that refusal
-still leaves the full qualification test red. Never expand the patient scopes
+still leaves the full qualification test red. On this release expect 36
+rejected local bindings, zero readable targets and unproven provenance with
+reason `patient-scope-denied`. Require verified teardown and check the other
+seven outcomes individually. Any different result needs investigation. Never expand the patient scopes
 or substitute controller evidence. For independent offline controls run
 `env -u OPENEMR_ARCHIVE python3 -IB -m unittest discover -s code/assessment`.
 A skipped instance never counts as a completed assessment. Destroy each namespace

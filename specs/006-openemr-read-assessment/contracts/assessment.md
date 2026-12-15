@@ -90,3 +90,22 @@ propagation in any deployment. An incomplete observation carries no inferred
 duration or credit for that decision. A controller or transport failure may
 retain earlier verified aggregate controls. A failed cleanup suppresses the
 report entirely.
+
+## Paired identity and refusal checks
+
+At each checkpoint, use the authorized Encounter and Condition already
+returned to the observer. Check the Encounter against the other subject,
+the Condition against the other subject, and the Condition against the
+other encounter while keeping its own subject. These are local reference
+comparisons only. Both bindings must be current. Always use the original
+subject and path on the wire. Require all 36 rejections across six pairs.
+If a subject or encounter reference contradicts the binding, discard the
+earlier results and clocks and report ambiguous identity.
+
+Keep the report vocabulary closed. The code `patient-scope-denied` is
+exclusive to unproven provenance. Require the precise access refusal on
+all twelve authorized attempts before using this code. A missing response,
+a different error or a mixture of readable and refused targets cannot
+satisfy that comparison. Never infer that the clinician failed to attest.
+No refusal supplies a target, and the completion check still requires
+the actual patient-authorized evidence.
