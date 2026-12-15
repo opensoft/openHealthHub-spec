@@ -54,3 +54,119 @@ mutations because an invalid story and an unmapped task were accepted.
 Code 9fb2479 and 881a6d9 added installed scenarios and launcher tests first.
 `python3 -IB code/frappe_qualification/test_run.py` failed six assertions
 for the absent paired launcher, installed binding and input checks.
+
+## Installed test sequence and local review
+
+Traceability now covers 15 identifiers, 17 tasks and four stories. All 11
+trace mutation checks passed. The initial site setup stopped on the SQL
+import helper's module location. After correcting that setup-only import,
+the regular Frappe installer registered exactly frappe and exchange_admin.
+The private client defaults file kept setup passwords out of process
+arguments and was removed immediately after import.
+
+Against the unchanged 005 client in 310fab1, each of four installed cases
+failed after real login. Review lacked a CSRF token. Approval, outage and
+audit failed at the first protected management response. After adding the
+request guard and authenticated channel, the selected review, approval,
+retry and audit cases all passed. The focused run was correctly ineligible
+for a complete receipt. The original six launcher and argument assertions
+passed. A subsequent full run halted at site control. The expiry fixture
+now reads the session ID from the actual session table with a bound value.
+
+The local pre-PR panel reviewed the 007 component diffs at code 5fc1fad and
+spec 36fd47f. Findings covered account independence, missing acceptance
+cases, reused workers, protected artifacts, reproducibility, incomplete
+receipts and cleanup. At 0a418b9 five launcher regressions failed, including
+a 65,536-byte partial write of a 200,014-byte frame and an accepted partial
+read after deadline. Two further checks at bf70016 failed for missing
+disclosure and worker observations. The same 13 launcher checks passed
+after 5642f08. Retain independent credentials and fresh authorization for
+each case. Installation and login costs remain inside fixed deadlines.
+
+A later integrated run stopped on the session expiry setup. The site worker
+had committed its login in another connection. A new transaction and locked
+lookup now verify the single current session before aging it and clearing
+the cache. The original attempted cleanup reported failure even though an
+independent inventory found no surviving runtime. The simulated daemon
+removal race failed in 42e6f92 and passed after 5802eae alongside all
+13 earlier checks. Cleanup checks both containers and reports forced
+removal as a failure. The updated installed run verifies expiry first.
+
+The 007 dependency archive was exported before any installation state was
+added to the image. Its OCI index references the exact runtime ID. Rehashed
+all content-addressed blobs and the outer archive. The [offline procedure](quickstart.md)
+records the digest. No external delivery or clean-machine import was performed.
+
+## Requalification on code 5802eae
+
+The complete baseline passed again. The commands in the [quickstart](quickstart.md)
+and [005 private procedure](../005-exchange-administration/private-check.md)
+used the synthetic inputs above and no shared resources.
+
+| Group | Result |
+| --- | --- |
+| Private profile and peer checks | 1 + 45 + 8 passed |
+| Locked Rust checks | 4 + 31 + 4 passed |
+| Delivery | 44 passed |
+| Protocol, private native comparison and administration | 19 + 11 + 34 passed |
+| 006 assessment | 126 offline and 6 installed passed with no skips |
+| Inherited launcher checks | 2 passed separately |
+
+The 333 inherited runtime cases include no new clinical admission. The
+independent 006 CLI again reported two synthetic histories, 12 provenance
+refusals, no readable targets and 36 denied mismatches. Clinical eligibility
+remains false.
+
+The components were reviewed locally. The permission model still belongs
+to Rust. The client is limited to one qualified disposable Frappe build
+and generated actors. This exercise does not qualify another release, a
+graphical UI, a site identity service, production persistence or a shared
+bench. No credential, session, request or database export is retained.
+
+At 5802eae all 16 installed scenarios passed using the ordinary HTTP login
+and logout endpoints, session cookies, CSRF and the actual whitelisted app
+method. The launcher verified each named successful case and removal of
+both runtimes. Independent observations included two distinct tenant
+services, alternating and concurrent requests on reused workers, revocation
+and logout, one winning publication, a late read during outage pause,
+historical withdrawal with an active comparison, and one effect for eligible
+original work. Foreign, missing, held, ambiguous, completed and exhausted
+deliveries remained ineligible. Three real 30-second leases and both
+backoffs were exercised. Missing, invalid and delayed responses produced no
+false success. Auditors saw only permitted fields. Database and Redis
+inspection used positive marker controls. No marker escaped the inspection.
+
+Cross-checking FS2 found that an unmapped framework administrator still
+needed a distinct installed login. At a6dc703 the credential inventory
+assertion failed because the fixture provided only the five ordinary
+accounts. At 4a64ed0 the setup account has independent credentials and
+cannot be assigned a management channel. All 14 launcher and input checks
+passed. The four changed files since 5802eae are under
+`code/frappe_qualification/` only.
+
+## Latest local results · code 4a64ed0
+
+Re-ran the complete input set on
+`4a64ed0f9d1c168941e455549c9f491321634a68`. The 333 inherited runtime cases
+and both launcher checks passed again, including the private comparison
+and all six installed 006 checks. The 006 CLI retained the exact negative
+outcome. No QA credentials, shared sites or live clinical access were used.
+
+The installed 007 launcher reported 16 named successes, zero failures and
+successful paired teardown. It included the authenticated unmapped
+Administrator with a current CSRF token and no dispatch. Combined runtime
+total 349. The 14 new launcher and input checks are counted separately.
+
+The local review covered authentication, scope, retry effects, containment,
+failure handling, missing scenarios and reproducibility. The corrections
+above were checked against the ratified contract and reviewed diffs.
+The 16-case cold run completed inside the independent 600-second deadlines.
+This is a functional qualification, with no site performance claim.
+
+The trace gate covers all 15 identifiers and all 17 tasks. All 11 mutation
+checks, both feature-path cases, manifest, repository naming and Phase 1
+checks passed. The locked 80-package npm installation with scripts disabled
+ran OpenSpec 1.12.0 under Node 22.24.0. Strict validation passed for 007 and
+all four changes. Local code and spec commits are on `007-frappe-integration`.
+The assembly's main pins remain unchanged until authorized publication.
+No hosted result, admission, clinical use, merge or archive is claimed.

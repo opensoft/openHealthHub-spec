@@ -24,3 +24,36 @@
    naming, manifest, feature paths and component pins. Record local review
    and hosted coverage separately. Leave publication and admission to
    explicit decisions. Restore 002 exactly.
+
+## Pinned offline installation
+
+Use the verified dependency-only Docker archive. It contains the framework
+and database packages before any site, user or test exists. Its exact local
+image ID is `sha256:70f4af2fbc88f86ea40b1e984c5685a709fe62e06b793f1f688846ae226ef711`. To prepare the archive
+on an operator machine with that image, use a new private file and
+`docker image save` with the image ID. Never export a running container.
+Use only an approved private transfer. Check the OCI index and every
+referenced blob digest before loading. The locally retained export has
+912912896 bytes and SHA-256
+`9f12037345747d6c9a6450b19a8613a7c310f3dddc92789c0f327361ef974763`.
+
+```sh
+archive="$HOME/.cache/openhealthhub-007/frappe-15.128.0.tar"
+image="sha256:70f4af2fbc88f86ea40b1e984c5685a709fe62e06b793f1f688846ae226ef711"
+printf '%s  %s\n' 9f12037345747d6c9a6450b19a8613a7c310f3dddc92789c0f327361ef974763 "$archive" | sha256sum --check - &&
+docker image load --input "$archive" &&
+test "$(docker image inspect "$image" --format '{{.Id}}')" = "$image"
+```
+
+The [entry record](evidence.md) gives exact package versions and inventory
+digests. The Dockerfile documents the build origin. Repository updates
+can produce a different ID. Stop on a mismatch. No automatic pull or
+substitution is permitted. A different installation needs a new input review.
+
+Run `python3 -IB code/frappe_qualification/test_run.py` before the installed
+launcher. Expect 14 local checks. The installed launcher accepts no site
+arguments. It sends selected files and generated authority over anonymous
+pipes to two unprivileged containers. The Rust container has no external
+network and the web container shares only that private loopback. Check the
+exact installed scenario names, positive count and both removals. A partial
+selection is diagnostic only.
