@@ -210,7 +210,7 @@ OpenEMR archive. No installed OpenEMR or private peer coverage is inferred
 from that job. The 16 installed Frappe HTTP scenarios and 11 installed
 browser scenarios also remain local evidence on the same code commit.
 
-### Findings still open
+### Findings on the first published code revision
 
 On these heads the assembly and specification passed SonarCloud.
 The [code analysis](https://github.com/opensoft/openHealthHub-code/runs/152954224737)
@@ -236,3 +236,52 @@ Sourcery skipped all three private repositories under its public-only
 plan. GitHub Actions also warned about actions targeting Node 20 being
 run on Node 24. No exception from a previous feature applies.
 T017 remains on hold. QA, merge and 009 remain outside this work.
+
+## T016 review follow-up
+
+On 2026-12-15, the entry checks passed again before testing. They covered the 007
+bases and published 008 pins, the ratified scope, Spec Kit selection and
+analysis, protected files, peers, strict OpenSpec, verified inputs and
+isolation. Normal and abandoned launches both removed their runtimes.
+
+### Failures before changes
+
+| Code test revision | Observed failure | Correction |
+| --- | --- | --- |
+| `a9a21b6` | 42 failed assertions including subtests for the original 36 annotations. Two browser scenarios failed on staging and accessible feedback. The installed check rejected the session cookie flags. | `2837b5a` |
+| `6bf1506` | Keyboard entry bypassed focus. Browser controls exposed malformed login acceptance, outage handling, a leaked context, two audit comparison gaps and two retry races. | `84eea13` |
+| `a4a7df8`, refined in `1ea8d95` | Three [follow-up annotations](https://github.com/opensoft/openHealthHub-code/runs/152976420496) concerned dispatcher complexity and two array constructions. A branch budget and both construction checks failed locally. | `d2db103` |
+
+Drivers import the pinned package relative to private staging and await
+startup. The launcher bounds the greeting separately. The screen uses
+native feedback, exact membership, one type for pending operations and
+fixed error messages. The CSRF constant identifies a header. Session
+cookies require Secure, HttpOnly and SameSite Strict. The synthetic site
+still uses HTTP on its fixed loopback origin. The adapter also checks the
+peer and scheme. This provides no qualification for a network deployment.
+
+Local review covered security, reliability, compatibility, performance,
+maintainability and the independent browser evidence. After a failed
+pause and a new review, the screen blocks a second retry until the first
+settles. A refused pause preserves the reconciliation warning. Audit comparison
+rejects blank numbers and duplicate fields. A same-origin 307 test failed
+when redirect protection was removed in a disposable copy. Follow-up
+review found no unresolved local blocker.
+
+### Results on code `d2db10362d46ca4e924e50c9857adfd3c8f51a34`
+
+All 349 inherited runtime cases passed, including 16 installed Frappe HTTP
+scenarios. The 18 boundary and launcher checks, 24 review checks and 30
+controlled Chromium scenarios passed. All 11 installed browser cases
+passed exactly once with independent observation and removal of all three
+runtimes. The 12 earlier image layers and configuration matched, and all
+11 installed app files matched this revision.
+
+[Hosted code validation](https://github.com/opensoft/openHealthHub-code/actions/runs/49666377815)
+passed all four jobs with the same offline assessment limitation described
+above. The [latest SonarCloud check](https://github.com/opensoft/openHealthHub-code/runs/152978781532)
+returned zero annotations. GitHub recorded cancellation and SonarCloud
+reported analysis failure without a cause. A passing quality gate remains
+unverified. No rules were suppressed. Sourcery skipped private review.
+No SonarCloud or Sourcery exception has been accepted for 008.
+T017 remains on hold.
