@@ -42,7 +42,7 @@
 
 ## Verification
 
-- [ ] T013 [P] Require the new coverage first in `spec/ci/test_trace.py`, then update `spec/ci/trace.py` and verify rejection of incomplete mappings [FR-010, SC-001, SC-002, SC-003, SC-004, SC-005]
+- [x] T013 [P] Require the new coverage first in `spec/ci/test_trace.py`, then update `spec/ci/trace.py` and verify rejection of incomplete mappings [FR-010, SC-001, SC-002, SC-003, SC-004, SC-005]
 - [ ] T014 Recheck the full installed and inherited suites, cleanup, strict validation and traceability in `spec/specs/008-frappe-administration-screen/evidence.md` [FR-010, SC-001, SC-002, SC-003, SC-004, SC-005]
 - [ ] T015 Record local reviews and test-first resolution of findings in `spec/specs/008-frappe-administration-screen/evidence.md` [FR-009, FR-010, SC-005]
 - [ ] T016 With publication approval verify hosted checks and private fetches, both gitlinks and `contracts/spec-pin.yaml` and `contracts/code-pin.yaml` together, and review the resulting assembly [FR-010, SC-005]

@@ -58,3 +58,13 @@
    checks, 10 structural checks, 11 trace tests, two feature-path checks and
    the assembly baseline passed. No runtime remained. The 006 CLI again
    reported 12 refusals, 36 rejected bindings, zero targets and ineligibility.
+
+## First failures
+
+Code `ddea0b7` adds the installed browser cases and local regressions
+before the launcher or screen. `python3 -IB code/frappe_qualification/test_screen.py`
+failed 11 assertions on missing screen launcher and app modules.
+Spec `8ed0255` made `python3 -IB spec/ci/test_trace.py` fail three cases
+because missing mappings, unknown references and invalid story numbers in
+008 passed silently. Adding the screen check made all 14 pass, with 15
+identifiers, 17 mapped tasks and four stories.
