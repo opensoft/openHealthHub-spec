@@ -2,7 +2,7 @@
 
 - [x] 1.1 Record the owner's decision on the exact [proposal](proposal.md), [design](design.md) and [FS1–FS6](specs/frappe-session-integration/spec.md). Verify the revision and the [007 checkout exception](decision.md) before advancing.
 - [x] 1.2 Verify the three clean base trees against the recorded commits, branch from those bases and carry over the approved proposal. Record matching branches and explicit `SPECIFY_FEATURE=007-frappe-integration` and `SPECIFY_FEATURE_DIRECTORY=spec/specs/007-frappe-integration`. Verify exact 002 restoration after each run.
-- [ ] 1.3 Complete Spec Kit specify, clarify, plan and tasks in order. Record both constitution checks, the requirements checklist and the outcome of read-only analysis separately. Require a task and a check for every requirement, no unresolved conflicts and passing prerequisites with tasks.
+- [x] 1.3 Complete Spec Kit specify, clarify, plan and tasks in order. Record both constitution checks, the requirements checklist and the outcome of read-only analysis separately. Require a task and a check for every requirement, no unresolved conflicts and passing prerequisites with tasks.
 
 ## 2. Before the first test run
 
