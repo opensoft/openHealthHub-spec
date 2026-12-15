@@ -128,3 +128,11 @@ release and image above, 187 Composer packages, 40 platform requirements and
 the runtime inventory. Delivery preflight and the matching probes in the
 source image verified loopback, blocked egress, fresh trust, expiry, normal
 teardown and independent removal after abandonment before any suite.
+
+The inherited baseline passed before implementation (54 private, 39 Rust, 44
+delivery, 19 protocol, 11 native and 34 administration, plus two launcher checks).
+The first release-backed test run reported 45 passes, eight missing-module
+errors and two failures. The new assertion expected authorized patients and
+got interaction-required. The existing full clinical assessment remained
+incomplete. A ninth consent test for individual action cards also failed on
+the missing module before implementation.
