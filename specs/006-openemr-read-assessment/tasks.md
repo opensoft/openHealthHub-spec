@@ -38,8 +38,8 @@ Verify a changed assertion against a stable repeat and a known withdrawn set.
 
 Independently lose authority between read and use and interrupt the launcher.
 
-- [x] T011 [US4] Write failing revocation, output and teardown cases in code/assessment/test_assess.py [FR-008, FR-009, FR-010, SC-004, SC-005]
-- [x] T012 [US4] Enforce fresh decisions and bounded reports in code/assessment/assess.py [FR-008, FR-009, SC-004, SC-005]
+- [x] T011 [US4] Write failing revocation, negative disposition, output and teardown cases in code/assessment/test_assess.py and code/assessment/test_history.py [FR-008, FR-009, FR-010, SC-004, SC-005]
+- [x] T012 [US4] Enforce fresh decisions and bounded evidence in code/assessment/assess.py and the approved negative assessment in code/assessment/source.py and code/assessment/consent.py [FR-008, FR-009, SC-004, SC-005]
 - [x] T013 [US4] Enforce isolation and verified cleanup in code/assessment/source.py [FR-010, SC-005]
 
 ## Verification
@@ -55,8 +55,9 @@ covers T006–T013. In addition to the offline classifiers, the tests in
 `code/assessment/history.py`, the binding in `code/assessment/consent.py`
 and partial reports from `code/assessment/instance.py`. The source controller
 in `code/assessment/fixture.php` supplies independent actions. Implementation
-of these checks does not close the outstanding patient-scoped Provenance
-requirement or admit this feature.
+of these checks cannot replace missing patient-scoped Provenance or admit
+this feature. T011–T012 also cover the 2026-12-15 amendment under FR-009.
+Only the full controlled refusal can reproduce the ineligible outcome.
 
 ## Dependencies and opportunities to parallelize
 

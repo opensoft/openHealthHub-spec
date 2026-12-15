@@ -35,13 +35,14 @@ matched Patient, Encounter and Condition histories. Check both histories at
 the [six checkpoints](contracts/assessment.md). End one independent local
 link between read and use. Separately withdraw the source grant for the first
 patient and require the other patient to remain readable. Inspect all three
-relative times. Keep the full clinical assertion enabled. The pinned release
-refuses patient-scoped Provenance reads, so a successful test of that refusal
-still leaves the full qualification test red. On this release expect 36
-rejected local bindings, zero readable targets and unproven provenance with
-reason `patient-scope-denied`. Require verified teardown and check the other
-seven outcomes individually. Any different result needs investigation. Never expand the patient scopes
-or substitute controller evidence. For independent offline controls run
+relative times. Require the [approved negative outcome](contracts/assessment.md#negative-assessment-of-860)
+with six exact refusals per patient, 36 rejected local bindings and zero
+targets. Require unproven provenance with reason `patient-scope-denied`,
+`assessment_complete=true`, `disposition=ineligible`, `clinical_eligible=false`
+and `report.complete=false`. Verify all other outcomes and teardown. Exit 0
+means the negative assessment was reproduced. Keep every clinical safeguard
+in force. Never expand the patient scopes or substitute controller evidence.
+For independent offline controls run
 `env -u OPENEMR_ARCHIVE python3 -IB -m unittest discover -s code/assessment`.
 A skipped instance never counts as a completed assessment. Destroy each namespace
 after its run. Never attempt to reuse a previous identity or transfer run data.

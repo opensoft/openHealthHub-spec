@@ -16,8 +16,14 @@ unverified builds, broader grants and destinations outside the isolated run.
 #### Scenario: Distinct subjects on the pinned source
 
 - **WHEN** a reader observes two independently bound synthetic patients in their respective contexts
-- **THEN** it correlates each encounter, assertion and provenance target to the correct issuer and patient
+- **THEN** it correlates each encounter, assertion and every returned provenance target to the correct issuer and patient
 - **AND** it never creates a patient link from demographics
+
+#### Scenario: Direct reads supply no target
+
+- **WHEN** the pinned OpenEMR 8.6.0 installation returns the precise patient-scope refusal on a bound Provenance read
+- **THEN** the observer records the refusal only for that subject and checkpoint and credits no target
+- **AND** it MUST NOT infer attribution, widen the grant, substitute controller data or retry with a different identity
 
 #### Scenario: Invalid input or ambiguous identity
 
@@ -80,9 +86,22 @@ event, route, claim or persisted clinical content.
 - **THEN** a subsequent result cannot qualify using earlier authority
 - **AND** record the observed behavior and timing of each decision point separately
 
+#### Scenario: Completed assessment with an ineligible source
+
+- **WHEN** the verified 8.6.0 release supplies both authorized histories and all six paired checkpoints, rejects all 36 mismatched local bindings, and refuses all six Provenance reads per patient with the exact patient-scope denial
+- **AND** the other four clinical comparisons reproduce the controlled counterexamples, both loss decisions deny use, the unaffected grant remains valid, all three measurements are bounded and cleanup is verified
+- **THEN** the assessment SHALL conclude ineligible for trusted clinical use while direct clinical evidence remains incomplete
+- **AND** the report MUST keep provenance unproven with reason `patient-scope-denied`, record zero readable targets and grant no clinical authority
+
+#### Scenario: A negative assessment is not inferred from failure
+
+- **WHEN** an input, observation or control is missing, mixed, inconsistent or unverified, or permission remains effective after confirmed loss
+- **THEN** the run MUST NOT count as a completed ineligibility determination
+- **AND** no outcome may qualify a source or authorize publication, and failed cleanup suppresses the result
+
 #### Scenario: Missing or incomplete observation
 
-- **WHEN** a required observation is unavailable, fails transport or lacks a valid control
+- **WHEN** a required exercise is missing, transport fails, or any control is invalid
 - **THEN** the claim remains unproven and the report identifies the missing evidence
 - **AND** the run cannot count as a completed instance assessment without the required source exercises
 

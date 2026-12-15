@@ -85,6 +85,31 @@ correction, withdrawal and revocation separately. No classification issues
 a grant or authorizes publication. Distinguish incomplete execution from
 completed experiments with negative findings.
 
+### Owner-approved negative determination
+
+The [amendment](owner-ratification.md#006-amendment--negative-assessment-of-openemr-860)
+applies only to the pinned 8.6.0 archive and the existing direct reads.
+The observer counts exact refused responses separately on each history.
+The host validates six per patient together with the other OA1–OA4 controls
+and verifies teardown before reporting the determination. The completed
+experiment establishes that this interface cannot supply the evidence
+required for admission. It does not establish whether anyone signed a
+clinical record. A changed response or release requires fresh review.
+
+Keep the direct evidence predicate independent. An unproven capability
+cannot satisfy it. Never turn a negative assessment into a source grant,
+an authorization decision for an exchange or a trusted event.
+
+### Impact and template review
+
+This changes the result of the isolated 006 assessment and its CLI exit
+contract. The source remains disconnected. The Rust exchange, Frappe app,
+schemas, peer pins, routing, QA and production configuration are unaffected.
+There is no constitution amendment. Principles I–V continue to apply.
+The ten shared Spec Kit files and the project overrides remain suitable
+without modification. Independent review, hosted verification and admission
+remain separate gates.
+
 ## Risks / Trade-offs
 
 - A false positive could arise from a default status or shared identifier.

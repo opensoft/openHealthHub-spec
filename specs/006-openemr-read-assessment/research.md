@@ -16,3 +16,10 @@ Pin a Linux runtime including PHP meeting the shipped autoloader floor and Maria
 An unversioned hosted demo cannot establish either source integrity or isolation.
 Use only source-supported provisioning and transition paths. If authorization
 cannot be staged, separate installation evidence from observation evidence.
+
+## Clarification · 2026-12-15
+
+The [approved amendment](../../openspec/changes/assess-openemr-read-only/owner-ratification.md#006-amendment--negative-assessment-of-openemr-860)
+settles the distinction between an absent experiment and an observed refusal.
+A complete controlled refusal can establish ineligibility. Attribution remains
+unproven. Neither transport failure nor silence is an observed refusal.

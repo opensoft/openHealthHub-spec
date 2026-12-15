@@ -18,6 +18,15 @@ encounter alone provides too little evidence for a billing decision.
 - Carry the existing direct pair and mediated comparison through regression
   qualification. See [decision A](owner-ratification.md) for limits.
 
+## Approved 006 amendment
+
+The [owner's decision](owner-ratification.md#006-amendment--negative-assessment-of-openemr-860)
+records OpenEMR 8.6.0 as **ineligible** for trusted clinical use on the
+tested interface. Allow a conclusive negative assessment when the complete
+controlled experiment reproduces the patient-scope refusal. Preserve the
+separate evidence check, all eight capability results, and the prohibition
+on clinical use. An incomplete experiment cannot establish this outcome.
+
 ## Capabilities
 
 ### New Capabilities

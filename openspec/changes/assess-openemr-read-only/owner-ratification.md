@@ -71,3 +71,28 @@ On 2026-12-15 Brett Heap chose A in the project conversation.
 This replaces the one-time placement limitation for remaining feature 006 work
 only. Verify the original state and restore it exactly after every run. No
 approval for QA, publication, admission or merge is included.
+
+## 006 amendment · Negative assessment of OpenEMR 8.6.0
+
+On 2026-12-15, the project owner Brett Heap approved option A in the
+project conversation. His decision was recorded as follows.
+
+> A. I approve the OpenSpec amendment for 006. Record OpenEMR 8.6.0 as ineligible, preserve all clinical safety requirements and rerun validation. Keep QA unchanged. Do not merge.
+
+**Disposition** — OpenEMR 8.6.0 is ineligible as a trusted clinical source
+for openHealthHub on the evaluated patient-authorized direct-read interface.
+The [paired observations](../../../specs/006-openemr-read-assessment/evidence.md#paired-identity-checks-and-explicit-refusal)
+on assembly 9a6f06d, spec 1c5291a and code a1d02a0 establish the basis.
+Both synthetic histories were readable, but no request yielded a provenance
+target. The comparison cannot establish exact clinician attribution, signing
+from status, confirmation from a default, or revision lineage from a constant
+label. This finding does not characterize other releases or other interfaces.
+
+The amendment permits a completed negative assessment under [OA1 and
+OA4](specs/openemr-read-assessment/spec.md). Missing clinical evidence
+remains missing. The [original clinical contract](../../../contracts/v1/README.md),
+constitution 1.0.0 and every existing safety check remain in force. No
+new grant, connector, live access, route, deployment, QA change, publication,
+merge or archive is authorized. T017 and the independent baseline 4.3
+admission decision remain open. This records the conversation and does
+not sign an admission on the owner's behalf.

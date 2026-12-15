@@ -369,3 +369,22 @@ both subject and parent comparisons, a mismatch after revocation, rejected
 receipt variants and the unchanged completion predicate. The previous
 panel review applied to its recorded revision. No independent admission
 has occurred on these revisions.
+
+## Owner-approved negative assessment · 2026-12-15 entry
+
+Brett Heap approved the [006 amendment](../../openspec/changes/assess-openemr-read-only/owner-ratification.md#006-amendment--negative-assessment-of-openemr-860).
+The prior failed direct-evidence check remains part of the record. This rerun
+will measure whether the complete experiment reproduces ineligibility.
+
+Before the first test, verified the Linux placement, three origin main refs
+and the preserved 002 inventory. Selected only 006 on assembly 9a6f06d, spec
+1c5291a and code a1d02a0. Verified both component pins and digests, 11 shape
+files, lock, mapping and all six private heads, four links and two schema
+copies per peer. Recomputed the archive, release, runtime and dependency
+checks including 187 packages and 40 platform requirements. Both isolation
+preflights passed, including loopback, no external routes, fresh trust,
+retention boundaries and independent watchdog removal. Checked constitution
+1.0.0, ten shared hashes, five checklist items and prerequisites. After
+updating the scope, decision, plan and task descriptions, completed
+[read-only analysis](analysis.md#amendment-analysis--2026-12-15) and strict
+OpenSpec validation for the selected change and all three changes.

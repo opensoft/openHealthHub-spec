@@ -10,7 +10,7 @@
 ## 2. Exercise the read boundary
 
 - [x] 2.1 Record failing OA1 cases for mismatched release, issuer, subject, link and grant scope before implementing the observer. Show each intended failure in isolation.
-- [ ] 2.2 Implement fixture provisioning and restricted reads. Verify the pinned running source with two separate subjects and demonstrate that OA1 passes without a clinical write by the reader.
+- [ ] 2.2 Implement fixture provisioning and restricted reads. Verify the pinned running source with two separate subjects and apply the amended OA1 target or exact refusal check without a clinical write by the reader.
   [Controlled evidence](../../../specs/006-openemr-read-assessment/evidence.md#blocking-source-behavior) covers Patient, Encounter and Condition for both histories. Patient-scoped Provenance was refused on every attempt. No target could be correlated.
 - [x] 2.3 Record failing OA2 and OA3 cases for constant status and version, default confirmation, incomplete attribution, stale data, missing predecessors, repeat reads and ambiguous absence before implementing classification.
 - [x] 2.4 Implement the comparisons. Show the passing cases and record the observed signing, confirmation, provenance, correction and withdrawal results against independent controls.
@@ -19,12 +19,12 @@
 
 The [observations](../../../specs/006-openemr-read-assessment/evidence.md#controlled-observations--2026-12-15)
 record the completed comparisons. Provenance remains unproven and prevents
-instance qualification. Neither the controller nor the offline positive
+clinical qualification. The [amendment](owner-ratification.md#006-amendment--negative-assessment-of-openemr-860) permits only a controlled negative assessment. Neither the controller nor the offline positive
 controls can substitute for a patient-authorized target.
 
 ## 3. Qualification and disposition
 
-- [ ] 3.1 Exercise [all scenarios](specs/openemr-read-assessment/spec.md) against the disposable instance. Report each outcome with its controls, limits and redacted reason. Separate any unexecuted transitions and unit-only evidence.
+- [ ] 3.1 Evaluate [all scenarios](specs/openemr-read-assessment/spec.md) under the amended scope. Require the complete negative case against the disposable instance. Report each outcome with its controls, limits and redacted reason. Separate any unexecuted transitions and unit-only evidence.
 - [x] 3.2 Rerun inherited and new cases. Require complete traceability and strict OpenSpec validation for this change and all changes. Record results and resolve local review findings with failing tests first.
 - [ ] 3.3 Update both component pins together after the component revisions are available. Verify assembly checks, both private fetches and hosted results when published. Separate hosted coverage from local source and peer evidence.
 - [ ] 3.4 Obtain independent admission and explicit baseline 4.3 disposition on the reviewed revisions. Record outstanding limitations. Leave merge, site access, QA changes and archive outside this decision.

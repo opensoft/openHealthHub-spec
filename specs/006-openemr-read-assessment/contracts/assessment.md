@@ -72,7 +72,7 @@ coded clinical facts. Verify the confirmation terminology system. An
 unversioned target can contribute only to a negative comparison. Require
 stable organization references for that comparison. Do not treat source
 refusal as generic authorship or as evidence that an assertion was withdrawn.
-A missing target prevents completion. Keep the separate version-specific
+A missing target prevents complete direct evidence. Keep the separate version-specific
 observer strict.
 
 Measure the following intervals with the monotonic clock, in whole milliseconds.
@@ -107,5 +107,29 @@ exclusive to unproven provenance. Require the precise access refusal on
 all twelve authorized attempts before using this code. A missing response,
 a different error or a mixture of readable and refused targets cannot
 satisfy that comparison. Never infer that the clinician failed to attest.
-No refusal supplies a target, and the completion check still requires
+No refusal supplies a target, and the direct evidence check still requires
 the actual patient-authorized evidence.
+
+## Negative assessment of 8.6.0
+
+Only the independently pinned release digest in the [approved design](../../../openspec/changes/assess-openemr-read-only/design.md)
+is covered. A run reproduces the decision after verified cleanup when
+both authenticated histories have exactly six verified patient-scope
+refusals each, no readable target, 36 rejected pairings, all four
+controlled clinical counterexamples, both denials, an unaffected grant
+and the three bounded measured intervals. Retain counts only. A count
+cannot substitute for the six-step comparison or the exact refusal reason.
+
+| Field | Verified negative assessment | Other or incomplete run |
+| --- | --- | --- |
+| `assessment_complete` | true | false |
+| `disposition` | ineligible | inconclusive |
+| `clinical_eligible` | false | false |
+| `report.complete` | false, because no target was read | Original direct evidence check |
+| Provenance | unproven, patient-scope-denied | Only the actual observation may be credited |
+
+Exit 0 only for a verified negative assessment. Exit 2 for a reportable
+inconclusive result. Invalid inputs, malformed receipts and failed cleanup
+fail without a qualifying report. Never accept a verdict supplied by the
+worker. A different release, mixed evidence or a positive read cannot
+reverse the owner's decision. No result admits an exchange source.

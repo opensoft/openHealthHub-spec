@@ -1,7 +1,7 @@
 # Implementation plan for 006
 
 **Branch** `006-openemr-read-assessment` · 2026-12-14 · [Specification](spec.md) ·
-[Approved scope and one-time exception](../../openspec/changes/assess-openemr-read-only/owner-ratification.md)
+[Approved scope, amendment and checkout authority](../../openspec/changes/assess-openemr-read-only/owner-ratification.md)
 
 ## Summary
 
@@ -42,7 +42,18 @@ Write failures first for each story. Follow [quickstart](quickstart.md). No migr
 Remove the disposable namespace on interruption and retain the previous pins on
 any admission failure. Restore 002 after local qualification.
 
+## 006 amendment implementation
+
+Keep the original observer and the clinical evidence predicate intact.
+Count each validated denial in the receiving patient context. Validate both
+counts and all independent observations on the host. Only after verified
+teardown may the CLI distinguish a reproduced negative assessment from
+incomplete execution. Test incomplete observations, permission loss, release
+drift, failed teardown and the exact negative case first. Follow the
+[report contract](contracts/assessment.md#negative-assessment-of-860).
+No change to authority, input pins, shared templates or exchange behavior.
+
 ## Complexity tracking
 
-The one-time checkout exception changes only placement. Preserve original Git state
+The 006 checkout exception changes only placement. Preserve original Git state
 and private file inventory outside the worktree. No constitution waiver.

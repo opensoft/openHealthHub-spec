@@ -13,3 +13,8 @@ A planned exercise becomes attempted, then controlled or incomplete. A completed
 negative comparison can be unsupported. An unexecuted one stays unproven. No state
 permits clinical publication. Dispose of all inputs on exit and enforce the shorter
 watchdog even on loss of the launcher.
+
+An assessment outcome is distinct from the eight evidence observations.
+The approved outcome is **ineligible** only when the full negative case
+is reproduced. Otherwise the current run is inconclusive and the recorded
+exclusion stands. No state can make the source clinically eligible.
