@@ -29,4 +29,10 @@ controls can substitute for a patient-authorized target.
 - [x] 3.2 Rerun inherited and new cases. Require complete traceability and strict OpenSpec validation for this change and all changes. Record results and resolve local review findings with failing tests first.
 - [x] 3.3 Update both component pins together after the component revisions are available. Verify assembly checks, both private fetches and hosted results when published. Separate hosted coverage from local source and peer evidence.
   See [hosted verification and external limitations](../../../specs/006-openemr-read-assessment/evidence.md#t016--hosted-validation-of-the-published-revisions).
-- [ ] 3.4 Obtain independent admission and explicit baseline 4.3 disposition on the reviewed revisions. Record outstanding limitations. Leave merge, site access, QA changes and archive outside this decision.
+- [x] 3.4 Obtain independent admission and explicit baseline 4.3 disposition on the reviewed revisions. Record outstanding limitations. Leave merge, site access, QA changes and archive outside this decision.
+
+Brett Heap [admitted 006 and closed baseline 4.3](006-admission.md)
+on 2026-12-15. The completed assessment records OpenEMR 8.6.0 as
+ineligible on the tested interface. His acceptance of the SonarCloud
+and Sourcery limitations applies only to 006. QA, clinical use, merge
+and archive remain outside the decision.

@@ -96,3 +96,12 @@ new grant, connector, live access, route, deployment, QA change, publication,
 merge or archive is authorized. T017 and the independent baseline 4.3
 admission decision remain open. This records the conversation and does
 not sign an admission on the owner's behalf.
+
+## Decision B · 006 admission and baseline closure
+
+On 2026-12-15 Brett Heap independently approved T017 and closed baseline
+4.3 as a negative assessment. The [admission record](006-admission.md)
+identifies the approved commits, the exact decision and the third-party
+limitations accepted for 006 only. The earlier scope and amendment
+decisions above preceded admission. The exclusion of OpenEMR 8.6.0 on
+the assessed interface remains in force. Keep QA unchanged and the PRs open.

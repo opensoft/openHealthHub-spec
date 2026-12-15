@@ -1,6 +1,6 @@
 # Feature 006 · Assess OpenEMR read-only
 
-**Branch** `006-openemr-read-assessment` · Created 2026-12-14 · Negative assessment complete · admission pending
+**Branch** `006-openemr-read-assessment` · Created 2026-12-14 · Negative assessment complete · [Admitted 2026-12-15](../../openspec/changes/assess-openemr-read-only/006-admission.md)
 
 [Decision A](../../openspec/changes/assess-openemr-read-only/owner-ratification.md)
 authorizes the [OA1–OA4 assessment](../../openspec/changes/assess-openemr-read-only/specs/openemr-read-assessment/spec.md).

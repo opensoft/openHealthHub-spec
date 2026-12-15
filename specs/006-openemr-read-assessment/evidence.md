@@ -758,6 +758,34 @@ installation class. The [previous SonarCloud check](https://github.com/opensoft/
 had nine annotations. The [new code check](https://github.com/opensoft/openHealthHub-code/runs/152738103416)
 reported zero. Both were cancelled. The service provided no passing
 analysis or cause through GitHub. Sourcery skipped the private repository.
-Neither limitation is accepted for 006. Recheck the specification and
-assembly workflows on their updated revisions. T017 and baseline 4.3
-remain pending. No QA change, live use, archive or merge is authorized.
+The specification and assembly workflows subsequently passed on the
+[reviewed revisions](../../openspec/changes/assess-openemr-read-only/006-admission.md#reviewed-revisions).
+The assembly fetched both private components and verified both pins.
+
+## T017 admission and baseline closure
+
+On 2026-12-15 Brett Heap [admitted 006 and closed baseline 4.3](../../openspec/changes/assess-openemr-read-only/006-admission.md).
+He accepted the SonarCloud cancellations and Sourcery skips for this
+feature only. Earlier pending entries record the state at each review.
+The tested interface remains ineligible. No QA change, live use, archive
+or merge is authorized.
+
+The admission rerun on 2026-12-15 kept the reviewed code at `68cca606`.
+Before testing, the [entry procedure](quickstart.md) rechecked both pins,
+the peer commits and contracts, the release and runtime inventories,
+Spec Kit selection and traceability, strict OpenSpec validation and both
+isolation preflights. Independent expiry and normal teardown passed.
+
+All 201 inherited cases and both launcher checks passed. The release run
+passed 126 offline and six installation cases with zero skips, for 333
+local runtime cases in total. A separate CLI run exited 0 with no
+diagnostics. Each installation rejected 36 invalid bindings and returned
+12 precise Provenance refusals and zero targets. Valid reads took 39–40 ms,
+source denials 24–25 ms and local link denials less than one millisecond.
+Both installations reproduced the ineligible outcome with incomplete
+clinical evidence and verified cleanup. No assessment worker remained.
+
+A [fresh hosted code run](https://github.com/opensoft/openHealthHub-code/actions/runs/49603835237)
+passed preflight, Rust, delivery and exchange. Hosted discovery ran the
+126 offline assessment tests and skipped the installation class. Private
+peer and release-backed evidence came from the local run.
