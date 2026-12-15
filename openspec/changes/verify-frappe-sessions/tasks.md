@@ -12,7 +12,7 @@
 
 ## 3. Qualification and disposition
 
-- [ ] 3.1 Reproduce the [006 baseline](../../../specs/006-openemr-read-assessment/evidence.md) of 333 runtime cases and two separate launcher checks. Record installed and private comparisons separately. Investigate any discrepancy before implementation.
+- [x] 3.1 Reproduce the [006 baseline](../../../specs/006-openemr-read-assessment/evidence.md) of 333 runtime cases and two separate launcher checks. Record installed and private comparisons separately. Investigate any discrepancy before implementation.
 - [ ] 3.2 Require a recorded failing executable case for each new behavior before its implementation, including changes to validation. Verify each failure has the intended cause and preserve the passing rerun against the same assertion. Keep executable task detail in Spec Kit.
 - [ ] 3.3 Verify every FS scenario on the pinned disposable installation where required. Require independent effect, refusal, disclosure and cleanup evidence. Repeat the inherited and new suites, strict OpenSpec validation and full traceability, and record a local review of both components. Resolve findings with failing regressions first.
 - [ ] 3.4 On publication authority, verify hosted results separately, advance both component pins in one assembly commit and verify private fetches, tree digests and assembly review at the resulting revisions. Do not reuse another feature's check exceptions.

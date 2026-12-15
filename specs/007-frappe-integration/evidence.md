@@ -38,3 +38,19 @@
    day-30 boundaries. Independent timeouts returned 137 for both abandoned
    runtimes and 0 on normal exit. The observer verified both removals each
    time. No test ran before these results.
+
+## Inherited baseline and first regression failures
+
+Using the [quickstart](quickstart.md) on the verified code base before
+implementation, the private profile passed 1 + 45 + 8 cases. Rust passed
+4 + 31 + 4. Delivery passed 44. Exchange, native and administration passed
+19 + 11 + 34. Both one-case launcher checks passed. The selected 006 archive
+passed all 132 assessment cases without skips. Total 333 plus both launchers.
+The independent CLI reproduced 12 refusals, zero targets and 36 rejected
+bindings with clinical eligibility false.
+
+At spec a68e323, `python3 -IB spec/ci/test_trace.py` failed the two new
+mutations because an invalid story and an unmapped task were accepted.
+Code 9fb2479 and 881a6d9 added installed scenarios and launcher tests first.
+`python3 -IB code/frappe_qualification/test_run.py` failed six assertions
+for the absent paired launcher, installed binding and input checks.
