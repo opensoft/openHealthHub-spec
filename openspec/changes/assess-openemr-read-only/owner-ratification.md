@@ -51,3 +51,13 @@ branch continues the approved proposal from 4f042c1. All three branches use
 `SPECIFY_FEATURE_DIRECTORY=spec/specs/006-openemr-read-assessment`.
 The 002 commits, index state, pending edits, untracked files, modes and
 ignored selection were inventoried separately for exact restoration.
+
+## Second one-time checkout exception for 006
+
+On 2026-12-15 Brett Heap directed the following in the project conversation.
+
+> Continue 006. I approve reusing the Linux checkout once more. Verify entry gates, implement synthetic patient authentication and consent with failing tests first, rerun validation and restore 002 exactly. Keep QA unchanged. Do not merge.
+
+This is limited to a second use of the existing Linux checkout, for the
+disposable patient workflow under decision A. It leaves admission, live access,
+QA, publication and merge outside this run.

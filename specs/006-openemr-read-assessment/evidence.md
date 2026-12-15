@@ -109,3 +109,22 @@ manifest and phase 1 validation passed. Strict OpenSpec validation passed for
 006 and for all three changes. Neither hosted checks nor independent admission
 has run for this local checkpoint. The assembly must reference both local
 component commits together. The image and report limitations above remain.
+
+## 2026-12-15 · Consent entry record
+
+The [renewed exception](../../openspec/changes/assess-openemr-read-only/owner-ratification.md#second-one-time-checkout-exception-for-006)
+applies to the existing Linux assembly. Verified prior 002 contents and modes,
+including all pending files and the ignored selection. Confirmed all three
+main tips against the prior base and selected matching clean 006 branches at
+assembly b43c372, spec 5d34bf7 and code 70c612b.
+
+Before testing, repeated the prerequisite and checklist review, checked
+constitution 1.0.0, 10 core files, 15 mapped identifiers, 17 tasks, all 11
+shape digests, both pins and recursive trees, and all three strict OpenSpec
+changes. Reviewed the approved design and analysis. T006 still requires two
+independent patient grants. The six private heads, four gitlinks, canonical
+schema comparisons, lock and mapping all matched. Rechecked the exact 8.6.0
+release and image above, 187 Composer packages, 40 platform requirements and
+the runtime inventory. Delivery preflight and the matching probes in the
+source image verified loopback, blocked egress, fresh trust, expiry, normal
+teardown and independent removal after abandonment before any suite.
