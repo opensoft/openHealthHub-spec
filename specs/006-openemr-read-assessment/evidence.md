@@ -534,3 +534,42 @@ same unprivileged OS identity inside the disposable environment. The
 measurement verifies the observed paths and provides no guarantee of OS
 isolation between these roles. Neither the instrumentation nor the
 controller can supply a missing patient-authorized target.
+
+## T016 · Hosted validation of the published revisions
+
+Brett Heap authorized the three 006 pull requests for hosted checks. All
+three target main and remain open. The initial paired assembly changes
+both gitlinks, commit pins and tree digests in one commit. GitHub's tree
+identifiers and all 74 code entries, 112 specification entries and 42
+assembly entries matched the local revisions.
+
+| PR | Verified revision | Project workflow |
+| --- | --- | --- |
+| [openHealthHub-spec #7](https://github.com/opensoft/openHealthHub-spec/pull/7) | [8d9a4ca757fd](https://github.com/opensoft/openHealthHub-spec/commit/8d9a4ca757fd1c6609ce03be109c8e0c2bdfa98b) | [OpenSpec and traceability](https://github.com/opensoft/openHealthHub-spec/actions/runs/49582069241/attempts/1) |
+| [openHealthHub-code #5](https://github.com/opensoft/openHealthHub-code/pull/5) | [be9b121d95ba](https://github.com/opensoft/openHealthHub-code/commit/be9b121d95ba19107dd6e9217e97ef7eee6df01f) | [Preflight, delivery, exchange and Rust](https://github.com/opensoft/openHealthHub-code/actions/runs/49582070961/attempts/1) |
+| [openHealthHub #7](https://github.com/opensoft/openHealthHub/pull/7) | [d1d14441b067](https://github.com/opensoft/openHealthHub/commit/d1d14441b06752e95d3bdfeb10b4264fc4e9920c) | [Private fetch and pin checks](https://github.com/opensoft/openHealthHub/actions/runs/49582113832/attempts/1) |
+
+All project workflows passed. The specification job covered 15 identifiers,
+17 tasks, four stories, nine trace tests and strict validation of all three
+OpenSpec changes. The assembly used the approved read-only GitHub App.
+The log confirmed both private checkout commits, both matching gitlinks,
+two recomputed tree digests and 11 pinned shape files. The skip path did
+not run.
+
+The code run passed independent isolation and abandoned-run cleanup before
+the acceptance jobs. Its logs show 103 offline assessment cases, 39 Rust,
+44 delivery, 19 exchange and 34 administration cases. The GNU timeout
+check and the two launcher checks also passed. The installation class was
+skipped as designed. The six installation cases, 54 private comparisons
+and 11 native cases depend on the separately verified local inputs.
+
+SonarCloud cancelled all three analyses. Its [code summary](https://github.com/opensoft/openHealthHub-code/pull/5#issuecomment-7740961088)
+reports failure without a cancellation reason. The code check returned
+50 annotations, including 22 at failure level and 28 warnings. No analysis
+is treated as a pass. Sourcery skipped all three private repositories on
+its public-only plan. Neither limitation has been accepted for 006.
+
+This records the runs on the revisions above. Revalidate the specification
+and assembly after committing this evidence. No hosted Codex review was
+requested. T017 and baseline 4.3 require separate decisions. The clinical
+exclusion remains in force. No QA change, merge or archive.
