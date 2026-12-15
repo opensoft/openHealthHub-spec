@@ -235,7 +235,7 @@ These observations do not dismiss findings or approve exceptions.
 Sourcery skipped all three private repositories under its public-only
 plan. GitHub Actions also warned about actions targeting Node 20 being
 run on Node 24. No exception from a previous feature applies.
-T017 remains on hold. QA, merge and 009 remain outside this work.
+T017 was on hold at initial publication. QA, merge and 009 were outside scope.
 
 ## T016 review follow-up
 
@@ -283,5 +283,46 @@ above. The [latest SonarCloud check](https://github.com/opensoft/openHealthHub-c
 returned zero annotations. GitHub recorded cancellation and SonarCloud
 reported analysis failure without a cause. A passing quality gate remains
 unverified. No rules were suppressed. Sourcery skipped private review.
-No SonarCloud or Sourcery exception has been accepted for 008.
-T017 remains on hold.
+At the end of review, both limitations still required a decision for 008.
+
+## T017 admission
+
+On 2026-12-15 Brett Heap [admitted the reviewed 008 revisions](../../openspec/changes/add-frappe-administration-screen/decision.md#t017-admission)
+and accepted the cancelled code SonarCloud analysis and the three skipped
+Sourcery reviews for 008 only. The specification and assembly passed their
+SonarCloud checks. The code analysis returned zero annotations but did
+not pass. The decision covers synthetic qualification only. QA, clinical
+eligibility, routing and deployment remain unchanged. Merge, archival and
+feature 009 require separate authorization.
+
+### Admission rerun
+
+The [entry checks](quickstart.md) on 2026-12-15 verified the reviewed pins,
+10 Spec Kit core hashes, 11 protected files, private peers, schema copies,
+contract lock and mapping. All 281 published file and gitlink entries on
+the reviewed heads matched the local Git trees. The read-only GitHub App
+[fetched both private revisions](https://github.com/opensoft/openHealthHub/actions/runs/49667618262/job/152982821404)
+and the assembly verified both tree digests.
+
+The first delivery preflight stopped before testing because private
+checkout permissions prevented the unprivileged runtime from reading
+its retention probe. Restoring normal tracked file modes left the Git
+contents unchanged. The rebuilt exchange image ID differed. All 13
+filesystem layers, runtime configuration, platform and the 11 app files
+matched the reviewed build. The dependency archives, installed inventories,
+browser inputs and renderer sandbox passed verification. Normal and
+abandoned preflights passed with independent cleanup before the suites ran.
+
+On unchanged code `d2db103`, the rerun passed all 349 inherited cases,
+including 16 installed Frappe HTTP scenarios. All 11 installed browser
+scenarios passed exactly once, as did the 30 controlled browser scenarios,
+18 boundary and launcher checks and 24 review regressions. The two inherited
+launcher checks, 19 launcher and observer checks and 10 structural checks
+also passed. The assessment ran 132 cases without skips and returned zero
+targets. No qualification container remained.
+
+[Hosted code attempt 2](https://github.com/opensoft/openHealthHub-code/actions/runs/49666377815/attempts/2)
+passed all four jobs. The hosted offline assessment retained its one skip.
+Strict OpenSpec validated the change and all five active changes.
+All 14 traceability tests and two feature-path tests passed. The admission
+and pin commits have separate hosted checks on their respective PRs.

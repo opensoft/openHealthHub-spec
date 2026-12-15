@@ -1,6 +1,6 @@
 # Feature specification · An administration screen for one assigned route
 
-**Branch** `008-frappe-administration-screen` · **Created** 2026-12-15 · **Status** Specified
+**Branch** `008-frappe-administration-screen` · **Created** 2026-12-15 · **Status** [Synthetic qualification admitted](../../openspec/changes/add-frappe-administration-screen/decision.md#t017-admission)
 
 **Input** Brett Heap selected a Frappe administration screen verified through
 synthetic browser sessions. See the [ratified scope](../../openspec/changes/add-frappe-administration-screen/decision.md)

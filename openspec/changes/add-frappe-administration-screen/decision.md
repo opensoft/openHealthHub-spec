@@ -52,5 +52,46 @@ Brett Heap approved publication in the project conversation on 2026-12-15.
 > A. I approve publishing all three 008 PRs for T016. Update the assembly pins, run hosted checks, verify private component access and report remaining blockers. Restore 002 exactly. Hold T017, keep QA unchanged and do not merge or start 009.
 
 This authorizes the three PRs and the [hosted verification record](../../../specs/008-frappe-administration-screen/evidence.md#t016-publication-and-hosted-checks).
-Admission and acceptance of any external limitations remain undecided.
+At publication, admission and acceptance of external limitations were pending.
 No QA changes, merge, archive, live access or start of 009.
+
+## T017 admission
+
+On 2026-12-15 Brett Heap, the project owner, approved T017 in the project
+conversation on the three reviewed revisions below.
+
+> I approve T017 on the reviewed 008 heads and accept the SonarCloud and Sourcery limitations for 008 only. Record admission, update assembly pins and rerun validation. Restore 002 exactly. Keep QA unchanged. Do not merge or start 009.
+
+### Reviewed revisions
+
+| Pull request | Admitted commit | Passing project check | SonarCloud | Sourcery |
+| --- | --- | --- | --- | --- |
+| [Specification #9](https://github.com/opensoft/openHealthHub-spec/pull/9) | [`6c184bdcec1aafd716c7fceee16c42f250413f3d`](https://github.com/opensoft/openHealthHub-spec/commit/6c184bdcec1aafd716c7fceee16c42f250413f3d) | [OpenSpec and traceability](https://github.com/opensoft/openHealthHub-spec/actions/runs/49667506299/attempts/1) | [Passed](https://github.com/opensoft/openHealthHub-spec/runs/152982616996) | [Skipped](https://github.com/opensoft/openHealthHub-spec/runs/152982397959) |
+| [Code #7](https://github.com/opensoft/openHealthHub-code/pull/7) | [`d2db10362d46ca4e924e50c9857adfd3c8f51a34`](https://github.com/opensoft/openHealthHub-code/commit/d2db10362d46ca4e924e50c9857adfd3c8f51a34) | [Rust, delivery and exchange](https://github.com/opensoft/openHealthHub-code/actions/runs/49666377815/attempts/1) | [Cancelled](https://github.com/opensoft/openHealthHub-code/runs/152978781532) | [Skipped](https://github.com/opensoft/openHealthHub-code/runs/152978405223) |
+| [Assembly #9](https://github.com/opensoft/openHealthHub/pull/9) | [`f879b1d36132add3ab145f13f63915244a47dac1`](https://github.com/opensoft/openHealthHub/commit/f879b1d36132add3ab145f13f63915244a47dac1) | [Private component pins](https://github.com/opensoft/openHealthHub/actions/runs/49667618262/attempts/1) | [Passed](https://github.com/opensoft/openHealthHub/runs/152983188383) | [Skipped](https://github.com/opensoft/openHealthHub/runs/152982785065) |
+
+The [assembly check](https://github.com/opensoft/openHealthHub/actions/runs/49667618262/job/152982821404)
+used the read-only GitHub App to fetch both private component commits.
+It checked both gitlinks, recomputed both tree digests and verified all
+11 protected files. The admission record advances the specification pin
+only. The approved code revision and its tree digest stay fixed.
+
+### Scope and limits
+
+This completes [OpenSpec 3.5](tasks.md#3-qualification-and-disposition)
+and [Spec Kit T017](../../../specs/008-frappe-administration-screen/tasks.md#verification).
+The [evidence](../../../specs/008-frappe-administration-screen/evidence.md#t017-admission)
+covers the installed Frappe administration screen, seven existing operations
+and two synthetic tenants under the verified browser and isolation conditions.
+The installed checks and local reviews remain distinct from hosted checks.
+
+Brett accepted two limitations for 008 only. The code SonarCloud analysis
+ended cancelled with zero annotations and no verified passing quality gate.
+The specification and assembly quality gates passed. Sourcery skipped all
+three private repositories under its public-only plan. This decision grants
+no exception for another feature or for a change in runtime behavior.
+
+The [006 disposition](../assess-openemr-read-only/006-admission.md) remains
+in force. OpenEMR 8.6.0 remains ineligible on the assessed interface.
+This decision grants no clinical access, routing, deployment, QA change,
+merge, archive or authority to start feature 009.
