@@ -12,7 +12,7 @@
 
 ## 3. Qualification and disposition
 
-- [ ] 3.1 Reproduce the 007 baseline of 349 runtime cases including 16 installed Frappe scenarios. Verify the two inherited launcher checks, 19 launcher and observer checks and 10 structural checks separately. Investigate discrepancies before implementation.
+- [x] 3.1 Reproduce the 007 baseline of 349 runtime cases including 16 installed Frappe scenarios. Verify the two inherited launcher checks, 19 launcher and observer checks and 10 structural checks separately. Investigate discrepancies before implementation.
 - [ ] 3.2 Record an executable failing case for each new behavior or fix, including validation changes, before implementing it. Verify the intended failure reason and retain the passing rerun of the same assertion. Keep executable task detail in Spec Kit.
 - [ ] 3.3 Verify UI1–UI6 through installed browser scenarios and independent observations. Require evidence for all seven operations, both tenants, keyboard and viewport checks, denial, redaction and removal. Repeat inherited and new suites, traceability, strict validation and local reviews. Address findings with failing regressions first.
 - [ ] 3.4 On separate publication authority, verify hosted checks, update both assembly pins in one commit and verify the exact private fetches, digests and assembly review. Distinguish installed evidence from hosted coverage and record any external limitations afresh.

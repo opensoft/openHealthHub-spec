@@ -25,6 +25,18 @@ class Trace(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 runpy.run_path(str(TRACE), run_name="__main__")
 
+    def test_screen_unmapped(self):
+        self.check("[FR-003, FR-004, SC-002]", "",
+                   TRACE.parents[1] / "specs/008-frappe-administration-screen/tasks.md")
+
+    def test_screen_unknown(self):
+        self.check("[FR-010, SC-005]", "[FR-099]",
+                   TRACE.parents[1] / "specs/008-frappe-administration-screen/tasks.md")
+
+    def test_screen_invalid_story(self):
+        self.check("T011 [US4]", "T011 [US7]",
+                   TRACE.parents[1] / "specs/008-frappe-administration-screen/tasks.md")
+
     def test_frappe_unmapped(self):
         self.check("[FR-001, FR-002, FR-003, SC-001]", "",
                    TRACE.parents[1] / "specs/007-frappe-integration/tasks.md")

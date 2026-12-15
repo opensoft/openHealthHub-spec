@@ -9,7 +9,7 @@
 ## Foundation
 
 - [x] T002 Record completed read-only analysis, prerequisites, input pins and ordered independent expiry and isolation gates in `spec/specs/008-frappe-administration-screen/evidence.md` before any suite [FR-010, SC-005]
-- [ ] T003 Reproduce the 349 inherited runtime cases and separate launcher, structure and trace checks using `spec/specs/008-frappe-administration-screen/quickstart.md` [FR-002, FR-010, SC-005]
+- [x] T003 Reproduce the 349 inherited runtime cases and separate launcher, structure and trace checks using `spec/specs/008-frappe-administration-screen/quickstart.md` [FR-002, FR-010, SC-005]
 - [ ] T004 Add failing driver input, sandbox receipt and cleanup cases in `code/frappe_qualification/test_screen.py`, then implement the bounded launcher in `code/frappe_qualification/screen_run.py` [FR-010, SC-005]
 
 ## User Story 1 (P1)

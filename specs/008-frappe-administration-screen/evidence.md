@@ -49,3 +49,12 @@
    Normal shutdown returned 0, forced expiry 137 after 19.1 seconds
    on the 18-second watchdog. Verified both removals and zero leftovers.
    No suite ran before these gates.
+
+7. Before implementation the [007 quickstart](../007-frappe-integration/quickstart.md)
+   passed with the 008 selection. Private comparisons 1 + 45 + 8, Rust
+   4 + 31 + 4, delivery 44, exchange 19, native 11, administration 34,
+   installed assessment 132 without skips, then 16 installed Frappe cases.
+   All 349 passed. Both inherited launcher cases, 19 observer and launcher
+   checks, 10 structural checks, 11 trace tests, two feature-path checks and
+   the assembly baseline passed. No runtime remained. The 006 CLI again
+   reported 12 refusals, 36 rejected bindings, zero targets and ineligibility.
