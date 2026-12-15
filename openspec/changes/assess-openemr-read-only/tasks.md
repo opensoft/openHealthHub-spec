@@ -11,6 +11,7 @@
 
 - [x] 2.1 Record failing OA1 cases for mismatched release, issuer, subject, link and grant scope before implementing the observer. Show each intended failure in isolation.
 - [ ] 2.2 Implement fixture provisioning and restricted reads. Verify the pinned running source with two separate subjects and demonstrate that OA1 passes without a clinical write by the reader.
+  [T006 evidence](../../../specs/006-openemr-read-assessment/evidence.md#2026-12-15--patient-authentication-and-consent) covers two authorized Patient and Encounter histories. Keep 2.2 open until assertion and provenance targets are also correlated on this surface.
 - [x] 2.3 Record failing OA2 and OA3 cases for constant status and version, default confirmation, incomplete attribution, stale data, missing predecessors, repeat reads and ambiguous absence before implementing classification.
 - [ ] 2.4 Implement the comparisons. Show the passing cases and record the observed signing, confirmation, provenance, correction and withdrawal results against independent controls.
 - [x] 2.5 Record failing OA4 cases for lost permission, ended link, incomplete evidence, unsafe output and interrupted cleanup before implementing decision and reporting logic.

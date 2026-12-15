@@ -136,3 +136,60 @@ errors and two failures. The new assertion expected authorized patients and
 got interaction-required. The existing full clinical assessment remained
 incomplete. A ninth consent test for individual action cards also failed on
 the missing module before implementation.
+
+## 2026-12-15 · Patient authentication and consent
+
+Local code `dc88eaff3600987a9bb791d1d99910c5f4554e68` supersedes the
+login-only result above for T006. The [read contract](contracts/assessment.md)
+and [quickstart](quickstart.md) describe the conditions and commands.
+
+The fixture controller enrolled two synthetic patients through OpenEMR's
+[portal service](https://github.com/openemr/openemr/blob/0900a6230f1186322dd5c68cb807a58e9eca5aea/src/Services/PatientAccessOnsiteService.php).
+It used generated identities and a private database under the independent
+watchdog. Each patient used the release's own login and consent forms over
+loopback TLS. No administrative identity was substituted for a patient.
+The reader performed GETs only, without database access. The controller
+created the fixtures and registered the disposable public client.
+
+| Check | Observed result |
+| --- | --- |
+| Discovery and denial before grant | Pinned issuer and endpoints matched. Both patient reads were refused before consent. |
+| Decline | A separate patient interaction returned a state-matched denial without a code. |
+| Approve | Fresh patient contexts returned two independent authorization codes and distinct scoped grants. The client checked the exact callback and state and exchanged each code using its own PKCE verifier. |
+| Read | Each grant matched the enrolled patient. Each Patient ID, Encounter ID and Encounter subject matched the known history. No demographic matching or collection search. |
+| Local link | The first link ended after receipt and before use. The next decision refused the observation and the second patient's control read succeeded. |
+| Cleanup | The launcher verified removal before crediting results. Only bounded counts, flags, verdicts and relative time leave the worker. |
+
+### Test-first corrections and local review
+
+- A source run stopped on the Condition consent card. Reproduced the rejected three-category form before accepting those exact choices. The scope check still refuses missing, duplicate, unrelated and broader choices.
+- A later run rejected the source's scope response. A failing regression established the 8.6.0 envelope difference. Kept the four clinical read scopes mandatory and refused additional access.
+- Added failures for missing aggregate evidence and a held observation on an ended link. An additional review case showed the original reader accepted another visit of the same subject. Bound both the reader and transport to the expected encounter before I/O.
+- Tested expiry across the read, misplaced bearer use, signup versus permission, public callback state, refusal, patient role, typed counts and incomplete observations. No authorization or source response is fabricated for the instance case.
+
+### Disposition
+
+The full release-backed run passed 62 of 63 cases. All 61 standalone checks
+and the new consent case passed. An independent fresh instance also passed the
+targeted consent command. The existing full-assessment assertion remains red.
+Patient and encounter identity and the local link decision are supported within
+this synthetic exercise. Source permission withdrawal and its timing, signed
+finality, confirmation, precise provenance, correction and withdrawal remain
+unproven. Declining an initial grant does not measure revocation of an active
+one. No clinical content was published or routed. No site or QA change, hosted
+publication, owner admission, archive or merge occurred.
+
+### Validation on the committed code
+
+The inherited rerun passed 201 of 201 (54 private, 39 Rust, 44 delivery,
+19 protocol, 11 native and 34 administration), plus the two separate launcher
+checks. The final aggregate CLI run confirmed two distinct histories, denial
+and verified removal. Its local-link refusal took less than one millisecond at
+the reported resolution. No source revocation duration was recorded. The CLI
+reported incomplete and returned non-success as required.
+
+Nine trace mutation tests, all 15 identifiers across 17 tasks, two feature
+path tests, phase 1, repository naming and the manifest passed. Strict OpenSpec
+validation passed for the selected change and all three changes. The source
+exercise remains local. Assembly verification of both component commits
+is separate from hosted validation, T017 and baseline 4.3 disposition.

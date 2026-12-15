@@ -21,8 +21,20 @@ python3 -IB -m unittest discover -s code/assessment
 ```
 
 The first command reports only aggregate controls and exits 2 on incomplete
-assessment. With the archive selected, the second runs the instance assertion
-and currently has one known failure. For the independent offline controls run
+assessment. With the archive selected, the second exercises both the consent
+boundary and the full clinical assessment. For a separate T006 run, export
+OPENEMR_ARCHIVE and use the command below.
+
+```sh
+python3 -IB -m unittest discover -s code/assessment -k test_patient_authentication_and_consent -v
+```
+
+A fresh run must see both unauthenticated reads denied, a patient denial
+with no issued code, two independently approved patient grants and two
+matched Patient and Encounter pairs. End the first local link between
+read and use. The second patient must remain readable. Registration alone
+is insufficient. Keep the full clinical assertion enabled. It still fails
+while the remaining controls are unproven. For independent offline controls run
 `env -u OPENEMR_ARCHIVE python3 -IB -m unittest discover -s code/assessment`.
 A skipped instance never counts as a completed assessment. Destroy each namespace
 after its run. Never attempt to reuse a previous identity or transfer run data.

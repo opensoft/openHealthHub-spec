@@ -18,7 +18,7 @@ Independently reject the wrong release, patient or scope before any observer use
 
 - [x] T004 [US1] Write failing identity, reference and grant cases in code/assessment/test_assess.py [FR-001, FR-002, FR-003, SC-001]
 - [x] T005 [US1] Implement restricted reads and current binding checks in code/assessment/assess.py [FR-001, FR-002, FR-003, SC-001]
-- [ ] T006 [US1] Provision the source and verify two distinct authorized histories with code/assessment/source.py [FR-001, FR-002, FR-003, SC-001]
+- [x] T006 [US1] Provision the source and verify two distinct authorized histories with code/assessment/source.py [FR-001, FR-002, FR-003, SC-001]
 
 ## User Story 2 (P2)
 
