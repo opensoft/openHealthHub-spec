@@ -2,13 +2,13 @@
 
 - [x] 1.1 Record the owner's decision on the exact proposed revision in [decision.md](decision.md). Verify scope, constitution status, Phase 2 decisions and the continuing 006–008 limits.
 - [x] 1.2 Verify the three starting commits, matching branches and original 002 snapshot. Explicitly set `SPECIFY_FEATURE=009-participant-opt-in` and `SPECIFY_FEATURE_DIRECTORY=spec/specs/009-participant-opt-in`. Verify exact 002 restoration after every run under the 009-only exception.
-- [ ] 1.3 Complete Spec Kit specify, clarify, plan and tasks in order. Verify both constitution checks, the requirements checklist, prerequisites including tasks and coverage of every scenario. Record read-only analysis separately and resolve conflicts before implementation.
+- [x] 1.3 Complete Spec Kit specify, clarify, plan and tasks in order. Verify both constitution checks, the requirements checklist, prerequisites including tasks and coverage of every scenario. Record read-only analysis separately and resolve conflicts before implementation.
 
 ## 2. Before any test suite
 
-- [ ] 2.1 Record strict OpenSpec validation for this change and all changes. Verify both base gitlinks and tree digests, 11 protected files, 10 Spec Kit hashes, contract lock, mapping, six independent peer heads, four peer gitlinks, two canonical schemas and four peer copies.
-- [ ] 2.2 Verify immutable inputs, dependency archives, installed inventories, tool and image identities for the [inherited suites](../../../specs/008-frappe-administration-screen/quickstart.md) and participant qualification. Block on drift, unverified inputs or shared state.
-- [ ] 2.3 Independently verify each intended runtime configuration, private loopback, blocked external IPv4 and IPv6, process and credential separation, sandbox, volatile storage, fresh trust, least privilege, deadlines and normal and abandoned cleanup. Record the ordered results. Stop on any failed or missing gate.
+- [x] 2.1 Record strict OpenSpec validation for this change and all changes. Verify both base gitlinks and tree digests, 11 protected files, 10 Spec Kit hashes, contract lock, mapping, six independent peer heads, four peer gitlinks, two canonical schemas and four peer copies.
+- [x] 2.2 Verify immutable inputs, dependency archives, installed inventories, tool and image identities for the [inherited suites](../../../specs/008-frappe-administration-screen/quickstart.md) and participant qualification. Block on drift, unverified inputs or shared state.
+- [x] 2.3 Independently verify each intended runtime configuration, private loopback, blocked external IPv4 and IPv6, process and credential separation, sandbox, volatile storage, fresh trust, least privilege, deadlines and normal and abandoned cleanup. Record the ordered results. Stop on any failed or missing gate.
 
 ## 3. Qualification and disposition
 
