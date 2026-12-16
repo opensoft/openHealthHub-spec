@@ -13,11 +13,11 @@
 ## 3. Test-first qualification
 
 - [x] 3.1 After all gates pass, reproduce the cumulative baseline through 011. Reconcile reported groups, skipped cases and independent inventories.
-- [ ] 3.2 For each new behavior and finding, record a failing executable assertion and its intended failure before implementing the change. Keep the passing run of the same assertion in Spec Kit evidence.
-- [ ] 3.3 PK1 · Compare two package builds, manifests, licenses and independent attestations. Require rejection of each altered input.
-- [ ] 3.4 PK2 · Prove invalid configurations leave targets unchanged and valid setup creates no active grant.
-- [ ] 3.5 PK3 · Install on two clean targets. Verify versions and a real packaged round trip without a checkout or network download.
-- [ ] 3.6 PK4 · Exercise repeated and interrupted installation, restart and scoped removal. Compare unrelated sentinel state before and after.
+- [x] 3.2 For each new behavior and finding, record a failing executable assertion and its intended failure before implementing the change. Keep the passing run of the same assertion in Spec Kit evidence.
+- [x] 3.3 PK1 · Compare two package builds, manifests, licenses and independent attestations. Require rejection of each altered input.
+- [x] 3.4 PK2 · Prove invalid configurations leave targets unchanged and valid setup creates no active grant.
+- [x] 3.5 PK3 · Install on two clean targets. Verify versions and a real packaged round trip without a checkout or network download.
+- [x] 3.6 PK4 · Exercise repeated and interrupted installation, restart and scoped removal. Compare unrelated sentinel state before and after.
 
 ## 4. Review and disposition
 

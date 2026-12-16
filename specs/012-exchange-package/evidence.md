@@ -227,3 +227,69 @@ and source inventory. All three passed.
   The same job was already known. Verified the unrelated sentinel, all
   scoped teardown and no retained-reader warnings. Recheck complete
   builds and milestones on the final tree.
+
+## T014 · Cumulative validation and corrected scheduler probe
+
+At `7d9dd28`, `python3 -IB code/ci/test_distribution.py` failed on
+the absent hosted job. Three new public assertions failed on the missing
+unified entry. `e44c072` passed the workflow and 45 public cases.
+Preflighted normal and abandoned offline wheel environments with Frappe
+15.128.0, pip 26.3, setuptools 84.2.1 and wheel 0.48.0. Built and installed
+the administrator client from archive inputs with network and build
+isolation downloads disabled. All eleven installed files were identical.
+At `194a752` the public simulation emitted a spurious private success
+message. The same assertion and all public cases passed without it at
+`b873ae2`. Only the private qualification entry may report installed results.
+
+### Inherited timing correction
+
+The first cumulative run completed all eleven package scenarios on
+`b873ae2`. The inherited installed held-head check stopped on guarded.py
+line 149. An earlier item six seconds from due reached the chart's own
+retry check without a confirmed matching due row. No evidence justifies
+releasing that item. Reproduced an early wake, a changed identity or
+attempt, and a stuck due row in three failing cases at `52de348`.
+The exact timing of the observed scheduler discrepancy is unknown.
+
+At `4558e08` verified the inventory of all 23 recovery files
+`6cc0ca7d93d025717b31bf6c94a0e6109a20b06ef9a858d6e25b6e1f49da0cd8`.
+Repeated the independent recovery preflights before exercising changed
+code. All 18 supervisor cases now passed with a bounded reread of the
+exact held head and native attempt. The chart still verifies due status
+independently. The original 15-second limit and all service limits
+remain unchanged.
+
+Overlapping private recovery and package runs reported incomplete paired
+cleanup, including a startup timeout before the held-head case. No scoped
+containers remained. Excluded both runs. Repeated the full three recovery
+groups serially with all eight cases passing and no remaining containers.
+The corresponding package rerun used separate time on the same isolated
+profiles.
+
+A subsequent image inspection timed out at 12 seconds. Docker passed
+the independent three-image readback in 2.38 seconds before retry.
+Kept all existing deadlines. The full qualification ran alone on the
+corrected revision. Used the same entry functions as
+`python3 -IBu code/distribution/qualify.py "$PEERS"`, including the
+single shared release, offline client installation, two complete fresh
+targets, a third populated target and separate interruption and
+conflict cases. Did not use a previously built binary for this run.
+
+### Initial review candidate
+
+- Code `4558e08a535686d42d376820a203b109a8c59ba9`.
+- Two complete 4,403,200-byte archives matched SHA-256
+  `0c0de05f52ac7a8c6ae3d707863d37edfaa0af9e19adc68c893d7333179d77fc`.
+- Manifest `5928082cc44e1d7301ed7e900f0b5ae23015b89e41f7a77210dcb9c4a58aa985`.
+  Independently checked 27 regular members plus the manifest, binary,
+  all 129 crate entries and the 11 installed administration files.
+- Disposable signer public fingerprint
+  `000f9a11852df9e97a3695e1358b1da7cd8f3def1b74911b6579c1bfb3f3d080`.
+  No private key persisted. The same archive digest was observed with
+  independent signing identities.
+- All eleven scenarios passed. All 779 distinct local checks accounted
+  for with no local skips. The 721 inherited checks plus three trace,
+  three held-item, 45 public distribution tests, one workflow test,
+  compiler, installed app, two-target acceptance and three lifecycle
+  cases are counted once. No remaining scoped containers. Recheck the
+  reviewed revision after any panel or provider corrections.

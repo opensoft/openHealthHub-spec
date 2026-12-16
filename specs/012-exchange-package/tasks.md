@@ -44,7 +44,7 @@ and [contract](contracts/package.md). All paths are relative to the assembly.
 
 ## Verification
 
-- [ ] T014 Qualify all eleven scenarios and rerun inherited, new and hosted-compatible checks with failing validation tests first in code/distribution and code/.github/workflows [FR-001, FR-002, FR-007, FR-010, SC-001, SC-002, SC-003, SC-004, SC-005]
+- [x] T014 Qualify all eleven scenarios and rerun inherited, new and hosted-compatible checks with failing validation tests first in code/distribution and code/.github/workflows [FR-001, FR-002, FR-007, FR-010, SC-001, SC-002, SC-003, SC-004, SC-005]
 - [ ] T015 Record local panel reviews and red then green results for every correction in spec/specs/012-exchange-package/evidence.md [FR-001, FR-003, FR-004, FR-007, FR-008, FR-009, FR-010]
 - [ ] T016 Publish the three private PRs, coordinate both contracts pins and gitlinks in one assembly commit and verify hosted results in spec/specs/012-exchange-package/evidence.md [FR-001, FR-002, FR-010, SC-001]
 - [ ] T017 Record the standing conditional decision on reviewed revisions in spec/openspec/changes/package-exchange-runtime/decision.md only with complete evidence and verify ordered merges, mains and 002 restoration [FR-010, SC-005]
