@@ -45,3 +45,15 @@ and [008 admission](../add-frappe-administration-screen/decision.md#t017-admissi
 remain in force. OpenEMR 8.6.0 remains ineligible for trusted clinical
 use on the assessed patient-authorized direct-read interface. No prior
 acceptance of SonarCloud or Sourcery limitations applies to 009.
+
+## T016 publication
+
+Brett Heap approved publication in the project conversation on 2026-12-15.
+
+> A. I approve publishing all three 009 PRs for T016. Update assembly pins, run hosted checks, verify private component access and report remaining blockers. Restore 002 exactly. Hold T017, keep QA unchanged and do not merge or start 010.
+
+The approval covers the three PRs, their pins and the
+[hosted verification record](../../../specs/009-participant-opt-in/evidence.md#t016-publication-and-hosted-checks).
+T017 is on hold. There is no acceptance of external check limitations
+for 009 and no authorization to merge, change QA, start 010, archive,
+deploy or access a live site.

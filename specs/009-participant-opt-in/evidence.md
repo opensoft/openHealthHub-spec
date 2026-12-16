@@ -290,14 +290,65 @@ protocol and administration results count once. The independent inventory
 found no remaining qualification containers. OpenEMR 8.6.0 remained
 ineligible with zero targets.
 
-These are local results. Hosted execution, runner timing, private component
-access and external analysis results remain unverified for 009.
+The results above cover local qualification. The hosted checks follow below.
+
+## T016 publication and hosted checks
+
+On 2026-12-15 the owner [authorized T016](../../openspec/changes/add-participant-opt-in/decision.md#t016-publication).
+The table identifies the first published heads. This record follows the runs
+it cites. The later specification and assembly checks are tracked on their PRs.
+
+| Pull request | First published head | Hosted verification |
+| --- | --- | --- |
+| [Spec #10](https://github.com/opensoft/openHealthHub-spec/pull/10) | `982d7033155588177dad469ecafdd7bb625933b6` | [Specification contracts](https://github.com/opensoft/openHealthHub-spec/actions/runs/49700036719) passed 16 trace tests and six strict OpenSpec changes. All 15 requirements and success criteria mapped to 17 tasks across four stories. |
+| [Code #8](https://github.com/opensoft/openHealthHub-code/pull/8) | `69f0446db5c39887e69fe834493552462e07b934` | [Rust acceptance](https://github.com/opensoft/openHealthHub-code/actions/runs/49700062448) passed preflight, delivery, Rust and exchange. |
+| [Assembly #10](https://github.com/opensoft/openHealthHub/pull/10) | `b0b13cab733f7e05988731c0f4054c3af066f4d2` | [Validation](https://github.com/opensoft/openHealthHub/actions/runs/49700457595/job/153096233481) passed naming, manifest and lockstep pin checks. |
+
+Both component PRs were open at the locally verified revisions before
+the assembly pins moved. Both gitlinks, commit fields and SHA-256 digests
+advanced in one commit. There were no workflow references to change.
+Local review of the assembly plan link and pins found no outstanding
+finding. The published trees matched all 303 local file and gitlink
+entries by path, mode, type and object ID.
+
+The assembly job reported the GitHub App as its credential source with
+read-only contents permission. It checked out both full component commits
+above. The validator checked both gitlinks, recomputed the specification
+and code digests beginning `e31cbb69f3c0` and `be30c9259176`, respectively,
+and matched all 11 protected files. The pin step ran. The unavailable
+components fallback was skipped.
+
+Hosted results include 39 Rust tests, 44 delivery cases, 19 exchange cases,
+34 administration cases, seven participant launcher checks and 42 isolated
+participant cases with verified removal. The assessment step reported 126
+tests and one skip. Its installed class requires the separate verified
+OpenEMR archive. The full 132-test assessment, private peer comparisons,
+installed Frappe HTTP and browser cases are local evidence only. The
+hosted results do not change the 006 clinical restriction.
+
+### External findings on the first published heads
+
+The [specification](https://github.com/opensoft/openHealthHub-spec/runs/153094990205)
+and [assembly](https://github.com/opensoft/openHealthHub/runs/153096503900)
+SonarCloud quality gates passed. The [code check](https://github.com/opensoft/openHealthHub-code/runs/153095285979)
+ended cancelled. SonarCloud reported an analysis failure without a cause.
+Two annotations remain open. They do not establish why analysis stopped.
+
+- **Failure** at [client.py line 40](https://github.com/opensoft/openHealthHub-code/blob/69f0446db5c39887e69fe834493552462e07b934/participant/client.py#L40).
+  SonarCloud flagged possible path traversal from a command-line argument.
+  The launcher passes the front socket descriptor via `pass_fds`. The
+  client converts the argument to an integer and calls `os.read` on a
+  descriptor. No filesystem path is opened at the flagged call. Keep
+  the finding open for review of the descriptor boundary.
+- **Warning** at [test_participant.py lines 650–651](https://github.com/opensoft/openHealthHub-code/blob/69f0446db5c39887e69fe834493552462e07b934/participant/test_participant.py#L650-L651).
+  The timeout assertion includes both `Late()` construction and
+  `receive()`. Constructing the fixture separately would isolate the
+  expected exception.
+
+Sourcery skipped all three private repositories under its public-only plan.
+No 009 limitation has been accepted. No rules were suppressed.
 
 ## Disposition
 
-Local verification and review through T015 only. T016 awaits publication
-authority and hosted validation of the three branches. The assembly
-plan link is local. Both gitlinks and manifests deliberately still refer
-to the verified 008 mains. T017 requires a separate owner decision on
-reviewed revisions. No acceptance of external limitations for 009,
-merge, archive, QA, new clinical source or deployment.
+T016 records publication and verification. T017 remains on hold.
+No QA changes, clinical access, deployment, archive, merge or start of 010.

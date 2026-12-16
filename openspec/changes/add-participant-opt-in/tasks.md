@@ -17,5 +17,5 @@
 - [x] 3.3 Verify PI1–PI3 across both sides and two tenants. Correlate client results with independent Rust review and audit, including denied privileges, single-use confirmation, competing grants and redraft.
 - [x] 3.4 Verify PI4–PI6 through independent observations of pause, regrant, approval races, release boundaries, receiver counts, stale and unknown outcomes, expiry, redaction and removal. Separate controlled fault cases from real service evidence.
 - [x] 3.5 Repeat inherited and new suites, traceability, strict validation, assembly checks and local reviews on the final revisions. Address findings with failing regressions first and retain the results.
-- [ ] 3.6 On separate publication authority, publish both components, update both assembly pins together in one commit and verify hosted checks, private fetches, digests and assembly review. Record external limitations afresh.
+- [x] 3.6 On separate publication authority, publish both components, update both assembly pins together in one commit and verify hosted checks, private fetches, digests and assembly review. Record external limitations afresh.
 - [ ] 3.7 Obtain explicit admission on the reviewed revisions and record the decision, outstanding limitations and remaining holds. Verify no QA, live, merge or archive authority is implied.
