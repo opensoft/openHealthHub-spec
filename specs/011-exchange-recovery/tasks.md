@@ -40,8 +40,8 @@ Paths are assembly-relative. All results go in [evidence](evidence.md).
 
 **Independent test** · Observe active senders across interrupted reversal and inspect stores after supervisor loss.
 
-- [ ] T012 [US4] Write failing cutover, handback, expiry, decision exhaustion and abandonment tests in code/recovery [FR-008, FR-009, FR-010, SC-004, SC-005]
-- [ ] T013 [US4] Implement fenced transitions, original limits and cleanup in code/durable-delivery/src/bin and code/recovery [FR-008, FR-009, FR-010, SC-004, SC-005]
+- [x] T012 [US4] Write failing cutover, handback, expiry, decision exhaustion and abandonment tests in code/recovery [FR-008, FR-009, FR-010, SC-004, SC-005]
+- [x] T013 [US4] Implement fenced transitions, original limits and cleanup in code/durable-delivery/src/bin and code/recovery [FR-008, FR-009, FR-010, SC-004, SC-005]
 
 ## Verification
 

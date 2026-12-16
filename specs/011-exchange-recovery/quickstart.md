@@ -30,3 +30,26 @@ Compare independent installed and hub records across real process stops.
 On discrepancy retain only aggregate results, fence affected work and
 destroy the run. Verify no named runtime or storage survives and restore
 002 exactly. No QA access or live recovery.
+
+## Commands after clearance
+
+Run the inherited commands from 010, then the following from the assembly.
+PEERS is the same verified private bare repository directory as in 010.
+Use the existing assembly Python with PyYAML for the local workflow check.
+The two service groups use separate disposable clusters. The lifetime
+case waits for the real 240-second deadline. The retry tests wait for
+the actual 30-second leases and the native source scheduler.
+
+```sh
+python3 -IB code/recovery/test_workflow.py
+python3 -IB code/recovery/test_schedule.py
+python3 -IB code/recovery/qualify.py
+python3 -IB code/recovery/test_orphan.py
+python3 -IB code/recovery/rehearse.py "$PEERS"
+```
+
+The last command starts six installed peers and one supervised recovery
+runtime. Use fresh sites and a new authority for each invocation. A stopped
+case invalidates the run. Fix the cause and start a new disposable run.
+No endpoint, deployment or live credentials are accepted. Hosted jobs omit
+the private installation. Retain the independent checks separately.

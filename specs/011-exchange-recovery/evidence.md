@@ -232,3 +232,44 @@ failed. A different approver resumed only on the matching revision.
 Rejected replay. In a separate transition a link ended at both peers
 and remained unusable after stale restore. Verified runtime removal,
 Rust formatting and Clippy for all targets with warnings denied.
+
+## T012 · Reversal and lifetime regressions
+
+On T011, all five new sender and budget tests failed before adding the
+direct identity, sender transfer and retirement status. The separate
+duration case failed on missing retirement status and the release command
+omitted that case. The abandonment test already passed with the existing
+watchdog on a populated recovery installation. No change to that mechanism
+was needed. The first installed run mixed the older service with a newer
+role set during startup. Excluded it. Repeated using the complete driver
+from c1401d1 and prior executable cd718e08. Four preceding cases passed.
+The new installed test failed precisely at the first fence on line 100.
+The independent workflow test failed on a missing recovery job before
+adding the job. It then passed with a pinned read-only checkout and an
+explicit preflight dependency.
+
+## T013 · Both transitions and nonrenewable limits
+
+Verified fe7349a0, all 19 existing packaged files, the updated exchange
+881aa2bb and unaffected packages, configuration and preflights. Repeated
+the isolated group and private schedule and workflow checks. All 34
+shorter service cases, one full 240-second authority run and the orphan
+probe passed. Independently observed 64 decisions and no additional
+mutation after restart or restore. The watchdog stopped an abandoned
+run with original and restored copies, witness and data present and
+the launcher verified removal. The lifetime case ran in its own cluster
+and verified expiry after both restart and restore. Formatting and
+Clippy passed for all targets with warnings denied.
+
+On the seven-runtime installation all five ordered cases passed with
+removal. Observed the source and hub on both sides of commit, worker
+loss, both practice stops, original receipt and one current read, stale
+restore, rejected mismatch and separate approval. Fenced hub to direct
+then direct to hub. Killed the coordinator before each activation and
+observed both paused. Verified a matching checkpoint, rejection of the
+old sender and one new accepted delivery per transition. Final practice
+counts showed five effects and no billing or claim batch changes. After
+the last backup, ended the link at both sites. Restore remained paused.
+The additional private profile preflight first refused uncommitted code.
+Repeated after committing the changed code. Normal and abandoned
+profiles then passed without changing the guard.
