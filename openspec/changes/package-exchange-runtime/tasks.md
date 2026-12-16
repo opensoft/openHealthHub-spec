@@ -12,7 +12,7 @@
 
 ## 3. Test-first qualification
 
-- [ ] 3.1 After all gates pass, reproduce the cumulative baseline through 011. Reconcile reported groups, skipped cases and independent inventories.
+- [x] 3.1 After all gates pass, reproduce the cumulative baseline through 011. Reconcile reported groups, skipped cases and independent inventories.
 - [ ] 3.2 For each new behavior and finding, record a failing executable assertion and its intended failure before implementing the change. Keep the passing run of the same assertion in Spec Kit evidence.
 - [ ] 3.3 PK1 · Compare two package builds, manifests, licenses and independent attestations. Require rejection of each altered input.
 - [ ] 3.4 PK2 · Prove invalid configurations leave targets unchanged and valid setup creates no active grant.

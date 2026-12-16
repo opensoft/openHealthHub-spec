@@ -96,3 +96,18 @@ watchdog termination at exit 137. All ten scoped instances disappeared.
 Entry cleared for the inherited baseline. Recheck new files, contracts,
 builder inputs and affected runtime profiles before their first use.
 Record package acceptance separately from these probes.
+
+## T004 · Predecessor reproduction
+
+After entry commit `6e13cda`, repeated the [011 acceptance groups](../011-exchange-recovery/evidence.md)
+on the unchanged code merge. All 721 distinct local checks passed with
+no skips. The original 628 include 132 installed assessment checks,
+16 installed HTTP and 11 browser cases, 45 participant cases and all
+18 installed peer cases. Independently inspected four nine-process
+topologies. The 93 additions through 011 include three trace mutations,
+26 local integrity checks, 54 service cases, a full 240-second lifetime,
+one orphan case and eight installed recoveries on three independent
+six-site groups. Confirmed empty runtime inventory. The specification
+trace suite passed 22 mutations. Checked the unchanged 011 assembly pins,
+sorted trees, manifest, naming, core, explicit path, all 64 scenarios
+and 11 strict changes again. No new feature test ran before this baseline.
