@@ -8,20 +8,18 @@ each side, keeping participant authority out of Frappe administration.
 
 > A, Yes. Prepare the 009 participant opt-in and revocation OpenSpec proposal for my ratification. I approve reusing the Linux checkout for 009 only. Restore 002 exactly after every run. Keep QA unchanged. Do not merge.
 
-## Ratification pending
+## Owner ratification · 2026-12-15
 
-The decision requested is approval of the [proposal](proposal.md),
-[design](design.md), [six requirements and sixteen scenarios](specs/participant-opt-in/spec.md)
-and [handoff gates](tasks.md) at the exact local specification commit
-presented for review. The terminal interaction and restricted adapter
-are proposed design choices. Scope selection and checkout permission
-do not ratify them.
+Brett Heap ratified the exact local specification commit
+`0541cc0549bfbcc6c694eea64fd5dd61be0b8fa7` in the project conversation.
 
-Record the owner's response and the reviewed commit before starting
-Spec Kit. Require every entry gate before the first suite and failing
-tests before each implementation change. Publication, admission, merge,
+> A. Ratify 009 as written and continue under the approved checkout exception. Follow Spec Kit, verify all entry gates before testing and write failing tests first. Restore 002 exactly. Keep QA unchanged. Do not merge.
+
+The decision covers the [proposal](proposal.md), [design](design.md),
+[six requirements and sixteen scenarios](specs/participant-opt-in/spec.md)
+and [handoff gates](tasks.md) at that revision. It authorizes Spec Kit
+and gated test-first implementation. Publication, admission, merge,
 archive, live activity and deployment remain separate decisions.
-Keep QA unchanged.
 
 ## Temporary checkout exception
 

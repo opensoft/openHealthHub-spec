@@ -1,6 +1,6 @@
 # Feature 009 · Participant opt-in and revocation
 
-**Proposed for owner ratification.** The [decision record](decision.md)
+**Ratified 2026-12-15.** The [decision record](decision.md)
 covers scope selection, the checkout exception and the verified starting points.
 
 ## Why

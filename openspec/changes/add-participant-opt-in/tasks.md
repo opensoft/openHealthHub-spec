@@ -1,7 +1,7 @@
 ## 1. Authority and Spec Kit handoff
 
-- [ ] 1.1 Record the owner's decision on the exact proposed revision in [decision.md](decision.md). Verify scope, constitution status, Phase 2 decisions and the continuing 006–008 limits.
-- [ ] 1.2 Verify the three starting commits, matching branches and original 002 snapshot. Explicitly set `SPECIFY_FEATURE=009-participant-opt-in` and `SPECIFY_FEATURE_DIRECTORY=spec/specs/009-participant-opt-in`. Verify exact 002 restoration after every run under the 009-only exception.
+- [x] 1.1 Record the owner's decision on the exact proposed revision in [decision.md](decision.md). Verify scope, constitution status, Phase 2 decisions and the continuing 006–008 limits.
+- [x] 1.2 Verify the three starting commits, matching branches and original 002 snapshot. Explicitly set `SPECIFY_FEATURE=009-participant-opt-in` and `SPECIFY_FEATURE_DIRECTORY=spec/specs/009-participant-opt-in`. Verify exact 002 restoration after every run under the 009-only exception.
 - [ ] 1.3 Complete Spec Kit specify, clarify, plan and tasks in order. Verify both constitution checks, the requirements checklist, prerequisites including tasks and coverage of every scenario. Record read-only analysis separately and resolve conflicts before implementation.
 
 ## 2. Before any test suite
