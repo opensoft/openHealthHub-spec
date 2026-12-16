@@ -42,3 +42,43 @@ Run `python3 -IB spec/ci/test_trace.py`, `python3 -IB spec/ci/trace.py` and
 Pins stay at 008 until separately approved publication of both legs, followed
 by one assembly pin update. No shared site, QA, admission, deployment or
 merge. Restore and verify the exact 002 snapshot after each run.
+
+## Local check of the pull request workflow
+
+From the assembly root with both 009 components selected, use the local
+Python 3 interpreter with PyYAML (verified with 6.0.3). This checks the
+read-only job and command order without executing workflow input. Run the
+five listed commands separately from `code/` to rehearse the two jobs.
+Record hosted results separately at T016.
+
+```sh
+python3 -IB - <<'PY'
+from pathlib import Path
+import re
+import yaml
+
+path = Path("code/.github/workflows/rust.yml")
+workflow = yaml.load(path.read_text(), Loader=yaml.BaseLoader)
+assert workflow["on"]["pull_request"] == ""
+assert workflow["permissions"] == {"contents": "read"}
+jobs = workflow["jobs"]
+exchange = jobs["exchange"]
+assert exchange["needs"] == "preflight"
+for job in (jobs["preflight"], exchange):
+    assert not {"if", "continue-on-error", "permissions"} & job.keys()
+    checkout, *steps = job["steps"]
+    assert re.fullmatch(r"actions/checkout@[0-9a-f]{40}", checkout["uses"])
+    assert checkout["with"] == {"persist-credentials": "false"}
+    assert all(set(step) <= {"name", "run"} for step in steps)
+assert [s["run"] for s in jobs["preflight"]["steps"][1:]] == [
+    "python3 -I ci/delivery.py --preflight",
+]
+commands = [s["run"] for s in exchange["steps"][1:]]
+assert commands[:2] == ["python3 -IB ci/test_exchange.py", "python3 -IB ci/exchange.py"]
+assert commands[2:] == [
+    "python3 -IB participant/test_run.py",
+    "python3 -IB participant/run.py",
+], "expected both participant checks after exchange"
+print("Participant checks required in the exchange job")
+PY
+```
