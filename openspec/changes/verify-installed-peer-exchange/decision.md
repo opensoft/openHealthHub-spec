@@ -34,10 +34,10 @@ package outcome does not by itself approve this decomposition.
 | Order | Proposed change | Deliverable for review |
 | --- | --- | --- |
 | 010 | [Installed peer exchange](proposal.md) | Installed native control and hub paths with independent observations |
-| 011 | Restart and recovery | Durable service restart, coordinated restore and single-sender reversal |
-| 012 | Distribution | Versioned package, offline installation and configuration |
-| 013 | Upgrade | Populated upgrade, interruption and rollback rehearsal |
-| 014 | Operations | Monitoring, operator runbooks and final independent rehearsal |
+| 011 | [Restart and recovery](../recover-exchange-service/proposal.md) | Durable service restart, coordinated restore and single-sender reversal |
+| 012 | [Distribution](../package-exchange-runtime/proposal.md) | Versioned package, offline installation and configuration |
+| 013 | [Upgrade](../rehearse-exchange-upgrades/proposal.md) | Populated upgrade, interruption and rollback rehearsal |
+| 014 | [Operations](../verify-exchange-operations/proposal.md) | Monitoring, operator runbooks and final independent rehearsal |
 
 For each row review the proposal, design, capability delta and handoff gates.
 Record the owner's actual disposition and exact revision separately after
