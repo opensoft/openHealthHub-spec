@@ -405,3 +405,33 @@ Rechecked the focused review, including the new release ordering.
 Timing, integrity, result assignment, key independence and tenant
 separation follow-ups also cleared. The earlier no-submission limitation
 remains. Retain all original runtime and isolation limits for the rerun.
+
+### Run isolation correction
+
+The full run with abef3fc passed the inherited suites but stopped after
+482 seconds at the siteio.py worker wait. No success was counted. The
+runtime inventory emptied. The available diagnostic could not establish
+the worker's original failure. Two independent regressions exposed a
+masked worker exception and a sequencing problem. The existing schedule
+allowed another case to revisit a worker with a held message that could
+become due again. Never rely on finishing subsequent cases before the
+peer's scheduler delay. Do not redrive, edit, delete or retry that work.
+
+On abef3fc the new test_stopped_worker_diagnostic propagated queue.Empty
+instead of the stopped worker's InterruptedError. The new
+test_no_schedule_after_pending found a reused terminal tenant. The
+test_one_approved_run_per_group check observed one setup instead of
+four. These are in code/installed/test_sites.py. After correction all
+35 launcher and 16 confirmation checks passed. Site diagnostics still
+export only approved source locations. See the [reproduction steps](quickstart.md#after-entry).
+The four fresh installations run serially with no sharing between them.
+A separate controller result must agree with each exact case list.
+All 18 assertions remain mandatory, with a single aggregate report.
+No container deadline or authority limit changed. The outer host
+budget covers all four separate runs.
+
+New code `8dcc7f0496d537038fb308fb3d4372b54c0e89ab`,
+19 inputs with inventory SHA-256
+`d957f1e95f105ded201f16613d8285a439717cd7dc106e6269e7553bc7f76f7a`.
+Unchanged peer inputs, topology and Rust binary. Repeated the independent
+six-peer isolation, normal removal and abandoned removal before execution.

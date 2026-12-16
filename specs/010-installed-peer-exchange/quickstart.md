@@ -55,10 +55,15 @@ python3 -IB code/installed/test_confirmation.py
 python3 -IB code/installed/test_installed.py "$PEERS"
 ```
 
-The last command runs setup, runtime and teardown interruption probes,
-then a fresh installation and all 18 assigned cases. It verifies removal.
-A missing stage or result fails the suite. Count the installed cases once,
-excluding their outer runner, not once per setup probe or diagnostic.
+The last command runs setup, runtime and teardown interruption probes
+and all 18 assigned cases across four independent runs. Each run starts
+six fresh peers, two isolated tenant bindings, a separate direct control
+and a fresh administration site, then verifies removal before the next
+run. The bounds remain 600 seconds per container and 240 seconds and
+64 decisions per service. Each tenant ends its run after an intentional
+hold or loss of ordinary access. This prevents a later case from retrying
+prior work. The host allows four 750-second budgets for the four runs.
+Count the 18 cases once. The outer launcher and diagnostics add no cases.
 Run the native and administration protocol checks using the inherited
 exchange commands. The four historical protocol tests and one new
 administration test are included there. Compare the independent runtime
