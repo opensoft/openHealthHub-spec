@@ -283,3 +283,125 @@ directory of the final copy. Compared the 10 unchanged base layers,
 configuration and platform, the actual binary, hashes of all 19 packaged
 test and administration files, OS inventory and libraries. Repeated
 independent expiry and preflight for the tested image.
+
+## T013 · Installed stop and review work in progress
+
+The six-site direct diagnostic first stopped on the missing end_link
+handoff. After implementation, separate authenticated native patient-link
+revocations at both peers denied ordinary reads. The chart refused a
+withdrawal without the separate permission and one with a wrong version.
+The authorized final received a genuine second receipt, the earlier
+practice review became held, and the advisory lookup for a submitted
+revision recommended correction or void. This last assertion exercises
+the practice's existing policy against real saved evidence with the
+submitted flag. The disposable site has no previously submitted billing
+case or batch. No claim was created or submitted. Keep that distinction
+when weighing this evidence.
+
+The first Rust rerun passed 22 protocol and 34 administration cases.
+The installed revocation at the dispatch callback then returned 503. The
+focused test in test_administration.py reproduced 503 instead of 404.
+Rechecking the control revision on receipt of the callback before
+interpreting an absent reply passed that test. The peer check ran on
+the second binding. The separate administration outage passed on the
+first binding. The direct control required no Rust availability.
+Independent 15-second abandonment probes observed entry into setup,
+runtime and teardown, forced expiry 137 and removal of all three private
+names. The runtime and teardown probes included the site database,
+cache and loopback listener. This supplements the six-way entry probes.
+
+### Local review and red checks
+
+Compared assembly bb28b1a, spec c678c69 and code 398d629 through a8d3ea9
+against their respective origin/main bases. Used the local pre-PR panel
+for architecture, performance, security, test strategy, static analysis,
+contract, integrity, reliability and maintainability. The following
+is remediation history, not final sign-off.
+
+- The installed historical case failed before verified intake. On the
+  direct projection, test_exact_native_reason got None. Export only
+  the authenticated withdrawn reason, refuse missing and different ones.
+  The old installed image also failed the new assertion on line 60.
+- A private grant carrying only delivery references did not independently
+  bind the source event and message. The four targeted protocol cases
+  failed against c3901930 with the extended grant. After db281cf all
+  four passed on binary 72803818. Bound all four identifiers and compared
+  the two targets against the prior acknowledged publication. Rebuilt
+  with the same base, hashes of all 19 packaged files, package inventory,
+  offline formatting and Clippy checks and independent expiry.
+- The expanded launcher cases against the old code failed 19 assertions
+  with two errors. They exposed incomplete trust isolation, accepting
+  missing or mismatched test selections, unapproved diagnostics and
+  incorrect totals, a failed injection counting as observed, an
+  inconsistent two-query observation, setup timing, unnecessary branching,
+  and missing active-tenant and late-authority cases. The confirmation
+  suite failed two assertions with three errors for rotation and restore,
+  changed stored reviews, incomplete withdrawals and unexpected changes
+  to Rust storage. Test changes recorded at 9f55419.
+- Before resuming validation, rechecked the 002 preservation records and
+  the approved Linux location. Queried all three GitHub mains again and
+  matched the same merged bases. Rechecked the ratified ancestry, pins,
+  private contracts, selection, Spec Kit manifest and all 11 strict changes.
+
+### Installed remediation checks · 16 December 2026
+
+Code `52b3fb73821d648ec3e97b5289b5adc6e777c270`, 19 installed inputs
+with inventory SHA-256 `6c6a44492c451033a05f1ef5ff139abecca029e3bd4637b817313490d1da5de0`.
+Before the run, verified all six bare commits, all contract copies and
+both peer images, all ten Spec Kit inputs and the three unchanged bases.
+Repeated expiry, removal and isolation for the Rust, assessment, site,
+terminal, browser, paired browser and six-peer layouts. No disagreement.
+The installed hub matched the verified Rust image in platform, full
+filesystem and configuration. All nine live runtimes were inspected.
+Checked exact code revision and inventory again after removal.
+
+Used the [three commands](quickstart.md#after-entry). A new static test
+counted its own literal pattern as a duplicate import. Reproduced the
+mismatch and changed the check to count actual Python calls. All 31
+launcher and 16 confirmation cases passed. All 18 installed cases passed
+in 418 seconds including the interruption exercises, installation and
+removal. No 010 container remained, including stopped containers.
+
+| Scenario | Installed checks and independent result |
+|---|---|
+| Fresh installation | Six peers, three independent pairs, 23 migrated tables per peer, retired legacy admission, disjoint trust and stores, fresh disabled services |
+| Ineligible input | Binding, signer, key, migration, inventory and packaged-source checks before issuing authority, including negative mutations |
+| Wrong relationship | test_active_foreign and test_foreign_relationship. Known acknowledged reference on one active pilot failed on the other. Both journals and ledgers unchanged |
+| Independent decisions | test_activation. Editor denied, draft and single grant could neither publish nor exchange |
+| Valid route | test_activation and test_current_eligibility. Both grants preceded separate approval. Independent control view and qualified operations agreed |
+| No direct shortcut | test_z_no_shortcut. Stopping Rust blocked notification and practice read. The separate direct pair still reviewed its own final |
+| Rolled-back signature | test_atomic_final. No event, outbox or practice effect survived |
+| Committed change | test_atomic_final. One pending item, zero effects before dispatch, one settled receipt after exact proof, no billing change |
+| Lost acknowledgement | test_lost_reply and test_y_unproven. One send and one lookup for a lost answer. Unprovable result stayed unsettled |
+| Comparable final and correction | test_current_facts. Direct and mediated reviews matched. Same ancestry and stale hold. PostgreSQL added only a consumed marker for each mediated read |
+| Missing predecessor | test_x_missing_predecessor. Early correction stayed held and another visit completed |
+| Authority changes during read | test_stopped_read, test_grant_ends and test_after_response. Late pause and link changes also denied release. Only a completed fault counts |
+| Participant revokes | test_za_stop_destination, test_zb_stop_source and test_zc_after_observation. No later practice send. Renewal alone stayed paused. Each side required explicit resume |
+| Historical withdrawal | test_zz_historical. Verified both original pointers retired and withdrawn at both peers, denied ordinary access and paused work, compared saved review and billing fingerprints, checked practice advice under the limitation above |
+| Administration outage | test_outage. With the web server stopped, a current delivery and read passed. Failed verification withheld facts. Direct emergency pause blocked subsequent access |
+| False success | Positive and negative comparisons of receipt, effect deltas, exact history, row fingerprints and one-to-one result assignments. Extra, missing, substituted and unapproved output cases refused |
+| Interrupted run | Startup, runtime and teardown probes all expired with independent removal. The normal installation verified all exits, removal and the bounded aggregate output |
+
+The control channel uses one snapshot for journal counts. Mapping keys
+are independent of transport rotation. The final handoff rechecks live
+authority after observations. No submitted item was fabricated. Neither
+the synthetic exception nor any passing case authorizes external release.
+
+### Follow-up on the release boundary
+
+After the first 18-case pass, the panel found a restoration call between
+the final release decision and practice delivery. In
+`python3 -IB code/installed/test_sites.py Installation.test_no_restore_between_decision_and_practice`
+the injected pause during restoration produced a practice effect under
+paused authority. Now only an injected configuration change on a denied
+path can require restoration. The practice call always completes, even
+if restoration fails. The unchanged new test requires one handoff with
+no intervening restoration. All 32 launcher cases and 16 confirmation
+cases passed at `abef3fc83593b6a5affba3055fad213474df4792`. The inventory
+of all 19 files changed to
+`387de42e227d83fc8ca1a8a4e8150c7caf0b6004707bc622339407e4c173c4ce`.
+Changes after the earlier run were confined to handoff.py and test_sites.py.
+Rechecked the focused review, including the new release ordering.
+Timing, integrity, result assignment, key independence and tenant
+separation follow-ups also cleared. The earlier no-submission limitation
+remains. Retain all original runtime and isolation limits for the rerun.

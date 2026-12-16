@@ -43,7 +43,27 @@ Run `python3 -IB spec/ci/test_trace.py`, `python3 -IB spec/ci/trace.py`,
 `python3 -IB scripts/test-feature-paths.py` and the installed cases under
 `code/installed` with the private bare repository root. Verify independent
 observations for all 17 scenarios, redaction and post-run removal.
-Repeat cumulative suites, strict validation, checks and local reviews.
+Use the same verified private input directory as the native profile. Run
+the following from the assembly after the checks above. Keep PEERS in
+the local shell only. The installed command requires the two pinned
+bench images, sandboxed browser and validated Rust build inputs. There
+is no site or remote-service parameter.
+
+```sh
+python3 -IB code/installed/test_sites.py
+python3 -IB code/installed/test_confirmation.py
+python3 -IB code/installed/test_installed.py "$PEERS"
+```
+
+The last command runs setup, runtime and teardown interruption probes,
+then a fresh installation and all 18 assigned cases. It verifies removal.
+A missing stage or result fails the suite. Count the installed cases once,
+excluding their outer runner, not once per setup probe or diagnostic.
+Run the native and administration protocol checks using the inherited
+exchange commands. The four historical protocol tests and one new
+administration test are included there. Compare the independent runtime
+inventory with the pre-run list, including stopped containers. Repeat
+cumulative suites, strict validation, checks and local reviews.
 
 Publish private component PRs only after validation. Update both pins,
 digests and workflow references together, then verify hosted results and
