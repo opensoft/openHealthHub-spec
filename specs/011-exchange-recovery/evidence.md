@@ -407,3 +407,80 @@ the ratified proposals, designs and 64 scenarios, locked dependencies,
 Spec Kit core 10/10, manifest, neutral naming, both tree digests and
 11 protected shape files. Local review findings above were resolved.
 Hosted checks and revision-specific admission are separate.
+
+## T015 follow-up · PR review and failing regressions
+
+The local nine-role PR review examined the three published heads and
+review threads. No hosted Codex review was requested. The first
+[code check](https://github.com/opensoft/openHealthHub-code/runs/153651125095)
+cancelled with 14 annotations on `18f1a0b68df3d016ed4cb983785f1138d9f714c2`.
+Q5 did not cover that result. The following checks use the [quickstart](quickstart.md)
+commands with the named suites or installed cases selected independently.
+
+| Red revision | Failure before correction | Correction and retest |
+|---|---|---|
+| `4903e5f` | Six tests in `test_quality.py` reproduced five shared temporary path warnings, two assertion diagnostics, four dictionary constructors, the duplicate entrypoint, overly broad exception handling and branch cost 16. The workflow test missed the new command. | `4530898` narrows error handling, separates control dispatch, uses explicit fields and assertions and shares the entrypoint. All six and the job contract passed. |
+| `4903e5f` | `test_shape` observed cluster state outside the private source directory. It also showed noncanonical nested identities and unknown event fields accepted, and a queued correction unavailable after a confirmed predecessor. | `4530898` verifies ownership, path and 0700 access before cluster creation. PostgreSQL reported private data and socket paths. Admission and comparison require a canonical round trip. A contiguous correction waits across restart until the prior receipt is settled. |
+| `4903e5f` | `test_supervisor` failed on a real pipe with eight 128-target records and on a held checkpoint. Installed `test_streams` stopped at line 16 when the unrelated second item tried to advance during worker loss. | `4530898` bounded the full response at 4 MiB, checked explicit holds against both peers and kept separate native and service retry accounting. A lost worker now leaves the chart a local negative reply without forwarding the item. |
+| `f9e0d56` | The new `test_due_held_head` stopped on unrelated delivery at line 94. The supervisor regression required refusal before assignment if a held head could not be accounted for. | `cc62062` verifies the due head before assignment. A held chart packet receives only local refusal. The practice never receives it. |
+| `e2bf20a` | The same installed test stopped at line 114 when the older held retry was six seconds from due, inside the chart's ten-second lookahead. | `9454421` waits within a bounded interval and rechecks native eligibility. Two other commitments each reached the practice once, the first remained held through handback and the installation was removed. |
+
+The final timing case passed on six fresh peers and one recovery process.
+The QA reviewer rechecked this change and cleared the timing finding.
+No native schema, upstream peer, lease, backoff, authority lifetime or
+review requirement changed. The practice's independent receipt and
+acceptance counts and the chart's remaining outbox were checked.
+
+### Changed input verification
+
+| Input | SHA-256 |
+|---|---|
+| Recovery image | `1e81d2fa4cb05540912125dce232e212212d87e312301b8269ce5ae3422c53b1` |
+| Recovery executable | `50fb72b3eb5c5a2d4fdd8a05ffeca270db2e35dda69435644a26a8cf03eeb053` |
+| Six Rust sources | `858adb48ae51fa3b7920bd8db50501193fcbb0f76c76a8798e8ac7aaa3b777c1` |
+| Final 23 Python sources | `4ed2d07341d1182252850ae503f5c293fce2d94d4bf389dd1b6d398a73093434` |
+| Installed peer driver sources | `c809b9c2576b8b53a7e5a77f3fcea55b7f3e3bd891a67fb5811a842feba8a134` |
+
+An independent probe attempted to create its private directory in the
+wrong order and stopped. Corrected the fixture and repeated the complete
+normal and abandoned preflights before qualification. Verified the private
+cluster and restart, 28 namespace identities, watchdog and removal.
+Verified all seven installed runtime profiles, all 19 exchange files,
+unchanged exchange executable, dependency inventories and exchange
+preflight. Formatting and Clippy passed on the completed sources.
+
+## T016 · Initial publication
+
+| Private review | Initial revision | Required GitHub Actions |
+|---|---|---|
+| [Specification 12](https://github.com/opensoft/openHealthHub-spec/pull/12) | `772c9850f3e8c16921172c2cfe9f85d76d3ca51f` | [Passed](https://github.com/opensoft/openHealthHub-spec/actions/runs/49862290741) |
+| [Code 10](https://github.com/opensoft/openHealthHub-code/pull/10) | `18f1a0b68df3d016ed4cb983785f1138d9f714c2` | [Five jobs passed](https://github.com/opensoft/openHealthHub-code/actions/runs/49862446943) |
+| [Assembly 12](https://github.com/opensoft/openHealthHub/pull/12) | `9eaaa24d64e355ce57d3be1d3d53b567f7963246` | [Passed](https://github.com/opensoft/openHealthHub/actions/runs/49862656983) |
+
+The read-only App fetched both exact private commits. The gitlinks,
+pin records, tree digests a51ef351f69d and 45bbe9a99c02, and 11
+protected files matched. Sourcery skipped each initial revision under
+its public-only plan. SonarCloud passed specification and assembly.
+The cancellation and findings on the code head prompted the corrections
+above. These initial runs are superseded for admission.
+
+### Local requalification after review
+
+Reviewed code `94544210338e7cbf663be14df443613502b36b72` passed
+721 distinct checks with no local skips. The total includes the
+628 inherited checks, 3 new trace cases, 54 service cases, 1 real
+expiry, 1 orphan cleanup, 15 supervisor, 4 schedule, 1 job contract,
+6 quality and 8 installed recovery cases. Observed all nine runtimes
+in each of the four 010 installations. Checked independent removal.
+The 011 groups ran separately on identical verified inputs with fresh
+sites each time. The five restart cases, two backlog and fencing cases
+and one held retry case passed. The backlog test delivered an unrelated
+item before settling the first, observed both original backoffs, then
+verified handback past an explicitly held item on a different encounter.
+
+One 007 HTTP run disconnected while recording a synthetic receipt
+during the outage scenario under concurrent load. Excluded that run.
+Repeated the entire unchanged group with less concurrency and the same
+deadlines. All 16 passed. The browser group passed all 11 installed
+cases. OpenEMR 8.6.0 stayed ineligible with no targets. No external site
+or QA change was involved.
