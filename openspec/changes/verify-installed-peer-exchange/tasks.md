@@ -17,7 +17,7 @@
 - [x] 3.3 IP1 · Verify separate installed sites, two tenants and independent control ledgers. Require refusals for shared or substituted inputs.
 - [x] 3.4 IP2 · Compare screen and terminal decisions against Rust state. Prove that stopping Rust interrupts only the hub path.
 - [x] 3.5 IP3 · Correlate committed notifications, ingestion, effects and receipts. Require zero effects for rollback and one for a lost response.
-- [ ] 3.6 IP4 · Compare fresh final and corrected reads across both pairs. Confirm stale versions and changed authority cannot release facts.
+- [x] 3.6 IP4 · Compare fresh final and corrected reads across both pairs. Confirm stale versions and changed authority cannot release facts.
 - [ ] 3.7 IP5 · Verify withdrawal scope, participant revocation, independent pause and administration outage against site history.
 - [ ] 3.8 IP6 · Reject false success, compare sanitized counts and verify interrupted installation and runtime disposal.
 

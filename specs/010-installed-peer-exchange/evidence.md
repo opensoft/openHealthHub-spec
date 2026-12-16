@@ -221,3 +221,49 @@ against entry. Independent runtime inventory finished empty.
   pointers, the event, delivery, accepted receipt and envelope removal
   against installed state. It counted no billing or claim change. Exclude
   that repeated diagnostic from the suite total.
+
+## T010 · Fresh read assertions
+
+At a5c5de9 the installed suite gained comparison, supersession, delay and
+in-flight authority loss cases. Before implementation, the launcher checks
+failed on six missing review operations and absent roster entries. At
+517f3bf the explicit release denial check received None instead of False
+and the new confirmation test failed for the missing exact-version
+comparison. The tests include foreign and duplicate targets, stale versions
+and absent proof.
+
+The first installed read run stopped on test_review.py line 12 when
+the read handoff was absent. The version-set and roster checks then
+passed with 17 launcher and seven confirmation checks. The 16-source
+inventory before the first installed read was eadee9ba. Retained the
+two preflighted private loopback addresses, dedicated site origins and
+unchanged runtime limits.
+
+## T011 · Installed current facts and corrections
+
+A direct diagnostic verified the real practice review, a changed revision
+and matching native history digests after correction. The first combined
+run misclassified a controlled restoration request as a site fault. The
+new failing discrimination check reproduced the rejection. Limited the
+accepted instruction to the exact shape and known values. Added a failing
+offline-read check before handling transport refusal and requiring closure
+of the waiting practice request.
+
+The first full run passed all 11 installed cases. The two pairs agreed on
+one diagnosis per current review, hold for the obsolete revision, four
+practice evidence rows, two retired references, two current references
+and two predecessor links. A gap held its own encounter while a fresh one
+progressed. Reuse and stale versions failed. Verification loss, rotation,
+link loss, revocation and pause each prevented practice release. All
+9 concurrent runtimes matched the isolation observations.
+
+Review of the native scheduler found that an older pending attempt could
+become eligible during a different scenario. Added the failing first-attempt
+case, then checked exact identity, due time, status, prior attempts and
+older work due inside the dispatch window before invoking the worker.
+Kept the signed frame comparison before any send. The launcher and
+confirmation groups passed 19 and 8 checks respectively.
+
+Rebuilt and repeated all 11 installed cases and removal at code
+`071b56166a373ca659b869b83b04b93b8d205508` with inventory c4e27fb9.
+No skips or retained runtime.

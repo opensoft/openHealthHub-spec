@@ -33,8 +33,8 @@ All paths start at the assembly root.
 
 **Independent test** Compare direct and mediated decisions, missing ancestors, unrelated progress and changing authority during read.
 
-- [ ] T010 [US3] Capture failing final, correction, stale review, fresh read, delayed predecessor and release race assertions in `code/installed/test_review.py` [FR-006, FR-007, FR-009, SC-003, SC-004]
-- [ ] T011 [US3] Complete reverse reads and independent history comparisons in `code/installed/handoff.py` and `code/installed/observer.py`, rerun [FR-006, FR-007, FR-009, SC-003, SC-004]
+- [x] T010 [US3] Capture failing final, correction, stale review, fresh read, delayed predecessor and release race assertions in `code/installed/test_review.py` [FR-006, FR-007, FR-009, SC-003, SC-004]
+- [x] T011 [US3] Complete reverse reads and independent history comparisons in `code/installed/handoff.py` and `code/installed/observer.py`, rerun [FR-006, FR-007, FR-009, SC-003, SC-004]
 
 ## User Story 4 · Stop access and account for withdrawals (P1)
 
