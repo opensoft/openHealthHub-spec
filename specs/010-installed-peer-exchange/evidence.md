@@ -665,3 +665,49 @@ fixture controls and all 18 installed behaviors passed, with the same
 independent runtime observations, regular and abandoned removal and
 empty final inventories. The 010 trace, strict change and all-change
 validation and current assembly checks passed.
+
+### T016 completion · 16 December 2026
+
+The local panel rechecked the corrected behavior, coverage, SHA-256
+inventories, packed runtime, reproduction instructions and pins. The diff
+against each verified 009 main matches the corresponding GitHub head.
+No actionable findings or unresolved review threads remain.
+
+| PR | Reviewed revision | GitHub Actions |
+|---|---|---|
+| [Specification 11](https://github.com/opensoft/openHealthHub-spec/pull/11) | `fa0b3d5fc408410058a0cddf73d8bd239f7bf6f6` | [Passed](https://github.com/opensoft/openHealthHub-spec/actions/runs/49837494027) |
+| [Code 9](https://github.com/opensoft/openHealthHub-code/pull/9) | `d73e5e3d8fbbfa47108338624bcc65bb7695b1a4` | [Four jobs passed](https://github.com/opensoft/openHealthHub-code/actions/runs/49837461310) |
+| [Assembly 11](https://github.com/opensoft/openHealthHub/pull/11) | `093f07798e595ee15b4e41fd49fe1097b72c08ff` | [Passed](https://github.com/opensoft/openHealthHub/actions/runs/49837536326) |
+
+The assembly job minted a GitHub App token with contents read. It checked
+out both full component revisions listed above. Both manifests, gitlinks
+and independently calculated tree digests agreed. All eleven protected
+files matched. The specification digest is
+`a695947eed81be07877a377c2ca100c3718118d0cfe9eca2bc59b23dc4b36b44`.
+The code digest is
+`4fdd846b15be465e49ded2668acc021e187c210ddb60d088b2c8c24f7978599f`.
+
+The specification check covered all 17 tasks, 19 trace tests and 11
+strict OpenSpec changes. The hosted code logs confirm 39 Rust tests,
+44 delivery cases, 24 exchange and 35 administration scenarios, eight
+participant launcher checks and 45 participant cases with removal.
+The offline assessment reported 126 tests and one installed-class
+skip. All 132 ran locally including the installed class. Hosted jobs
+do not replace the private native, browser or peer qualification.
+The only GitHub Actions annotations concerned the inherited JavaScript
+action runtime transition. No workflow or branch rule was modified.
+
+Under [Q5](../../openspec/changes/verify-installed-peer-exchange/standing-directions.md),
+Sourcery skipped the specification, code and assembly revisions above
+under its public-only plan, checks 153561740806, 153561638272 and
+153561893462 respectively. SonarCloud passed for spec and assembly,
+checks 153561986691 and 153562453208. The
+[code check](https://github.com/opensoft/openHealthHub-code/runs/153562173156)
+cancelled. Its summary states that analysis failed without giving a cause.
+The exact-head check, annotations endpoint, single-check suite
+134712173471 and PR discussion show zero reported findings. All 51
+earlier annotations were addressed without suppression. GitHub returned
+HTTP 404 on both the check and the suite re-request. Private provider
+diagnostics required authentication. The code quality gate remains
+unverified. This documents the optional limitation on this revision
+only. No required check, installed case or unresolved finding was waived.
