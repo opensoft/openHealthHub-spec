@@ -511,3 +511,58 @@ installations, supervisor and quality cases, schedule and workflow,
 service processes, full lifetime and watchdog. These passed with no
 change to the other inputs or cases. The inherited checks and hosted
 checks are accounted for separately below.
+
+## T016 · Reviewed heads after corrections
+
+| Repository | Reviewed revision | GitHub Actions |
+|---|---|---|
+| [Specification 12](https://github.com/opensoft/openHealthHub-spec/pull/12) | `d661111d0f77f00297f16d27d3319e9bfc18a959` | [Passed](https://github.com/opensoft/openHealthHub-spec/actions/runs/49870640793) |
+| [Code 10](https://github.com/opensoft/openHealthHub-code/pull/10) | `97eac77cc5a444122563cc2847138a3cba9c97db` | [Five jobs passed](https://github.com/opensoft/openHealthHub-code/actions/runs/49870989651) |
+| [Assembly 12](https://github.com/opensoft/openHealthHub/pull/12) | `dc0d905a8917671ffd7fc0e55e6c2d1d01218a59` | [Passed](https://github.com/opensoft/openHealthHub/actions/runs/49870706589) |
+
+The five jobs also passed on the [superseded code revision](https://github.com/opensoft/openHealthHub-code/actions/runs/49868676511).
+The final local tally was 721 with no skips. Repeated all inherited
+groups with unchanged inputs, including all 16 installed HTTP scenarios,
+11 browser cases and the 18 installed 010 cases, and all recovery
+groups. Rechecked all eight recovery cases directly against the revised
+Python files and the same verified Rust binary. All scoped runtimes
+were removed. The local review panel and follow-ups left no unresolved
+findings. Verified PR membership, bases, checks and zero open threads.
+
+The assembly action used the approved App with contents read to fetch
+both exact private revisions. Commit pins, gitlinks, manifest, sorted
+tree digests and all 11 protected files matched. Independently calculated
+specification and code digests respectively were
+`96d7248a6da1add2b567bef2690556b9e474f7d7da0c50a91899b31687ada027` and
+`6986b455c43e24893500df71d0876f380413f194f8c6322c1632b2e1475a77d9`.
+
+Hosted specification validation confirmed 22 trace tests, 15 mapped
+requirements and criteria, 17 tasks, four stories and 11 strict changes.
+Hosted code validation covered locked Rust checks, delivery, exchange,
+administration, participant and recovery. The service group and real
+lifetime case passed together with 55 cases and removal. The offline
+assessment reported 126 tests with one installed-class skip. Local
+assessment covered 132 tests including the installed class. Private
+peer and browser evidence remains local. Actions reported inherited
+Node.js 20 deprecation warnings.
+
+[Q5](../../openspec/changes/verify-installed-peer-exchange/standing-directions.md)
+applies separately to these exact revisions. The public-only Sourcery
+plan skipped specification, code and assembly in checks 153679567276,
+153679708392 and 153679803783 respectively. SonarCloud passed specification
+and assembly in checks 153679881914 and 153680881974. The
+[code analysis](https://github.com/opensoft/openHealthHub-code/runs/153680133420)
+cancelled after the earlier 14 findings and one follow-up were corrected.
+Its check, annotations endpoint, single-check suite 134802239911 and
+discussion reported zero findings. Both retry requests returned HTTP
+404. The provider reported analysis failure without a cause and required
+authentication for diagnostics. The code quality gate remains unverified.
+No finding was suppressed and no required result was waived.
+
+## T017 · Admission
+
+The [011 decision](../../openspec/changes/recover-exchange-service/decision.md)
+records the conditional admission for the reviewed heads above. Verify
+the evidence-only update and coordinated pins again on GitHub. Verify
+each merged component's tree against its reviewed head and check the
+private fetches of the merged commits before merging the assembly.
