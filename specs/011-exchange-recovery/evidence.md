@@ -273,3 +273,81 @@ the last backup, ended the link at both sites. Restore remained paused.
 The additional private profile preflight first refused uncommitted code.
 Repeated after committing the changed code. Normal and abandoned
 profiles then passed without changing the guard.
+
+## T014–T015 · Review regressions before correction
+
+Reviewed 4d6cabc, ef1d6f4 and 629ea36 against the verified 010 mains.
+The local panel covered architecture, contracts, integrity, reliability,
+security, performance, maintenance, static quality and installed qualification.
+These heads did not qualify for publication.
+
+- RC1. A real deferred PostgreSQL trigger stopped commit after staging.
+  Terminating that exact backend left the original committed row and job
+  intact but reopen failed. Interrupting a second backup while its update
+  waited also lost the previous image. A separate response-pipe barrier
+  was missing. The first acknowledgement regression failed on the missing
+  barrier. Filling the real response pipe then verified zero reply bytes
+  while a separate connection saw the commit. Added paired controls for
+  a committed pending record with the current row and a stale row.
+- RC2. Reproduced a lost acquire response with no recovery path after
+  30 seconds, completion before send, no one-use permission at the
+  practice effect, two held jobs exhausting both worker slots, and an
+  eligible correction after a conflicting replay of its predecessor.
+  The original practice supervisor returned the supposedly lost answer
+  alongside its crash marker. The boundary-only regression rejected it.
+- RC3–RC4. A committed receipt was unrecoverable across either fence
+  or restore. Resume reused a comparison after loss of a current vote.
+  Both a withdrawn item and the publication it superseded could be read.
+  Eight 128-target publications exceeded the old aggregate frame limit.
+  Unit commands accepted unexpected arguments, including revoke and pause.
+- The supervisor regressions rejected fixed sequence and action values,
+  a 78-second wait under a 60-second limit, unsupported second native
+  retries and a four-second hub backoff, missing final authorization,
+  and absent stop-on-failure and skip handling. On a fresh installation
+  with two pending encounters the retry stopped at the single-item
+  assertion in rehearse.py. The workflow regression rejected omission
+  of the supervisor checks. Both the failure and the later qualification
+  use disposable peers only. No clinical source or QA instance is involved.
+
+## Second review and disposition of the regressions
+
+The isolated checks used `python3 -IB code/recovery/qualify.py`'s
+runner with the named case files and the previously verified image.
+Used `python3 -IB code/recovery/test_supervisor.py` and
+`python3 -IB code/recovery/test_workflow.py` for the host checks and
+the installed runner in [quickstart](quickstart.md) for the two
+independent scenarios. The first review regressions are in code
+`88545c1`. Against the previous executable, the missing operation,
+unsafe acceptance, failed reopen and count mismatches above were
+observed. The response barrier and both pending-state controls then
+passed against the old executable as expected. The fixes in `e4c25b0`
+passed the 50 process tests, expiry, orphan, nine supervisor cases,
+the workflow and the four native timer cases. On two separate fresh
+installations all five restart and two history cases passed.
+
+Follow-up review found four gaps. Tests at `b7de7e4` against `e4c25b0`
+reproduced an unsent resolution accepted on attempt one, permission to
+activate after changed peer records, settlement without a successful
+post-restore receipt check and truncation of eight full intents on the
+installed pipe. The last three failed in the host supervisor suite.
+The first failed in the isolated `test_shape.py` group. Changed the
+shared receipt guard, rechecked the ledgers at approval, moved practice
+confirmation after restore and bounded aggregate observations at 4 MiB.
+All local panel roles cleared the revised code at
+`18f1a0b68df3d016ed4cb983785f1138d9f714c2` on follow-up.
+
+### Reverified artifacts before execution
+
+| Artifact | SHA-256 |
+|---|---|
+| Recovery image | `f8dadf9d34a506d504a789ba679c009431d23af83d0a7388e0f0f0bcdfedc956` |
+| Recovery executable | `b727ab564f241e842615765f93839f12b0b95824bfedc9940c58e147f5e6ef31` |
+| Six Rust source files | `7df5387dd0330bd5085294bd1c888f82681ef08c253276a979b8aa134701cfb1` |
+| 22 supervisor, controller and test sources | `5ef7251f158b4a784e2a8464f918f7b2189538561531db114f77be7cd48b79e6` |
+| Exchange executable | `881aa2bb3a3cf1941db8291040ca5e74dfc8cc8d59790511fe1410eea796170d` |
+
+Checked all 19 exchange files, original dependencies, package inventory,
+base layers, configuration and installed peer sources. Verified isolated
+PostgreSQL restart, 28 separate namespace identities, fresh trust,
+normal and abandoned removal, timeout, no mounted storage or published
+ports. Formatting and Clippy passed for all targets.

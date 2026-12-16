@@ -43,13 +43,16 @@ the actual 30-second leases and the native source scheduler.
 ```sh
 python3 -IB code/recovery/test_workflow.py
 python3 -IB code/recovery/test_schedule.py
+python3 -IB code/recovery/test_supervisor.py
 python3 -IB code/recovery/qualify.py
 python3 -IB code/recovery/test_orphan.py
 python3 -IB code/recovery/rehearse.py "$PEERS"
 ```
 
-The last command starts six installed peers and one supervised recovery
-runtime. Use fresh sites and a new authority for each invocation. A stopped
+The last command runs two installations. Each starts six fresh peers and
+one supervised recovery runtime with new authority. The five restart and
+handback cases run together. The other two cover concurrent backlog,
+correction, withdrawal, restore and a fence at the point of commit. A stopped
 case invalidates the run. Fix the cause and start a new disposable run.
 No endpoint, deployment or live credentials are accepted. Hosted jobs omit
 the private installation. Retain the independent checks separately.

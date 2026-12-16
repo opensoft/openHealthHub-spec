@@ -19,6 +19,20 @@ channels carry evidence. Validate the closed message shape and fail closed.
 | Activate | Distinct provisioned approver, matching revision and checkpoint, current grants and unspent lifetime | Exactly one path starts beyond checkpoint. Previous worker or sender cannot commit. |
 | Retire or remove | Time, decision exhaustion or teardown | Refuse further mutations. Destroy keys, data, snapshots and restored copies on original schedule. |
 
+A normal completion requires dispatch. The receiving transaction obtains a
+single current permit before commit and observes the earlier of lease
+and service expiry. A fresh destination proof may instead settle an
+uncertain sent delivery while paused, without reactivating its old token.
+If the acquisition reply was lost, independently verified absence binds
+the exact delivery and attempt after lease expiry. Only an immediately
+subsequent authorized decision can activate a compared revision.
+
+For an interrupted write, the authenticated pending image carries the
+prior witness digest and the PostgreSQL transaction identity in a
+cluster-bound context. Promote only a committed successor matching the
+database. Discard only a proven abort with the prior row and witness
+intact. Preserve the previous checkpoint until the new digest commits.
+
 Check identity and revocation at every protected action. Respect historical
 withdrawal limits. Never export payloads, proofs, addresses or credentials.
 Surface discrepancy categories and aggregate counts only. The independent
