@@ -484,3 +484,30 @@ Repeated the entire unchanged group with less concurrency and the same
 deadlines. All 16 passed. The browser group passed all 11 installed
 cases. OpenEMR 8.6.0 stayed ineligible with no targets. No external site
 or QA change was involved.
+
+### Follow-up on the corrected PRs
+
+| Revision | Hosted observation |
+|---|---|
+| Spec `e1034cfc2e173011f494c1bc1f0b80d61b64e5c2` | [Passed](https://github.com/opensoft/openHealthHub-spec/actions/runs/49868644400), SonarCloud passed, Sourcery skipped under its public-only plan |
+| Code `94544210338e7cbf663be14df443613502b36b72` | [SonarCloud cancelled with one new finding](https://github.com/opensoft/openHealthHub-code/runs/153673105896), Sourcery skipped under its public-only plan |
+| Assembly `9f8677461340d7881c77d31a59641dc790a2f041` | [Passed](https://github.com/opensoft/openHealthHub/actions/runs/49868703099), SonarCloud passed, Sourcery skipped under its public-only plan |
+
+The read-only App verified those private components and recomputed
+86a7ba0889b1 and 9bf975393e7c. The code finding was in the new chart
+dispatcher path. In `2c1a6a9` the existing `test_command_branch_budget`
+in `python3 -IB code/recovery/test_quality.py` was extended to all
+recovery modules. It failed on `guarded.handle` at 16 against a limit
+of 15. In `97eac77cc5a444122563cc2847138a3cba9c97db` the dispatcher
+scored 13 and the separate correction and withdrawal handler scored
+2. Local review confirmed preservation of both native operations, result
+validation and the stop boundary. No new test was counted for the
+expanded assertion.
+
+The 23 recovery Python files now hash to
+`2bf35d85a3e15121b5244b66d6d5f8dd3f5b2bab1c79dafc1982a7d98e2df536`.
+Rechecked normal and abandoned isolation before running all three fresh
+installations, supervisor and quality cases, schedule and workflow,
+service processes, full lifetime and watchdog. These passed with no
+change to the other inputs or cases. The inherited checks and hosted
+checks are accounted for separately below.
