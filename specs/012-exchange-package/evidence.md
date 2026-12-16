@@ -547,3 +547,17 @@ hosted tools is made. Installed peer, recovery and offline release
 qualification require the isolated private inputs. The hosted assessment
 excludes the installed class. All 132 assessment cases passed locally,
 including the ineligible OpenEMR 8.6.0 determination and zero targets.
+
+### Admission record review
+
+The [specification check](https://github.com/opensoft/openHealthHub-spec/actions/runs/49932411316)
+at `eac4977a68d5e6ff7975f6250fbb6abe1830aca4` and the
+[private pin check](https://github.com/opensoft/openHealthHub/actions/runs/49932433327)
+at `cafef9ec6da9b2bc1deb98fda7e75d42e8bc710c` both passed. On
+each head SonarCloud passed and Sourcery reported the public-only skip.
+The code head was unchanged. Local review found that the task wording
+could count merge and run verification as already complete. A read-only
+check of the completed rows and outstanding obligations failed for both
+T017 and 4.3. Repeating the same check after separating those obligations
+passed on both. Only admission is complete at this point. The required
+merge, main and restoration results belong in the assembly PR after the run.

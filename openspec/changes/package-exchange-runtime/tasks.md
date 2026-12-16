@@ -23,4 +23,10 @@
 
 - [x] 4.1 Repeat inherited and new suites, strict validation, traceability and assembly gates. Complete local reviews and verify all fixes with test-first evidence on the final heads.
 - [x] 4.2 After local validation, publish both component PRs and the assembly PR with one coordinated pin update. Record exact revisions, hosted results, private fetches, recomputed digests and any gaps.
-- [x] 4.3 Obtain explicit owner admission on reviewed revisions. Record remaining limits, verify exact 002 restoration after each run and leave QA, deployment, merge and archive untouched.
+- [x] 4.3 Obtain explicit owner admission on reviewed revisions. Record remaining limits and the separate owner directions governing merge.
+
+**Required after admission** under [Q4 B](../verify-installed-peer-exchange/standing-directions.md).
+Verify each ordered merge, the final pins, all three main branches and
+exact 002 restoration after each run. These are pending at admission.
+Record the results on [assembly PR 13](https://github.com/opensoft/openHealthHub/pull/13)
+after verification. Keep QA, deployment and archive untouched.
