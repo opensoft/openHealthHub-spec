@@ -83,3 +83,176 @@ validator accepted an unmapped task and an unknown fifth story. Added the
 explicit 009 contract, 10 requirements, five outcomes and four stories to
 `spec/ci/trace.py`. The same 16 tests passed. The validator reports all
 15 identifiers covered and 17 tasks mapped for 009.
+
+The 11 installed browser cases passed exactly once with all three runtimes
+removed. The unchanged baseline totaled 349 inherited plus 18 boundary,
+24 review, 30 controlled and 11 installed browser cases, or 432. The 31
+launcher, observer and structural checks were additional. No residual
+qualification runtime remained before participant work.
+
+## Participant tests first
+
+In code `b84d178` recorded four launcher and seven initial terminal cases.
+Before implementation all four launcher assertions reported the missing
+launcher. All seven terminal cases failed their explicit transport presence
+check on the preflighted exchange image. Added the remaining decisions,
+faults and observation cases at `0d84a6e` before introducing transport.
+All 25 failed the transport check. Those initial failures establish
+absence alone.
+
+Used the same disposable image, no host mounts and private PostgreSQL
+for focused runs of the test methods. Result handling retained test names,
+exception classes and line numbers only. Initial framing consumed two
+bytes on the keyboard pipe. Four-assignment and boundary tests failed
+with EOF. Reading exactly one byte per keyboard step fixed startup.
+All seven initial cases then passed and the concurrent grant still failed
+its single winner assertion. Four launcher tests passed. Review and
+confinement implementation at `86bd6db`.
+
+At `a01f0b0` the same-revision race, both grant orders, draft replacement
+and double confirmation passed. Active and draft withdrawal still failed
+their confirmation assertions. Inconsistent and ambiguous replies failed
+their unknown-outcome assertions at lines 388 and 414.
+
+At `21b41fb` withdrawal succeeded on active, paused and draft routes,
+the queued-work and in-flight cases passed, and approval races admitted
+one winner. Dropping a response after commit still ended the session
+with EOF at line 363. At `1aec994` the participant reported uncertainty,
+kept the urgent operator path and required another review. All 25 cases
+passed in the disposable Rust fixture before the review extensions.
+
+## Local review and regression work
+
+Reviewed all three branches against their verified 008 bases. The local
+pre-PR panel covered architecture, optimization, security, test strategy,
+static quality, management integration, integrity, concurrency and
+maintainability. No GitHub review or external quality result is implied.
+
+At `dfbc193` the following regressions failed on the previous behavior.
+
+| Observation | Correction at `522b0da` |
+| --- | --- |
+| Swapped credentials or listener before assignment accepted | Seal the role map, binding, service, deadline and control port when the trusted pilot starts. Compare before use |
+| Long aliases lost the side, invalid text left a pending prompt | Separate bounded bootstrap metadata and ASCII input, invalidate malformed submissions |
+| Closed local reply, real idle expiry or quit produced EOF | Retire the session, preserve urgent operator guidance and handle deliberate quit |
+| Late complete response, older or contradictory policy accepted | Check the deadline on completion and retain a separate last verified observation |
+| Terminal journal denial shown as uncertain | Distinguish the authenticated empty 503 from ambiguous failures |
+| Close during launch, failed startup and closed handles left resources | Synchronize registration, dispose channels before joining and release terminal references |
+| Unexpected diagnostics accepted, never-started container unhandled, static hygiene failure | Restrict output to exact probes and named results, check diagnostics, verify uniquely labeled Created-only removal and fix source hygiene |
+
+The first follow-up group failed six of seven cases, the next failed
+seven of nine and the launcher failed three of seven. Added independent
+two-tenant effect and journal counts, exact side and consequence checks,
+queued identity after fresh approval, real process filter probes and
+bounded barriers at grant, publish and resume races. All 18 focused cases
+and seven launcher checks subsequently passed.
+
+The first complete post-review launcher run on `522b0da` verified 40
+participant cases and container removal. Follow-up inspection found that a
+diagnostic emitted while the local confirmation channel broke could still
+hide the urgent warning. The new simultaneous-failure test in `88be882`
+raised a cleanup error after Rust committed the revocation. The exact
+descriptor and real diagnostic rejection checks passed. At `f93f1c8`
+all five focused tests passed. On channel loss the participant still
+receives the unknown outcome and urgent operator instruction. A separate
+fixed diagnostic fails qualification without relaying the raw text.
+
+## Verification map
+
+Run `python3 -IB code/participant/test_run.py` for launcher checks and
+`python3 -IB code/participant/run.py` for the isolated suite. The latter
+compares the entire sorted list of method names to its fixed roster and
+checks the two allowed preflight lines and removal. The following checks
+in `code/participant/test_participant.py` cover the sixteen
+[scenarios](../../openspec/changes/add-participant-opt-in/specs/participant-opt-in/spec.md).
+Names below omit the common `test_` prefix.
+
+| Requirement | Independent observations and focused cases |
+| --- | --- |
+| PI1 | `four_assignments`, `bootstrap_assignment`, `bad_or_swapped_binding`, `restricted_input`, `process_boundaries`, `kernel_denies_side_channels` |
+| PI2 | `both_long_aliases`, `cancel_and_replacement`, `bad_encoding_cancels`, `prior_prompt_and_foreign_input`, `identical_double_submit` |
+| PI3 | `independent_grants_and_publication`, `concurrent_grants`, `replacement_and_old_prompt` |
+| PI4 | `withdraw_active_and_regrant`, `withdraw_in_flight`, `no_queued_effect`, `withdraw_on_draft_and_race_approval`, `revoke_races_resume` |
+| PI5 | `unsafe_policy`, `superseded_observations`, `lost_reply_after_commit`, `lost_reply_with_diagnostic`, `late_complete_response`, `explicit_denial_and_urgent_pause` |
+| PI6 | `two_tenant_effects`, `idle_expiry`, `terminal_journal_refusal`, `expiry_and_recording_capacity`, `close_during_launch`, `release_closed_handle`, entry preflights and external removal |
+
+The controlled negative cases substitute specific replies or disrupt local
+channels. The grant, revocation, journal exhaustion, synchronized approval
+races, two-tenant observations and receiver assertions use real Rust over
+private mTLS. Reply-loss checks include a real commit before the controlled
+loss. No terminal transcript, certificate, route digest or clinical data
+is retained.
+
+At `f93f1c8` all 42 participant cases passed and removal was verified.
+The last review nit concerned separation before the result collector.
+Added a check to the launcher source-hygiene case. It failed with two
+lines of separation where three were required including the declaration.
+The extra blank line and unchanged assertion passed at `a3bd83e`.
+Review follow-ups confirmed the affected scope, identity, expiry, alias,
+diagnostic, cleanup, response validation and race paths by source inspection.
+The participant change is confined to six files under `code/participant/`.
+The baseline Rust, Frappe, assessment, browser and clinical sources are
+unchanged. No new hosted waiver is assumed.
+
+## Reproduction and limits
+
+The Linux image is rebuilt from the existing pinned
+`code/ci/Dockerfile.delivery` exchange stage. Verify its sources, binaries
+and inventories before each qualification. Launch only from the approved
+Linux assembly with the [009 selection](quickstart.md). In the fixture
+`AssignedPilot` seals the original peer assignments at bootstrap.
+`Provision` issues each side a separate process pair. The interactive
+process gets keyboard, display and diagnostic streams plus one private
+socket. The decision process has two private sockets. Neither receives
+the TLS contexts. A separate, trusted control transport performs the sole
+allowed POST on behalf of that assignment.
+
+The child filter is Linux-specific. Probes use a nonroot read-only
+runtime without host mounts or published ports, no capabilities, no new
+privileges, no swap beyond the memory limit, bounded tmpfs, disabled
+container logging and an independent PID 1 watchdog. Before tests use
+the preflights in `code/ci/delivery.py`, `code/assessment/source.py`,
+`code/frappe_qualification/run.py` and the sandbox observer in
+`code/frappe_qualification/screen_run.py`. In the exchange image preflight,
+require the additional deny-by-default filter to block file access, process
+inspection, signaling and sockets, then verify normal removal and
+independent expiry under the participant launcher settings.
+Keep controlled faults distinct from real policy and receiver observations.
+No human enrollment, hosted participant run, QA verdict or live access is
+established by this qualification.
+
+## Local result · 2026-12-15
+
+The final code commit is `a3bd83e4486cc58f7f42cc97301a591cadbd0114`.
+Repeated the complete inherited suite on `522b0da`. Verified by Git
+comparison that its inputs and every file outside `code/participant/`
+are identical to both the final code and 008. Repeated both participant
+commands on the exact final code. No case count below includes an earlier
+red run, a repeated pass, a probe or the separate assessment command.
+
+| Group | Passed | Evidence |
+| --- | ---: | --- |
+| Inherited through 007 | 349 | 54 private comparisons, 39 Rust, 44 delivery, 19 exchange, 11 native, 34 administration, 132 assessment without skips, 16 installed HTTP |
+| 008 additional | 83 | 18 boundary, 24 review, 30 controlled Chromium and 11 installed browser |
+| Separate inherited checks | 31 | Two launchers, 19 launcher and observer, 10 structural |
+| Participant suite | 42 | Exact case roster, expected diagnostics only and verified removal |
+| Participant launcher | 7 | Accounting, source restrictions, interrupted cleanup, diagnostic and source checks |
+| Traceability and selection | 18 | 16 trace mutations including two new ones and two feature-path checks |
+| Total | 530 | All passed |
+
+The separate 006 assessment again returned zero eligible targets. Both
+inherited and participant runs removed their disposable runtimes. The
+independent final inventory returned zero qualification containers.
+Checked the Phase 1 record, 009 prerequisites, strict OpenSpec for 009
+and all six changes, task coverage, whitespace, naming, manifest, both
+base pins and private peer comparisons. Review identified no unresolved
+local blocker after the regression work.
+
+## Disposition
+
+Local verification and review through T015 only. T016 awaits publication
+authority and hosted validation of the three branches. The assembly
+plan link is local. Both gitlinks and manifests deliberately still refer
+to the verified 008 mains. T017 requires a separate owner decision on
+reviewed revisions. No acceptance of external limitations for 009,
+merge, archive, QA, new clinical source or deployment.

@@ -30,7 +30,8 @@ Require the completed checklist and separate read-only analysis.
 ## Qualification
 
 Write and observe failing cases before each change. Run
-`python3 -IB code/participant/run.py` on the verified local exchange image.
+`python3 -IB code/participant/test_run.py` for the independent launcher
+checks and `python3 -IB code/participant/run.py` on the verified local exchange image.
 Use only synthetic fixtures and the fixed terminal commands in the
 [interface](contracts/participant.md). Verify both sides and tenants against
 independent journal, policy and receiver observations. Require the named
