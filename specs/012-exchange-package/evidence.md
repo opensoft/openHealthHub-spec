@@ -148,3 +148,51 @@ hash to `c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4`.
 Distribution rights are unverified. The release checks used inert members
 until configuration, supervisor and installer exist. The whole-archive
 test against the complete distribution is still required.
+
+## T008–T009 · Inert plan
+
+After checking the test identities at `39777a8`, adding
+`-p test_configuration.py` to the public group failed all 12 checks
+for the absent configuration resolver. At `b728b2e`, checked the code
+and JSON identities and ran all 26 public cases successfully. Compared
+the schema and inert example with the actual roles, pins, limits and
+binding. Rejected malformed types and bytes, repeated and excessive fields,
+cross-target or mismatched plan trust, unknown and shared keys,
+incompatible or privileged plans and unsafe targets. Trapped file,
+subprocess and socket access around every resolution. No secret output
+or installation action. Target-side verification remains separate.
+
+## T010–T011 · Offline installation
+
+Ran the public group with `-p test_install.py` and
+`python3 -IBu code/distribution/accept.py "$PEERS"`. At `0f5696f`
+all seven public cases and the installed test failed for missing service,
+adapters and drill. Built the trusted bootstrap, package scripts, direct
+service channel and external peer drill. Verified every candidate file,
+image, lock and independent normal and abandoned profiles again.
+
+- Observed identical namespace numbers after replacing the container.
+  `1c35979` failed the new reuse assertion. `9bcd953` passed all 34
+  public checks with an independent fresh target name bound to the four
+  namespace identities. Probed both target identities separately.
+- A private installation at `d8dc9d0` refused ten substitutions without
+  writes and ran the intended executable. The quiet-state assertion then
+  failed. Each pg_ctl shutdown left an exited PostgreSQL child unreaped
+  under the namespace supervisor. `c736894` reproduced absent foreground
+  supervision. `90a9149` passed 35 public checks, fresh combined preflights
+  including PostgreSQL restart, and the original private installation
+  and shutdown assertions. The independent preflights compared all 28
+  namespace identities and confirmed normal and forced teardown.
+- At `90a9149` the complete command passed in 304 seconds. Two fresh
+  offline archives matched SHA-256
+  `e7d192d778930290f16d9a10704980dd3f1277fd424a64c0b2ab062d0355c980`.
+  Compared release members, signer, metadata, role ownership, ledger,
+  tenant, witness and running executable. Observed both seven-container
+  groups independently. Each rejected ten substituted or privileged
+  inputs without mutation, published only after separate draft, both
+  grants and approval, then recorded one source acceptance, one practice
+  receipt, no other recipient and no billing or batch effect.
+- After removal the driver warned about unclosed local output streams.
+  The early-abort test at `c894bcc` failed with the reader still open.
+  At `ff4bda5` all 36 public tests passed, including the same test.
+  Recheck complete installed coverage and absence of warnings at closure.

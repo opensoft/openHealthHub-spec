@@ -25,15 +25,15 @@ and [contract](contracts/package.md). All paths are relative to the assembly.
 
 **Independent test** · Inspect a valid inert plan and compare target state after every refusal.
 
-- [ ] T008 [US2] Write failing configuration, trust, unsafe target, role, bounds and disclosure checks in code/distribution [FR-004, FR-005, SC-002]
-- [ ] T009 [US2] Implement closed schema, reference resolution, inert example and read-only preflight in code/distribution [FR-004, FR-005, SC-002]
+- [x] T008 [US2] Write failing configuration, trust, unsafe target, role, bounds and disclosure checks in code/distribution [FR-004, FR-005, SC-002]
+- [x] T009 [US2] Implement closed schema, reference resolution, inert example and read-only preflight in code/distribution [FR-004, FR-005, SC-002]
 
 ## User Story 3 (P1)
 
 **Independent test** · Provision two separate releases from the same verified bytes with separate trust and real installed peers.
 
-- [ ] T010 [US3] Write failing offline install, missing dependency, disabled state and authorized peer checks in code/distribution [FR-005, FR-006, FR-007, SC-002, SC-003]
-- [ ] T011 [US3] Implement isolated setup, migration, supervision and installed exchange in code/distribution using the code/durable-delivery service [FR-003, FR-005, FR-006, FR-007, SC-003]
+- [x] T010 [US3] Write failing offline install, missing dependency, disabled state and authorized peer checks in code/distribution [FR-005, FR-006, FR-007, SC-002, SC-003]
+- [x] T011 [US3] Implement isolated setup, migration, supervision and installed exchange in code/distribution using the code/durable-delivery service [FR-003, FR-005, FR-006, FR-007, SC-003]
 
 ## User Story 4 (P1)
 
