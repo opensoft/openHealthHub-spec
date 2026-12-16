@@ -1,8 +1,20 @@
 # Scope and authorizations · 15 December 2026
 
-**Proposed. Owner ratification is pending.** This record transcribes
-instructions received in the project conversation. It records no approval
-of an unseen revision and no admission decision.
+**Ratified for 010–014 on 2026-12-15.** This record transcribes the
+owner's decisions in the project conversation. Feature admission is separate.
+
+## Owner ratification
+
+Brett Heap ratified all five changes at local specification revision
+`02478ded835257c09a38bc538a3daed4b964f216`. This covers the proposals,
+designs, capability deltas, handoff tasks and [common gates](gates.md)
+at that exact revision, including all 64 acceptance scenarios.
+
+> A. I ratify 010–014 at 02478ded835257c09a38bc538a3daed4b964f216. Continue 010 under Q2 A and Q3 A. Follow Spec Kit, verify all entry gates before testing and write failing tests first. Restore 002 exactly. Keep QA unchanged. Do not merge.
+
+Begin with [010](proposal.md). The other four handoffs await their
+predecessor gates. The original draft labels describe the point at which
+the packet was prepared. This entry records the subsequent determination.
 
 ## Decisions already given
 
@@ -24,10 +36,9 @@ of an unseen revision and no admission decision.
   Codex request. Admission, merge and archive remain separate. No earlier
   SonarCloud or Sourcery exception carries forward.
 
-## Proposed decision
+## Ratified scope
 
-The owner may ratify all five directories at one exact specification
-revision, or name a subset. Each row hands off to exactly one Spec Kit
+All five directories were ratified together. Each row hands off to one Spec Kit
 feature. The [common gates](gates.md) apply to every row. Choosing the
 package outcome does not by itself approve this decomposition.
 
