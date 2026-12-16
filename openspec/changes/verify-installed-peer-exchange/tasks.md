@@ -1,14 +1,14 @@
 ## 1. Decision and Spec Kit handoff
 
 - [x] 1.1 Record the owner's exact revision decision for 010. Verify it covers the [proposal](proposal.md), [design](design.md), [scenarios](specs/installed-peer-exchange/spec.md) and [shared gates](gates.md).
-- [ ] 1.2 Verify 009 admission and all three merged bases. Record the checked commits, pin digests, protected files and 002 preservation inventory.
-- [ ] 1.3 Select `010-installed-peer-exchange` explicitly. Complete the Spec Kit lifecycle through read-only analysis in `spec/specs/010-installed-peer-exchange`. Verify the checklist, both constitution reviews, task mapping and separate resolution record.
+- [x] 1.2 Verify 009 admission and all three merged bases. Record the checked commits, pin digests, protected files and 002 preservation inventory.
+- [x] 1.3 Select `010-installed-peer-exchange` explicitly. Complete the Spec Kit lifecycle through read-only analysis in `spec/specs/010-installed-peer-exchange`. Verify the checklist, both constitution reviews, task mapping and separate resolution record.
 
 ## 2. Entry before any suite
 
-- [ ] 2.1 Record strict validation of this change and all changes, the verified CLI and core, predecessor inputs and immutable peer contracts. Stop on any mismatch.
-- [ ] 2.2 Verify the installation plan for both pinned peers and the administration site, including build inputs, dependency closure, migration hooks, independent stores, native adapter boundaries and observer access. Record the supported interfaces or stop on a missing contract.
-- [ ] 2.3 Independently verify all intended isolation, authority, retention and cleanup configurations. Record normal and abandoned removal before the first test and stop on missing evidence.
+- [x] 2.1 Record strict validation of this change and all changes, the verified CLI and core, predecessor inputs and immutable peer contracts. Stop on any mismatch.
+- [x] 2.2 Verify the installation plan for both pinned peers and the administration site, including build inputs, dependency closure, migration hooks, independent stores, native adapter boundaries and observer access. Record the supported interfaces or stop on a missing contract.
+- [x] 2.3 Independently verify all intended isolation, authority, retention and cleanup configurations. Record normal and abandoned removal before the first test and stop on missing evidence.
 
 ## 3. Test-first qualification
 
