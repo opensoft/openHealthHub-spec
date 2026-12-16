@@ -10,7 +10,7 @@ and [contract](contracts/package.md). All paths are relative to the assembly.
 
 ## Foundation
 
-- [ ] T003 Verify all inherited gates, builder lock, empty targets, independent trust, isolation and teardown in spec/specs/012-exchange-package/evidence.md before any suite [FR-001, FR-002, FR-003, FR-004, FR-005, FR-006, FR-010, SC-005]
+- [x] T003 Verify all inherited gates, builder lock, empty targets, independent trust, isolation and teardown in spec/specs/012-exchange-package/evidence.md before any suite [FR-001, FR-002, FR-003, FR-004, FR-005, FR-006, FR-010, SC-005]
 - [ ] T004 Reproduce the 721 checks through code/recovery and reconcile observations and removals in spec/specs/012-exchange-package/evidence.md [FR-005, FR-007, FR-010, SC-003]
 - [ ] T005 Require 012 in spec/ci/test_trace.py with a failing regression first, then implement and verify spec/ci/trace.py [FR-001, FR-010, SC-001]
 

@@ -56,3 +56,43 @@ No second top-level specs directory or extension hook. Used the assembly
 creator, paths-only clarification, setup-plan and setup-tasks in order.
 Completed the checklist, both constitution reviews, required prerequisites
 and the separate [analysis](analysis.md). No acceptance suite preceded entry.
+
+## T003 · Entry checks before the first suite
+
+Validated the selected change and all 11 changes with the lock-verified
+OpenSpec 1.12.0 CLI, strict and noninteractive. Rechecked all 64 approved
+scenarios, the ten core hashes, the plan selection and the [shared gates](../../openspec/changes/verify-installed-peer-exchange/gates.md).
+
+### Prerequisites
+
+- Inspected the upstream lock e53c186c, both upstream assemblies, all four gitlinks, canonical facts and link schema copies and chart mapping. Compared the installed driver inventory c809b9c2 and the 23 recovery files 2bf35d85 with 011.
+- Rehashed the 8.6.0 archive, lock, installed inventory and 187 dependency versions. All 40 platform checks passed. Preserve its ineligible status.
+- Verified all 21 blobs in the 007 archive and 23 blobs in the 010 archive, eight wheel hashes, Frappe, MariaDB, Redis, browser, driver and OS inventories. Verified all 19 packaged exchange files, the installed exchange and recovery executables and unchanged layers and package inventories against 011.
+- Inspected the [pinned platforms](plan.md) by image, configuration and root filesystem hashes. The builder's 129 crate archives matched the 129 locked downloads, with sorted inventory `53fc6abd244cf6be295407a102333652500ffff7728719d5f49526ecfd187489`. The delivery lock digest was `4f4fca2da7d2474f8f00d4c6baa2c93984c148c35cc128352b05094c76189204`.
+- Preparing the prerequisite image with an alternate network setting missed the existing build cache and package setup stopped. The standard pinned runtime stage produced the six original layers of the admitted exchange image. Checked the clean image for absence of suite, test tree and compiler, and its package inventory `58791a45165dad7bf31b5453f01808b69222e4e3dfb5e8b73221e5327622ab96`. All distribution builds and installations require offline inputs with pulls disabled.
+
+### Independent runtime checks
+
+Rechecked normal and abandoned operation for inherited private verification,
+Rust, delivery, assessment, exchange, Frappe, confined participant,
+sandboxed browser, isolated installed peers and supervised recovery.
+Verified the private PostgreSQL restart, 28 distinct recovery namespace
+identities and independent removal. No application suite was used as a
+substitute for preflight.
+
+Before any distribution implementation, started two builder profiles,
+one independent signing process and two empty target profiles together.
+Each ran as UID 65534 on a read-only root with no capabilities, privileges,
+host mounts, published ports, persistent logs or external routes. Verified
+memory, process and swap limits, loopback and IPv4 and IPv6 isolation.
+Each of the 20 namespace identities for mount, process, IPC and network
+was distinct. Verified execution in the intended volatile workspace.
+Both targets verified the signer's independent challenge, generated
+distinct disposable credentials and opened separate local-only PostgreSQL
+clusters. Verified fresh trust rejection, teardown, 24-hour removal and
+30-day evidence limits with controlled clocks. Repeated with independent
+watchdog termination at exit 137. All ten scoped instances disappeared.
+
+Entry cleared for the inherited baseline. Recheck new files, contracts,
+builder inputs and affected runtime profiles before their first use.
+Record package acceptance separately from these probes.
