@@ -293,3 +293,89 @@ conflict cases. Did not use a previously built binary for this run.
   compiler, installed app, two-target acceptance and three lifecycle
   cases are counted once. No remaining scoped containers. Recheck the
   reviewed revision after any panel or provider corrections.
+
+## T015 · Local review and corrections
+
+The initial panel reviewed specification `a3272d8`, code `4558e08` and
+assembly `b37b6db` from the 011 merges. Security, integrity, reliability,
+contracts, test quality, QA, architecture, performance and maintainability
+were reviewed locally. The following tests preceded the corresponding fixes.
+
+- `8c152e2` reproduced an unsuccessful exit on clean supervisor EOF in
+  one of 55 private recovery cases. `215947b` exposed four false shutdown
+  outcomes in three tests. `8c932c4` recognizes EOF only between complete
+  requests and checks and reaps foreground processes. The partial-frame
+  check still rejects truncation. Only the recovery binary layer changed.
+  Repeated the watchdog, retention and private seven-runtime entry checks
+  under normal and abandoned shutdown. All 55 process cases and all three
+  shutdown tests passed.
+- `f86032a` reproduced three interrupted rename errors and seven failures
+  covering changed, missing, foreign or oversized state. `b053dcb` and
+  `a638421` validate legal successors, predecessor identity and complete
+  stopped storage before a mutation. The first correction missed one path
+  import. After adding it, all 11 passed. A read-only check cannot promote
+  an unfinished rename. An ambiguous stopped installation is held.
+- `648fa68` and `50f100e` reproduced credential reuse across roles,
+  changing checkpoint data mistaken for a different cluster, extra or
+  malformed operator output, missing scope and release evidence, retained
+  provisioning, missing adapter comparison and incomplete signing guidance.
+  A separate test against the actual release function already rejected
+  divergent archives before invoking a signer. `c006385` checks the stable
+  cluster identity, the approved plan and archive hashes, canonical frames
+  and byte equality of the packaged channel and uploaded observer. It
+  documents the role callback including generation changes. All passed.
+- `30c7147` required distinct role sets on reprovisioning. `eaf8e0a`
+  requires disjoint ephemeral key fingerprints across all seven reservations.
+  Discard provisioning references after each completed removal and when
+  leaving the private target. Neither key material nor fingerprints are
+  printed or retained as evidence. This checks application references and
+  target teardown. It does not prove zeroization of interpreter memory.
+- `ee6f756` against the initial qualified archive showed that preflight
+  accepted a non-executable target and killing setup left imported scripts
+  behind. The reviewed isolation function and bootstrap matched that
+  archive. `dd04dfa` validates mount flags before installation and imports
+  authenticated modules through anonymous descriptors. The three installed
+  lifecycle groups passed, including the unchanged target after mount
+  refusals, scratch inventory at each kill, nested conflicts, actual new
+  credentials and refusal of a different valid signer over identical bytes.
+- `545a00c` reproduced eight failures across five tests. Root permission
+  changes, changes during setup prompts and foreign state during service
+  were missed. `2ffdcd1` showed the problem with a real online file
+  addition and an altered PostgreSQL configuration on separate targets.
+  `2b9e194` rechecked authenticated state after each acknowledgement,
+  enforced private root modes and protected the cluster during sessions.
+  Updated an older fixture to create its valid directories with mode 0700.
+  Both installed mutation tests and all five public tests passed.
+- `79b81d8` reproduced drift between the exercised and approved channel and
+  observer. The oversized tests now forbid opening those files at all.
+  `f05a73e` loads the channel directly from authenticated bytes and passes
+  the verified observer to the actual site upload. This is the only
+  installed harness change. The original 010 and 011 entry points still
+  use their original observer. All four checks passed. Rechecked the
+  updated identities and the normal and abandoned combined profiles.
+- The populated test then failed on shutdown. The PostgreSQL inventory
+  changed by exactly one free-space map on the first large commitment.
+  Confirmed the recovery relation and its TOAST relation via PostgreSQL,
+  without assuming a physical file number. `3da4dc6` and `4397ce1`
+  distinguish an attested allocation from a different name, size or
+  malformed response. The first fixture created the test directory too late.
+  With the correct starting directory, the positive case and bounded server
+  response test failed. `119f72f` confirms this exact auxiliary file
+  before accepting the new inventory. The three focused tests, delivery,
+  stop, restart, replay and removal passed. No general allowance for new
+  files under the storage root.
+- `e6db950` and `ea8608d` exposed ten failures involving temporary files,
+  unverified journal copies and witness changes. A running target accepted
+  both a stray temporary witness and a spurious checkpoint. `1a9f1c3`
+  compares the witness digest against the committed PostgreSQL body,
+  tracks acknowledged copy operations and disallows leftover staged files.
+  All 82 public package tests passed. Every panel member rechecked their
+  reported concerns locally. No remaining panel findings.
+
+Focused runs used `python3 -IB -m unittest discover -s code/distribution`
+with filename or method filters, the isolated recovery runner and the
+individual installed lifecycle cases in `lifecycle_check.py`. Development
+reruns reused a byte-verified pair of matching optimized binaries only when
+all compiler inputs still matched. Rebuilt the pair after the Rust change.
+The independent public release regression checks rejection before signing.
+Full qualification always starts with two separate complete builds.
