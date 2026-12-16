@@ -111,3 +111,40 @@ six-site groups. Confirmed empty runtime inventory. The specification
 trace suite passed 22 mutations. Checked the unchanged 011 assembly pins,
 sorted trees, manifest, naming, core, explicit path, all 64 scenarios
 and 11 strict changes again. No new feature test ran before this baseline.
+
+## T005 · Trace
+
+At `943ed83`, `python3 -IB spec/ci/test_trace.py` failed on exactly the
+three new mutations. Removal of a mapping, an unknown story and a changed
+criterion failed to stop the old checker. Verified both file identities
+then repeated the command at `eae4287`. All 25 passed. Running
+`python3 -IB spec/ci/trace.py` covered 15 requirements and outcomes,
+17 tasks and four stories for 012.
+
+## T006–T007 · Release integrity
+
+Used `python3 -IB -m unittest discover -s code/distribution` for the
+public-input group and `python3 -IB code/distribution/compile_check.py`
+for isolated clean builds. Checked Git identities before each new run.
+
+- `e530f39` failed 13 assertions. The screen HTML, CSS and JS were absent
+  from package data. The seal, build, inventory, exclusion and signature
+  checks had no verifier. `91e496d` also failed for missing compiler driver.
+- `a933b56` passed all 13 after repeating image, crate, platform and
+  normal and abandoned profile checks. The two optimized builds matched.
+  The assertion looking for a debug string in binary data failed. Its
+  diagnostic printed binary data to the local test process.
+- Added a regression for the distinction between a section name and a
+  string literal. `9900f06` failed for missing section inspection. At
+  `86c390a` all 14 passed and the independent clean compiler check passed.
+  Used readelf on the section table and checked for absent work paths
+  without printing executable bytes. Both stripped executables matched
+  SHA-256 `bbc4e406668707ae427f15ceced705f85e832a67215fd705170ded3cb360e8ee`.
+  Both license inventories matched, including all 129 locked crate digests.
+
+Checked the Frappe license and both immutable upstream LICENSE blobs
+`261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64` independently. Both peer texts
+hash to `c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4`.
+Distribution rights are unverified. The release checks used inert members
+until configuration, supervisor and installer exist. The whole-archive
+test against the complete distribution is still required.
