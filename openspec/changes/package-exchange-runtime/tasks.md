@@ -1,8 +1,8 @@
 ## 1. Decision and Spec Kit handoff
 
-- [ ] 1.1 Record the owner's exact revision decision for 012. Verify it covers the [proposal](proposal.md), [design](design.md), [scenarios](specs/exchange-package/spec.md) and [shared gates](../verify-installed-peer-exchange/gates.md).
-- [ ] 1.2 Verify 011 admission and all three merged bases. Record the checked commits, pin digests, protected files and 002 preservation inventory.
-- [ ] 1.3 Select `012-exchange-package` explicitly. Complete the Spec Kit lifecycle through read-only analysis in `spec/specs/012-exchange-package`. Verify the checklist, both constitution reviews, task mapping and separate resolution record.
+- [x] 1.1 Record the owner's exact revision decision for 012. Verify it covers the [proposal](proposal.md), [design](design.md), [scenarios](specs/exchange-package/spec.md) and [shared gates](../verify-installed-peer-exchange/gates.md).
+- [x] 1.2 Verify 011 admission and all three merged bases. Record the checked commits, pin digests, protected files and 002 preservation inventory.
+- [x] 1.3 Select `012-exchange-package` explicitly. Complete the Spec Kit lifecycle through read-only analysis in `spec/specs/012-exchange-package`. Verify the checklist, both constitution reviews, task mapping and separate resolution record.
 
 ## 2. Entry before any suite
 
