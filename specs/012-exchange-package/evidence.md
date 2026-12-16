@@ -418,3 +418,75 @@ and outcomes, all 17 tasks and four stories. The 132 assessment tests
 include the installed ineligibility decision for OpenEMR 8.6.0 with zero
 delivery targets. Observed no remaining qualification containers.
 No private images, material, native data or transcripts were published.
+
+## T016 · Private publication and PR review
+
+Published only after the local gate. All three PRs are private, ready for
+review and based on the three verified 011 merges.
+
+| PR | Initial head | Hosted evidence |
+|---|---|---|
+| [Spec 13](https://github.com/opensoft/openHealthHub-spec/pull/13) | `6e12f527aeef7fa5310750e82946ac7020f7b028` | [Strict validation and trace](https://github.com/opensoft/openHealthHub-spec/actions/runs/49918372855) |
+| [Code 11](https://github.com/opensoft/openHealthHub-code/pull/11) | `1a9f1c3b6c440c7129abcdb3acf7d8200702d8aa` | [All six public-input jobs](https://github.com/opensoft/openHealthHub-code/actions/runs/49918401907) |
+| [Assembly 13](https://github.com/opensoft/openHealthHub/pull/13) | `6107589f811416e81beef219dad030c2049254be` | [Read-only private component verification](https://github.com/opensoft/openHealthHub/actions/runs/49918440704) |
+
+The assembly job checked out the two exact private heads above. It recomputed
+the sorted code and specification digests and checked both gitlinks and
+pin records. Spec and assembly SonarCloud passed with zero new issues.
+Sourcery reported its public-only restriction on each of these three heads.
+The [code analysis](https://github.com/opensoft/openHealthHub-code/runs/153850808239)
+cancelled with 25 annotations. These findings are actionable. The initial
+revision is excluded from admission.
+
+### Hosted report
+
+Eight tests at `b0125b0` failed in 21 subcases covering all 25 annotations.
+One path-input case covers the three uses of the destination argument.
+One relation pattern case covers all three decimal classes. The other
+19 observations each failed separately.
+
+- `a7fbb6b` narrows seven exception assertions and uses five precise
+  assertions. One shared observer filename replaces repeated names.
+  The release command takes no destination argument and creates a new
+  private versioned folder in the operator's current directory. The app
+  check is read at the verified revision, sent through the private
+  launcher input and kept off command arguments. The first combined
+  discovery caught a test module name collision. Renamed it in `e611780`.
+- `89fb82a` names the verified installation identity separately from the
+  target class. The working tmpfs is private, owned by the isolated
+  account and non-executable. The executable installation is a separate
+  private mount at `/run/openhealthhub`. The supervisor and the independent
+  observer check the dedicated profile. Repeated private entry checks
+  including normal and abandoned expiry. `b289f1f` checks ASCII bytes
+  with decimal classes for the storage identity.
+
+### Local PR review
+
+Verified the three PR heads, changed file lists, threads and bases.
+The local nine-role panel rechecked the following changes.
+
+- `609ddd4` reproduced refused shutdown after a successful restore.
+  A PostgreSQL observation before and after showed that all four
+  logical recovery objects retained their identities and acquired new
+  physical files. `b9cecd7` added failing tests for altered identities
+  and malformed replies. `b289f1f` requires a successful restore,
+  matching logical identities and the exact observed physical transition.
+  No replacement by arbitrary names or changes to unrelated files.
+- `759203c` reproduced eight failures across seven tests. `c2e5820`
+  additionally showed a staged journal entry disappearing after a
+  command and an indistinguishable walk prompt on an installed target.
+  `89fb82a` and `b289f1f` bound a complete frame by one deadline,
+  reap failed handoffs, require exact journal permissions and validate
+  journal evidence before forwarding commands. Recheck stopped ownership
+  on the disabled reopen and removal handoff. Only prompts require a
+  continuation. The guide restricts interrupted recovery to surviving
+  volatile targets.
+- Relocating executable storage exposed a socket mismatch. A signed install
+  failed after its ten negative preflights and `491ff3e` added a failing
+  client address check. `e484df1` binds the original compiled address via
+  a temporary alias inside the private operator mount. Verified alias
+  creation, PostgreSQL restart and cleanup through both normal and
+  interrupted profiles. All 100 public distribution tests passed.
+  The authenticated app check installed all 11 files. Private runs
+  rejected the unrelated staged file before forwarding status and
+  verified fresh, resumed and repeated prompts through end of stream.
