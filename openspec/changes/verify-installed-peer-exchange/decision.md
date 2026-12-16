@@ -3,6 +3,10 @@
 **Ratified for 010–014 on 2026-12-15.** This record transcribes the
 owner's decisions in the project conversation. Feature admission is separate.
 
+The [later owner directions](standing-directions.md) supersede the historical
+merge hold below and specify the conditions for admission, optional checks
+and scoped receipt confirmation. All other limits continue to apply.
+
 ## Owner ratification
 
 Brett Heap ratified all five changes at local specification revision
