@@ -346,7 +346,7 @@ The check returned two annotations. They do not establish why analysis stopped.
   expected exception.
 
 Sourcery skipped all three private repositories under its public-only plan.
-No 009 limitation has been accepted. No rules were suppressed.
+At that point no 009 limitation had been accepted. No rules were suppressed.
 
 ## Follow-up on the two code annotations
 
@@ -420,11 +420,49 @@ The [new SonarCloud check](https://github.com/opensoft/openHealthHub-code/runs/1
 returned zero annotations. GitHub recorded cancellation and SonarCloud
 reported a failed analysis without giving a cause. Both flagged code paths
 have changed and the regressions passed. A passing code quality gate
-remains unverified. Sourcery skipped private review. No suppression or
-exception was applied. The verification record and its assembly pin
-are checked on their own PR heads.
+remains unverified. Sourcery skipped private review. At T016 no exception
+had been applied. The verification record and its assembly pin were
+checked on their own PR heads.
 
-## Disposition
+## T017 admission
 
-T016 records publication and verification. T017 remains on hold.
-No QA changes, clinical access, deployment, archive, merge or start of 010.
+On 2026-12-15 Brett Heap [admitted the reviewed 009 heads](../../openspec/changes/add-participant-opt-in/decision.md#t017-admission)
+for synthetic qualification. The admission covers the independent source
+and destination clients, their effects in two synthetic tenants and the
+controls recorded above. The owner accepted the cancelled code SonarCloud
+analysis and all three skipped Sourcery reviews for 009 only. The code
+quality gate remains unverified. No analysis rule was suppressed.
+
+Before the rerun, all three open PRs matched the admitted revisions.
+Both assembly pins, recomputed tree digests, protected files, Spec Kit
+prerequisites, private peers and schemas matched. Strict OpenSpec passed
+for 009 and all six changes. Rechecked the OpenEMR release and 187 package
+identities, all 21 Frappe archive blobs, installed inventories and browser
+inputs. The rebuilt exchange image ID differed. All 13 filesystem layers,
+configuration, binary and installed package hashes matched the reviewed
+build. The isolation checks verified normal removal and independent expiry,
+including the participant process filter and both browser configurations,
+before the first test. No qualification containers remained at entry.
+
+The admission rerun on unchanged code
+`0070684b10467c376d2916bddcc986b1021f2cdf` passed all **535 local checks**
+in the groups listed above. The 132 assessment cases ran without skips
+and the separate assessment returned zero eligible targets. All 16 installed
+Frappe HTTP scenarios, 30 controlled browser cases, 11 installed screen
+scenarios and 45 participant cases passed. Independent inventory found no
+remaining qualification containers. The 16 traceability tests, two
+feature-path tests and workflow regression are included in the total.
+
+[Hosted code attempt 2](https://github.com/opensoft/openHealthHub-code/actions/runs/49703270022/attempts/2)
+passed all four jobs. The logs confirm 39 Rust, 44 delivery, 19 exchange,
+34 administration, eight participant launcher and 45 participant acceptance
+cases, including removal. The hosted offline assessment reported 126 tests
+and one skip for the installed class that needs the separate release archive.
+The local qualification above covered the installed class.
+
+The specification admission record and subsequent assembly pin update
+have separate hosted checks on [spec #10](https://github.com/opensoft/openHealthHub-spec/pull/10)
+and [assembly #10](https://github.com/opensoft/openHealthHub/pull/10).
+The assembly retains the reviewed code revision. QA and all clinical
+restrictions remain unchanged. Merge, archive and feature 010 are outside
+this admission.

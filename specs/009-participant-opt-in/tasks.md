@@ -48,7 +48,7 @@ Paths start at the assembly root. Record exact results in
 - [x] T014 Verify all scenarios, rerun inherited and new suites, traceability and strict validation in `spec/specs/009-participant-opt-in/evidence.md` [SC-001, SC-002, SC-003, SC-004, SC-005]
 - [x] T015 Record local reviews and test-first resolutions in `spec/specs/009-participant-opt-in/evidence.md` [FR-002, FR-007, FR-009, SC-005]
 - [x] T016 On publication approval verify hosted checks, private fetches and both assembly pins together in `contracts/spec-pin.yaml` and `contracts/code-pin.yaml` [FR-009, SC-005]
-- [ ] T017 Obtain explicit reviewed-head admission and record disposition in `spec/openspec/changes/add-participant-opt-in/decision.md` [SC-005]
+- [x] T017 Obtain explicit reviewed-head admission and record disposition in `spec/openspec/changes/add-participant-opt-in/decision.md` [SC-005]
 
 ## Dependencies and opportunities to parallelize
 
@@ -56,4 +56,6 @@ T001–T005 block every story. The first useful increment is review and
 cancellation. Each story depends on its predecessor and shares files.
 Run each failing case before its implementation. Verify unchanged
 assertions after each change. Independent baseline groups can run alongside
-one another after T003. Publication was approved for T016. T017 remains on hold.
+one another after T003. Publication was approved for T016. The
+[owner admitted T017](../../openspec/changes/add-participant-opt-in/decision.md#t017-admission)
+for 009 only. QA, merge and feature 010 remain on hold.

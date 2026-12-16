@@ -1,6 +1,6 @@
 # Feature specification · Independent participant opt-in
 
-**Feature branch** `009-participant-opt-in` · **Created** 2026-12-15 · **Status** Specified
+**Feature branch** `009-participant-opt-in` · **Created** 2026-12-15 · **Status** [Synthetic qualification admitted](../../openspec/changes/add-participant-opt-in/decision.md#t017-admission)
 **Input** [Owner decision](../../openspec/changes/add-participant-opt-in/decision.md)
 on `0541cc0549bfbcc6c694eea64fd5dd61be0b8fa7` and [PI1–PI6](../../openspec/changes/add-participant-opt-in/specs/participant-opt-in/spec.md).
 
