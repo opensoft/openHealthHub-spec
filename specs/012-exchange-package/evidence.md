@@ -379,3 +379,42 @@ reruns reused a byte-verified pair of matching optimized binaries only when
 all compiler inputs still matched. Rebuilt the pair after the Rust change.
 The independent public release regression checks rejection before signing.
 Full qualification always starts with two separate complete builds.
+
+The first full installed 010 rerun stopped in the paired cleanup call at
+`installed/run.py` line 60 after three independently observed groups.
+The launcher deliberately redacts the underlying process diagnostic.
+No 010 containers remained. Discarded that run and its observer, which
+also saw the start of the later retry. With the other installed workloads
+finished, checked for an empty scope and started all four runs again with
+a fresh independent observer. Kept all original deadlines and checks.
+
+### Reviewed local release
+
+- Tested code `1a9f1c3b6c440c7129abcdb3acf7d8200702d8aa`. Two independent complete
+  4,413,440-byte builds matched at SHA-256
+  `adbec532816f66df4cde37d510230c9316b1b85fd694d89356b385b52512a7d7`.
+- Executable `ed188e2bd7d5528f92915c392a7f06c93d708f8b03aacefa1bd78784136ee669`.
+  Checked 129 crates, 27 members and the manifest digest
+  `6760c14d26a879675b2695516be8c07f7136511b689bd7750235fc0e7590d717`.
+  The disposable signer's public fingerprint was
+  `9ce13b66a20cec9cf52da55a14557111bb036507e05023312e0e66db89261d88`.
+- The offline administration installation matched all 11 files.
+  Both clean installations and a separate populated installation ran
+  the same verified package against six private synthetic peers each.
+  One native commitment, unaffected control sites, no billing change
+  and teardown were required on each. Every interrupted milestone,
+  conflict, live mutation and scoped removal check passed.
+- Accounted for 817 distinct local checks without skips. Start from
+  721 through 011. Add three trace cases, three held-item cases, one
+  recovery process case, 82 public distribution tests and seven checks
+  covering the workflow, compiler, installed client, two-target acceptance
+  and three lifecycle cases.
+
+Rechecked both pin digests, the assembly manifest, naming, the 10 Spec
+Kit core files and all 11 copied shape files. Confirmed all 64 scenarios
+and five ratified proposal and design pairs unchanged. Strict validation
+of this change and all 11 OpenSpec changes passed. Checked 15 requirements
+and outcomes, all 17 tasks and four stories. The 132 assessment tests
+include the installed ineligibility decision for OpenEMR 8.6.0 with zero
+delivery targets. Observed no remaining qualification containers.
+No private images, material, native data or transcripts were published.
