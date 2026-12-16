@@ -25,6 +25,18 @@ class Trace(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 runpy.run_path(str(TRACE), run_name="__main__")
 
+    def test_recovery_unmapped(self):
+        self.check("[FR-003, FR-004, FR-005, SC-002]", "",
+                   TRACE.parents[1] / "specs/011-exchange-recovery/tasks.md")
+
+    def test_recovery_unknown_story(self):
+        self.check("T012 [US4]", "T012 [US5]",
+                   TRACE.parents[1] / "specs/011-exchange-recovery/tasks.md")
+
+    def test_recovery_missing_requirement(self):
+        self.check("**FR-006**", "**FR-099**",
+                   TRACE.parents[1] / "specs/011-exchange-recovery/spec.md")
+
     def test_installed_unmapped(self):
         self.check("[FR-001, FR-002, FR-003, FR-010, SC-001]", "",
                    TRACE.parents[1] / "specs/010-installed-peer-exchange/tasks.md")

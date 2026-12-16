@@ -1,4 +1,4 @@
-"""Check 002 through 010 traceability. This does not grant admission."""
+"""Check 002 through 011 traceability. This does not grant admission."""
 from base64 import b64encode
 from hashlib import sha512
 import json
@@ -74,3 +74,4 @@ if __name__ == "__main__":
     check_trace(ROOT / "specs/008-frappe-administration-screen", "screen", 10, 5, 4)
     check_trace(ROOT / "specs/009-participant-opt-in", "participant", 10, 5, 4)
     check_trace(ROOT / "specs/010-installed-peer-exchange", "installed", 10, 5, 4)
+    check_trace(ROOT / "specs/011-exchange-recovery", "recovery", 10, 5, 4)
