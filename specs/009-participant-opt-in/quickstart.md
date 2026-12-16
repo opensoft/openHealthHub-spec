@@ -64,6 +64,8 @@ assert workflow["permissions"] == {"contents": "read"}
 jobs = workflow["jobs"]
 exchange = jobs["exchange"]
 assert exchange["needs"] == "preflight"
+for scope in (workflow, jobs["preflight"], exchange):
+    assert "shell" not in scope.get("defaults", {}).get("run", {})
 for job in (jobs["preflight"], exchange):
     assert not {"if", "continue-on-error", "permissions"} & job.keys()
     checkout, *steps = job["steps"]
