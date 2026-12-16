@@ -26,15 +26,15 @@ All paths start at the assembly root.
 
 **Independent test** Interrupt Rust while the direct control works. Correlate chart, Rust and practice identities before and after commit, loss and contradictions.
 
-- [ ] T008 [US2] Capture failing rollback, ingestion, acknowledgement, missing proof, reuse and disconnected-path assertions in `code/installed/test_delivery.py` [FR-003, FR-004, FR-005, FR-009, SC-001, SC-002]
-- [ ] T009 [US2] Implement native delivery, read-only confirmation and independent reconciliation in `code/installed/transport.py` and `code/installed/observer.py`, rerun [FR-003, FR-004, FR-005, FR-009, SC-001, SC-002]
+- [x] T008 [US2] Capture failing rollback, ingestion, acknowledgement, missing proof, reuse and disconnected-path assertions in `code/installed/test_delivery.py` [FR-003, FR-004, FR-005, FR-009, SC-001, SC-002]
+- [x] T009 [US2] Implement native delivery, read-only confirmation and independent reconciliation in `code/installed/handoff.py` and `code/installed/observer.py`, rerun [FR-003, FR-004, FR-005, FR-009, SC-001, SC-002]
 
 ## User Story 3 · Review current versions (P1)
 
 **Independent test** Compare direct and mediated decisions, missing ancestors, unrelated progress and changing authority during read.
 
 - [ ] T010 [US3] Capture failing final, correction, stale review, fresh read, delayed predecessor and release race assertions in `code/installed/test_review.py` [FR-006, FR-007, FR-009, SC-003, SC-004]
-- [ ] T011 [US3] Complete reverse reads and independent history comparisons in `code/installed/transport.py` and `code/installed/observer.py`, rerun [FR-006, FR-007, FR-009, SC-003, SC-004]
+- [ ] T011 [US3] Complete reverse reads and independent history comparisons in `code/installed/handoff.py` and `code/installed/observer.py`, rerun [FR-006, FR-007, FR-009, SC-003, SC-004]
 
 ## User Story 4 · Stop access and account for withdrawals (P1)
 

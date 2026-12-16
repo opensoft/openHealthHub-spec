@@ -173,3 +173,51 @@ observer saw no outbox work or effect from those probes. Setup verified
 the actual channel scopes, keys and migrated state for all three pairs.
 Fresh post-run name and label inventories were empty. Direct and mediated
 clinical effects still require separate evidence.
+
+## T008 · Delivery regressions first
+
+Added installed checks for rollback, a committed final, reply loss after
+practice commit, unproven evidence and loss of Rust alongside a direct
+control. The launcher roster failed with missing installed delivery cases.
+Registering the tests exposed a collision with the inherited CI module.
+The two failing launcher imports passed after explicitly selecting the
+installed module. Six new callback assertions in
+`python3 -IB code/installed/test_sites.py` failed for missing ledger,
+rollback, final, deliver, attempt and direct actions. Six tests in
+`python3 -IB code/installed/test_confirmation.py` failed before the
+observer existed. They require exact binding and outcome, refusal of
+partial, conflicting, expired and pending evidence and scoped opaque
+references.
+
+The full installed command failed at the initial ledger assertion in
+test_delivery.py line 8 before delivery implementation. No upstream
+transaction was claimed. The expanded isolated preflight bound both
+17813 and 17900 in all six independent namespaces, verified normal and
+abandoned removal and recomputed the new 14-file harness identity
+5242b2d4. The six confirmation unit checks and all 15 launcher checks
+then passed. The site-side confirmer uses a read-only transaction.
+The controller module is called handoff.py to avoid collision with
+the participant client's transport.py.
+
+### T009 · Committed notification results
+
+The full installed command passed with seven cases. The same 14-source
+inventory was present before and after execution at code 7ea125f.
+Verified the running Rust image's filesystem layers and configuration
+against entry. Independent runtime inventory finished empty.
+
+- Rollback left the chart, practice and Rust counts unchanged. A signed
+  final committed its native identity, outbox and two references. During
+  dispatch Rust had one queued item and zero effects. The source and
+  practice still showed their pending baseline. Only accepted proof and
+  the genuine signed response allowed settlement.
+- A lost reply left one committed practice record. Read-only confirmation
+  recovered the original receipt under the same identity with exactly one
+  send and one lookup. The conflict could not alter the earlier result.
+  Missing proof kept the source unsettled and Rust without an accepted
+  effect.
+- Stopping Rust prevented delivery while the independent direct pair
+  completed. A separate diagnostic direct run checked rollback, both
+  pointers, the event, delivery, accepted receipt and envelope removal
+  against installed state. It counted no billing or claim change. Exclude
+  that repeated diagnostic from the suite total.
