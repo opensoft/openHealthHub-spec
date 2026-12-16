@@ -45,8 +45,8 @@ All paths start at the assembly root.
 
 ## Verification
 
-- [ ] T014 Recheck the full baseline and new cases, 17 scenarios, trace, strict validation and assembly gates in `spec/specs/010-installed-peer-exchange/evidence.md` [SC-001, SC-002, SC-003, SC-004, SC-005]
-- [ ] T015 Record local reviews and test-first remediation with exact inputs in `spec/specs/010-installed-peer-exchange/evidence.md` [FR-007, FR-009, SC-005]
+- [x] T014 Recheck the full baseline and new cases, 17 scenarios, trace, strict validation and assembly gates in `spec/specs/010-installed-peer-exchange/evidence.md` [SC-001, SC-002, SC-003, SC-004, SC-005]
+- [x] T015 Record local reviews and test-first remediation with exact inputs in `spec/specs/010-installed-peer-exchange/evidence.md` [FR-007, FR-009, SC-005]
 - [ ] T016 Publish validated private PRs, pin both components together in `contracts/spec-pin.yaml` and `contracts/code-pin.yaml`, verify exact hosted results and private reads [FR-009, SC-005]
 - [ ] T017 Record Q4 disposition against actual reviewed revisions and limits in `spec/openspec/changes/verify-installed-peer-exchange/decision.md` only on complete evidence [FR-009, SC-005]
 

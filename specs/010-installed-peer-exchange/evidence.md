@@ -435,3 +435,59 @@ New code `8dcc7f0496d537038fb308fb3d4372b54c0e89ab`,
 `d957f1e95f105ded201f16613d8285a439717cd7dc106e6269e7553bc7f76f7a`.
 Unchanged peer inputs, topology and Rust binary. Repeated the independent
 six-peer isolation, normal removal and abandoned removal before execution.
+
+## T014 and T015 · Final local qualification and review
+
+16 December 2026. Repeated the inherited and new checks on the following
+revisions before preparing the coordinated pins.
+
+| Input | Revision |
+|---|---|
+| Assembly plan selection with the verified 009 pins | `bb28b1a44da042af30d8be36b7b637192e76ab15` |
+| Spec Kit including the run isolation correction | `d037fded93ff8f370066936a7b632281b4579412` |
+| Code including all local review corrections | `8dcc7f0496d537038fb308fb3d4372b54c0e89ab` |
+
+All **612 distinct local checks passed**. Repeated invocations, input
+probes, the separate assessment and the aggregate installed runner do not
+add to the count.
+
+| Group | Passed |
+|---|---:|
+| Private profile, Rust foundation and launcher regressions | 54 + 39 + 2 |
+| Delivery, exchange, native and administration | 44 + 23 + 11 + 35 |
+| Assessment and installed administration HTTP | 132 + 16 |
+| Administration launcher and structural checks | 19 + 10 |
+| Screen boundaries, structure, controlled browser and installed browser | 18 + 24 + 30 + 11 |
+| Participant clients and launcher | 45 + 8 |
+| Trace mutations, feature selection and workflow | 19 + 2 + 1 |
+| Installed peer launcher, confirmation and installed behaviors | 35 + 16 + 18 |
+
+The first private profile in this final series read spec 0ad226d.
+The two changed documents did not affect its inputs. Repeated the private
+profile, Rust foundation and two launcher checks on d037fde. The assessment
+had no local skips. The installed OpenEMR assessment again produced zero
+eligible targets. The installed peer runner proved all 17 scenarios with
+the comparisons and separate controls above, including the stated limit
+on submitted-state advice. Each group started from fresh sites and had to
+complete its entire case list and removal before the next could proceed.
+
+A separate Docker inventory observed four distinct installations. For
+each, it checked nine active services, isolated namespaces as configured,
+image inputs, read-only roots, dropped capabilities, volatile mounts,
+no host binds or published ports, disabled logs and the peer memory and
+swap bounds. Independent name and label queries found no retained
+qualification containers after completion.
+
+Strict validation passed for the installed peer change and all eleven
+changes. The five proposals, designs and capability deltas still match
+the ratified revision, covering 64 scenarios. The 010 trace covers all
+15 requirement and success identifiers, 17 tasks and four stories.
+Verified all ten Spec Kit files, selection, naming, manifest, both
+predecessor pins and eleven protected shape files.
+
+The local panel's follow-up covered the corrected release ordering and
+the last change from abef3fc to 8dcc7f0. Test strategy, timing and
+maintainability reviewers independently checked the four case lists,
+per-group verification, coverage exactly once, resource bounds and
+removal before reuse. No actionable local findings remained. Hosted
+checks and review of the new pins follow separately.

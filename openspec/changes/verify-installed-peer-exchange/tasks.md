@@ -13,7 +13,7 @@
 ## 3. Test-first qualification
 
 - [x] 3.1 After all gates pass, reproduce all 535 distinct 009 checks. Reconcile reported groups, skipped cases and independent inventories.
-- [ ] 3.2 For each new behavior and finding, record a failing executable assertion and its intended failure before implementing the change. Keep the passing run of the same assertion in Spec Kit evidence.
+- [x] 3.2 For each new behavior and finding, record a failing executable assertion and its intended failure before implementing the change. Keep the passing run of the same assertion in Spec Kit evidence.
 - [x] 3.3 IP1 · Verify separate installed sites, two tenants and independent control ledgers. Require refusals for shared or substituted inputs.
 - [x] 3.4 IP2 · Compare screen and terminal decisions against Rust state. Prove that stopping Rust interrupts only the hub path.
 - [x] 3.5 IP3 · Correlate committed notifications, ingestion, effects and receipts. Require zero effects for rollback and one for a lost response.
@@ -23,6 +23,6 @@
 
 ## 4. Review and disposition
 
-- [ ] 4.1 Repeat inherited and new suites, strict validation, traceability and assembly gates. Complete local reviews and verify all fixes with test-first evidence on the final heads.
+- [x] 4.1 Repeat inherited and new suites, strict validation, traceability and assembly gates. Complete local reviews and verify all fixes with test-first evidence on the final heads.
 - [ ] 4.2 After local validation, publish both component PRs and the assembly PR with one coordinated pin update. Record exact revisions, hosted results, private fetches, recomputed digests and any gaps.
 - [ ] 4.3 Obtain explicit owner admission on reviewed revisions. Record remaining limits, verify exact 002 restoration after each run and leave QA, deployment, merge and archive untouched.
