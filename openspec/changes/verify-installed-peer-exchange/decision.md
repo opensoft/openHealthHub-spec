@@ -74,3 +74,39 @@ site, a production release or deployment.
 These bases identify the proposal inputs. Record actual entry and final
 revisions per feature. The [009 admission](../add-participant-opt-in/decision.md)
 is historical evidence for the predecessor only.
+
+## T017 · 010 installed peer exchange
+
+On 16 December 2026 the [standing decision Q4 B](standing-directions.md)
+applies to the following reviewed 010 revisions. This records application
+of the owner's conditional decision from the conversation. It does not
+assign the owner a new signature or an independent GitHub review.
+
+| Repository | Reviewed head |
+|---|---|
+| [Specification 11](https://github.com/opensoft/openHealthHub-spec/pull/11) | `fa0b3d5fc408410058a0cddf73d8bd239f7bf6f6` |
+| [Code 9](https://github.com/opensoft/openHealthHub-code/pull/9) | `d73e5e3d8fbbfa47108338624bcc65bb7695b1a4` |
+| [Assembly 11](https://github.com/opensoft/openHealthHub/pull/11) | `093f07798e595ee15b4e41fd49fe1097b72c08ff` |
+
+**Disposition · admitted for isolated synthetic qualification.** The
+[Spec Kit evidence](../../../specs/010-installed-peer-exchange/evidence.md)
+records entry, red and passing assertions, 628 local checks, all 17
+scenarios, independent removal, local panel review, passing hosted jobs
+and private pin verification. No unresolved findings or review threads
+remained on these heads. Q5 applies to their public-only Sourcery skips
+and to the cancelled code analysis with zero reported findings. Both
+retry requests returned HTTP 404. The code SonarCloud quality gate
+remains unverified. Specification and assembly analysis passed.
+
+The saved review and advisory check did not create a submitted billing
+record. OpenEMR remains ineligible. Q6 is limited to read-only
+confirmation of exact evidence on the installed synthetic practice.
+A missing, contradictory or unproven result remains held. No site
+deployment, real clinical exchange, billing action, QA change, archive
+or change to an upstream peer follows from this decision.
+
+Apply the separate Q4 merge authority only after rechecking the
+evidence record and pins. Verify each merge against its reviewed tree.
+Pin the verified component merges together and recheck the assembly
+before its merge. Revalidate all three mains before starting 011.
+Preserve and verify the original 002 state at each run boundary.

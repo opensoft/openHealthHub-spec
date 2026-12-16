@@ -711,3 +711,14 @@ HTTP 404 on both the check and the suite re-request. Private provider
 diagnostics required authentication. The code quality gate remains
 unverified. This documents the optional limitation on this revision
 only. No required check, installed case or unresolved finding was waived.
+
+## T017 · Admission
+
+The [010 decision](../../openspec/changes/verify-installed-peer-exchange/decision.md)
+applies the owner's standing direction to the three reviewed T016 heads.
+The only optional limits are the private-repository Sourcery skips and
+the cancelled code analysis with zero reported findings, as detailed
+per head above. The submitted-record limitation, ineligible source and
+all isolation and release restrictions continue to apply. Recheck this
+record and both pin updates against their actual published revisions
+before using the separate conditional merge authority.
