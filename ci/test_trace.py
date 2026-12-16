@@ -25,6 +25,18 @@ class Trace(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 runpy.run_path(str(TRACE), run_name="__main__")
 
+    def test_package_unmapped(self):
+        self.check("[FR-004, FR-005, SC-002]", "",
+                   TRACE.parents[1] / "specs/012-exchange-package/tasks.md")
+
+    def test_package_unknown_story(self):
+        self.check("T012 [US4]", "T012 [US8]",
+                   TRACE.parents[1] / "specs/012-exchange-package/tasks.md")
+
+    def test_package_changed_criterion(self):
+        self.check("**SC-003**", "**SC-099**",
+                   TRACE.parents[1] / "specs/012-exchange-package/spec.md")
+
     def test_recovery_unmapped(self):
         self.check("[FR-003, FR-004, FR-005, SC-002]", "",
                    TRACE.parents[1] / "specs/011-exchange-recovery/tasks.md")
