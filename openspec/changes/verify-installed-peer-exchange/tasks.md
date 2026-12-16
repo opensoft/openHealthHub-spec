@@ -12,7 +12,7 @@
 
 ## 3. Test-first qualification
 
-- [ ] 3.1 After all gates pass, reproduce all 535 distinct 009 checks. Reconcile reported groups, skipped cases and independent inventories.
+- [x] 3.1 After all gates pass, reproduce all 535 distinct 009 checks. Reconcile reported groups, skipped cases and independent inventories.
 - [ ] 3.2 For each new behavior and finding, record a failing executable assertion and its intended failure before implementing the change. Keep the passing run of the same assertion in Spec Kit evidence.
 - [ ] 3.3 IP1 · Verify separate installed sites, two tenants and independent control ledgers. Require refusals for shared or substituted inputs.
 - [ ] 3.4 IP2 · Compare screen and terminal decisions against Rust state. Prove that stopping Rust interrupts only the hub path.

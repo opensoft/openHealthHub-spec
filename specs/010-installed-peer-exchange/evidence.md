@@ -71,3 +71,24 @@ routes, external IPv4 and IPv6 blocked, no host mounts, published ports or
 logs, capped resources, volatile noexec storage and independent timeouts.
 Zero scoped runtimes remained. Actual migration and proof of installed
 behavior still require test-first execution.
+
+## T004 · Inherited suite
+
+First suite after entry on assembly bb28b1a, spec 40e3c63 and unchanged
+code c7360ea. Followed the [009 commands](../009-participant-opt-in/evidence.md)
+and private profile with 010 selected. All **535 distinct checks passed**.
+
+| Group | Passed |
+|---|---:|
+| Private profile, Rust foundation, delivery, exchange, native, administration | 54 + 39 + 44 + 19 + 11 + 34 |
+| Assessment and installed Frappe HTTP | 132 + 16 |
+| Screen boundaries, structural review, controlled browser, installed browser | 18 + 24 + 30 + 11 |
+| Separate inherited launcher, observer and structural checks | 2 + 19 + 10 |
+| Participant cases and launcher | 45 + 8 |
+| Trace mutations, feature selection, workflow contract | 16 + 2 + 1 |
+
+All seven command groups exited zero. No assessment skips. The separate
+installed assessment returned zero eligible targets. The phase-one record,
+assembly and prior trace checks passed. Repeated protocol copies, input
+probes and the separate assessment were excluded from the count. The
+post-run name and label inventories were empty.
