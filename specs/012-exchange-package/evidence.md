@@ -490,3 +490,60 @@ The local nine-role panel rechecked the following changes.
   The authenticated app check installed all 11 files. Private runs
   rejected the unrelated staged file before forwarding status and
   verified fresh, resumed and repeated prompts through end of stream.
+
+### Validation of the corrected PRs
+
+The first combined rerun passed two fresh installations. The third
+installation stopped during the launcher's write deadline and paired
+cleanup reported failure. Confirmed no matching containers remained.
+Excluded that run. Verified Docker access to all three immutable input
+images. Repeated the complete qualification with two fresh builders,
+a new signing identity and the original deadlines. The second run
+reproduced the same archive. Repeated the cumulative groups, running
+the four 010 installations separately after the other groups finished.
+The independent observer verified all nine private runtimes per group.
+
+- Tested code `e484df1a202ad7ab2b8f1acee78af8686518f116`. Two independent complete
+  4,413,440-byte builds matched at SHA-256
+  `2f0f6ec5669c0fd7fceace1d08de7a689c75f551ef32d69906d61f99eb9394de`.
+- Executable `ed188e2bd7d5528f92915c392a7f06c93d708f8b03aacefa1bd78784136ee669`.
+  Checked 129 crates, 27 members and the manifest digest
+  `7a8427cc5ab1cae63e5f101c7887bb0a24905788018f615443efb5af9f6fa3c8`.
+  The disposable signer's public fingerprint was
+  `05d3791ca29505590d8a2bebd8b6521deb8228239e81f8e49b8fc9daece8ca82`.
+- The offline administration installation matched all 11 files.
+  Both clean installations and a separate populated installation ran
+  the same verified package against six private synthetic peers each.
+  One native commitment, unaffected control sites, no billing change
+  and teardown were required on each. Every interrupted milestone,
+  conflict, live mutation and scoped removal check passed.
+- Accounted for 835 distinct local checks without skips. Start from
+  721 through 011. Add three trace cases, three held-item cases, one
+  recovery process case, 100 public distribution tests and seven checks
+  covering the workflow, compiler, installed client, two-target acceptance
+  and three lifecycle cases.
+
+All 64 ratified scenarios, the unchanged 10-file Spec Kit core and
+11 copied assembly controls verified. Both strict OpenSpec commands
+passed. The local PR panel rechecked the corrections, with no open
+findings or unresolved threads. No hosted Codex review was requested.
+
+| Reviewed revision | GitHub results | Provider limits |
+|---|---|---|
+| Spec `b37701eecbf2b6f4c0cc0596c8201a4d3025e092` | [Strict and trace](https://github.com/opensoft/openHealthHub-spec/actions/runs/49927907394) passed | SonarCloud passed with zero reported issues. Sourcery skipped this private head. |
+| Code `e484df1a202ad7ab2b8f1acee78af8686518f116` | [All six jobs](https://github.com/opensoft/openHealthHub-code/actions/runs/49927934207) passed | SonarCloud cancelled. Sourcery skipped this private head. |
+| Assembly `84abe8a291eed16d68e164108c270c78507eab43` | [Private pin verification](https://github.com/opensoft/openHealthHub/actions/runs/49927961879) passed | SonarCloud passed with zero reported issues. Sourcery skipped this private head. |
+
+The read-only App fetched both exact component revisions. The job verified
+the gitlinks and recomputed both pin digests, beginning `f215c93c36f3`
+for code and `dddf91ed74d8` for specification. Each Sourcery response
+cited the public-only plan. The Actions annotations concerned inherited
+Node 20 runtime deprecations.
+
+[SonarCloud analysis](https://github.com/opensoft/openHealthHub-code/runs/153883928242) cancelled with zero reported annotations after the 25 findings were addressed. Both check and suite retry requests returned HTTP 404. Analysis diagnostics required authentication. The query for visible issues returned zero, so the private code quality gate remains unverified.
+The [Q5 A limit](../../openspec/changes/verify-installed-peer-exchange/standing-directions.md)
+applies only to those optional outcomes. No claim of complete coverage by
+hosted tools is made. Installed peer, recovery and offline release
+qualification require the isolated private inputs. The hosted assessment
+excludes the installed class. All 132 assessment cases passed locally,
+including the ineligible OpenEMR 8.6.0 determination and zero targets.
