@@ -267,3 +267,19 @@ confirmation groups passed 19 and 8 checks respectively.
 Rebuilt and repeated all 11 installed cases and removal at code
 `071b56166a373ca659b869b83b04b93b8d205508` with inventory c4e27fb9.
 No skips or retained runtime.
+
+## T012 · Stop, exact history and false success regressions
+
+At 5a59993 the launcher lacked the four-case roster and independent
+interruption exercise. The effect comparator was absent. The installed
+diagnostic reached the prior confirmed final and its practice review,
+then failed at end_link. The separate handoff test at c235113 reported no
+in-flight participant decision. With the old 533696de binary, all three
+new private history cases failed, including the wrong version and
+unacknowledged original. The other 19 protocol cases passed.
+
+Adding test material changes Docker COPY layers, including the parent
+directory of the final copy. Compared the 10 unchanged base layers,
+configuration and platform, the actual binary, hashes of all 19 packaged
+test and administration files, OS inventory and libraries. Repeated
+independent expiry and preflight for the tested image.

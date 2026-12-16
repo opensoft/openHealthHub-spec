@@ -40,7 +40,7 @@ All paths start at the assembly root.
 
 **Independent test** Race either participant's revocation with work, verify explicit resume, exact withdrawal authority, administration outage, false success and abandoned disposal.
 
-- [ ] T012 [US4] Capture failing revocation, outage, historical scope, observer faults and interruption cases in `code/installed/test_withdrawal.py` [FR-007, FR-008, FR-009, FR-010, SC-003, SC-004, SC-005]
+- [x] T012 [US4] Capture failing revocation, outage, historical scope, observer faults and interruption cases in `code/installed/test_withdrawal.py` [FR-007, FR-008, FR-009, FR-010, SC-003, SC-004, SC-005]
 - [ ] T013 [US4] Complete exact verified authority in `code/durable-delivery/src/bin/exchange/policy.rs`, withdrawal, outage and cleanup checks in `code/installed/run.py` and `code/installed/observer.py`, rerun [FR-007, FR-008, FR-009, FR-010, SC-003, SC-004, SC-005]
 
 ## Verification
