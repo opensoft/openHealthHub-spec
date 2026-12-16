@@ -351,3 +351,59 @@ base layers, configuration and installed peer sources. Verified isolated
 PostgreSQL restart, 28 separate namespace identities, fresh trust,
 normal and abandoned removal, timeout, no mounted storage or published
 ports. Formatting and Clippy passed for all targets.
+
+## T014 and T015 · Local qualification
+
+The [quickstart](quickstart.md) groups passed on reviewed code
+`18f1a0b68df3d016ed4cb983785f1138d9f714c2`. All 708 distinct local
+checks passed without skips. Repeated runs, wrappers and preflight probes
+are excluded from this count.
+
+| Coverage | Count | Observed result |
+|---|---:|---|
+| Cumulative through 010 | 628 | Original groups and 18 installed cases, four separate installations |
+| Additional trace regressions | 3 | All ten requirements and five success criteria mapped to tasks |
+| Service process group | 51 | PostgreSQL, worker, recovery, handback, shape and review regressions |
+| Full lifetime and orphan | 2 | Separate isolated clusters, real expiry and independent removal |
+| Retry, supervisor and workflow | 17 | 4 native scheduler, 12 supervisor and 1 job contract |
+| Installed recovery | 7 | 5 restart and handback plus 2 change and fencing cases |
+
+- RC1. Stopped the chart on both sides of commit. Held the Rust write
+  and separately blocked its reply pipe. Observed the original identities
+  once, including after database restart. The staged write reopened only
+  on a proven rollback or exact committed successor.
+- RC2. Lost a worker, waited out the actual lease and observed the practice
+  before any retry. Killed the receiver before and after commit. The latter
+  process exported only a boundary marker. The replacement used the same
+  practice's stored decision with the installed channel and read-only
+  confirmation. No repeated receive, invented outcome or upstream write.
+  Two concurrent intents exercised the three-attempt limit with both
+  backoffs and the native scheduler's separate count.
+- RC3. Lost a reply and restored behind an actual committed withdrawal.
+  Verified the post-restore outcome before settlement, retained two
+  consumed identities and rejected the earlier and withdrawn publications.
+  Rejected a mismatch, an inappropriate approver and a stale comparison.
+  Verified that ended grants stayed unavailable.
+- RC4. Observed both direct and hub activation after independent comparison
+  and approval. In the separate installation, fenced the sender while the
+  practice waited at its commit boundary and observed no effect.
+- RC5. The original 64-decision and 240-second boundaries closed access.
+  All seven live recovery runtimes in the second installation matched the
+  expected images, isolation, memory and namespace controls. Verified
+  watchdog removal independently and checked for leftover runtimes.
+
+The first recovery installation recorded five accepted effects. The other
+recorded four, including a correction and a withdrawal on separate
+encounters. Neither changed billing or claim batch counts. OpenEMR 8.6.0
+remains ineligible with zero targets. The inherited 010 rehearsal was
+already running during the final recovery-only fixes. Verified its exact
+source inputs and all exchange image layers, OS, architecture and
+configuration against the final build. The two image identifiers differed,
+with identical root filesystems (inventory e45a6056). The revised recovery
+binary and its two installed groups were run separately in full.
+
+Passed strict validation of this change and all 11 changes. Confirmed
+the ratified proposals, designs and 64 scenarios, locked dependencies,
+Spec Kit core 10/10, manifest, neutral naming, both tree digests and
+11 protected shape files. Local review findings above were resolved.
+Hosted checks and revision-specific admission are separate.

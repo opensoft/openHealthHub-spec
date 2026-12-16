@@ -13,7 +13,7 @@
 ## 3. Test-first qualification
 
 - [x] 3.1 After all gates pass, reproduce the cumulative baseline through 010. Reconcile reported groups, skipped cases and independent inventories.
-- [ ] 3.2 For each new behavior and finding, record a failing executable assertion and its intended failure before implementing the change. Keep the passing run of the same assertion in Spec Kit evidence.
+- [x] 3.2 For each new behavior and finding, record a failing executable assertion and its intended failure before implementing the change. Keep the passing run of the same assertion in Spec Kit evidence.
 - [x] 3.3 RC1 · Compare durable state before and after each source, worker, database and service stop. Require one recovery per eligible commitment.
 - [x] 3.4 RC2 · Check attempts, lease ownership, backoff and receipt reconciliation under late and competing completions.
 - [x] 3.5 RC3 · Restore behind a revocation and consumed read. Prove stale authority stays invalid and a discrepancy blocks resume.
@@ -22,6 +22,6 @@
 
 ## 4. Review and disposition
 
-- [ ] 4.1 Repeat inherited and new suites, strict validation, traceability and assembly gates. Complete local reviews and verify all fixes with test-first evidence on the final heads.
+- [x] 4.1 Repeat inherited and new suites, strict validation, traceability and assembly gates. Complete local reviews and verify all fixes with test-first evidence on the final heads.
 - [ ] 4.2 After local validation, publish both component PRs and the assembly PR with one coordinated pin update. Record exact revisions, hosted results, private fetches, recomputed digests and any gaps.
 - [ ] 4.3 Obtain explicit owner admission on reviewed revisions. Record remaining limits, verify exact 002 restoration after each run and leave QA, deployment, merge and archive untouched.
