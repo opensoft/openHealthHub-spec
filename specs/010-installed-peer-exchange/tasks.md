@@ -13,7 +13,7 @@ All paths start at the assembly root.
 
 - [x] T003 Verify strict validation, input closure, supported interfaces, independent isolation, expiry and removal per `spec/specs/010-installed-peer-exchange/quickstart.md` before suites [FR-001, FR-007, FR-010, SC-005]
 - [x] T004 Reproduce and reconcile all 535 distinct predecessor checks in `spec/specs/010-installed-peer-exchange/evidence.md` [SC-005]
-- [ ] T005 Show missing 010 coverage with a failing regression in `spec/ci/test_trace.py`, extend `spec/ci/trace.py` and rerun [FR-009, SC-005]
+- [x] T005 Show missing 010 coverage with a failing regression in `spec/ci/test_trace.py`, extend `spec/ci/trace.py` and rerun [FR-009, SC-005]
 
 ## User Story 1 · Establish a relationship (P1)
 

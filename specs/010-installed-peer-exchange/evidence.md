@@ -92,3 +92,12 @@ installed assessment returned zero eligible targets. The phase-one record,
 assembly and prior trace checks passed. Repeated protocol copies, input
 probes and the separate assessment were excluded from the count. The
 post-run name and label inventories were empty.
+
+## T005 · Trace regressions
+
+At 0785f2a, `python3 -IB spec/ci/test_trace.py` ran 19 checks. All three
+new mutations failed as expected with SystemExit not raised. A missing
+requirement, unmapped task and fifth story were silently accepted.
+After adding the 010 package to `spec/ci/trace.py`, the same 19 passed.
+`python3 -IB spec/ci/trace.py` confirmed 15 identifiers, 17 tasks and
+four stories for 010.
