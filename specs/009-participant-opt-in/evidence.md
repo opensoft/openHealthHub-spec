@@ -221,13 +221,13 @@ Keep controlled faults distinct from real policy and receiver observations.
 No human enrollment, hosted participant run, QA verdict or live access is
 established by this qualification.
 
-## Local result · 2026-12-15
+## Initial local result · 2026-12-15
 
-The final code commit is `a3bd83e4486cc58f7f42cc97301a591cadbd0114`.
+The participant implementation commit was `a3bd83e4486cc58f7f42cc97301a591cadbd0114`.
 Repeated the complete inherited suite on `522b0da`. Verified by Git
 comparison that its inputs and every file outside `code/participant/`
-are identical to both the final code and 008. Repeated both participant
-commands on the exact final code. No case count below includes an earlier
+are identical to both that implementation and 008. Repeated both
+participant commands on the exact implementation commit. No case count below includes an earlier
 red run, a repeated pass, a probe or the separate assessment command.
 
 | Group | Passed | Evidence |
@@ -247,6 +247,51 @@ Checked the Phase 1 record, 009 prerequisites, strict OpenSpec for 009
 and all six changes, task coverage, whitespace, naming, manifest, both
 base pins and private peer comparisons. Review identified no unresolved
 local blocker after the regression work.
+
+## Pull request coverage · 2026-12-15
+
+Before the first suite in this follow-up, repeated the entry checks above.
+The three GitHub mains still matched the verified 008 bases. Rechecked
+the 002 snapshot, approved location, Spec Kit prerequisites, strict OpenSpec,
+protected files, both base pins, private comparisons, immutable input
+archives and installed inventories. The new exchange image ID differed.
+All 13 filesystem layers and the runtime configuration matched the prior
+image. Verified the exchange binary, libseccomp and installed package
+hashes again. Independently repeated normal and abandoned isolation
+preflights, including both browser configurations and the participant
+filter. Verified removal before testing.
+
+The pull request workflow ran exchange acceptance without either
+participant command. The [local workflow check](quickstart.md) at
+`99dc8a9` failed against `a3bd83e` with “expected both participant
+checks after exchange”. The same check passed after adding the two
+steps in `code/.github/workflows/rust.yml` at
+`69f0446db5c39887e69fe834493552462e07b934`. Existing preflight,
+read-only permissions, checkout without persisted credentials and job
+timeout remain unchanged. No private peer checkout or new secret is
+required for these steps.
+
+The local review panel identified a gap in the assertion. In temporary
+copies, setting `defaults.run.shell` to `echo {0}` at workflow,
+preflight or exchange scope passed the original check. All three
+mutations failed after `b66761d`. The real workflow passed. The same
+check rejected removal of either command, conditional execution,
+ignored failure, reversed order, a different dependency, write permission,
+persisted credentials, an unpinned checkout and a step shell override.
+The reviewer verified the resolution. No outstanding local finding.
+
+Repeated all 530 checks above on the exact code revision `69f0446`.
+The workflow regression adds one local check for **531 passes**.
+Count the mutation controls within that check. Rehearsed preflight,
+`ci/test_exchange.py`, protocol-only `ci/exchange.py`, and both participant
+commands from the code root. All passed, including seven launcher and 42
+isolated participant cases. The private comparison ran separately. Repeated
+protocol and administration results count once. The independent inventory
+found no remaining qualification containers. OpenEMR 8.6.0 remained
+ineligible with zero targets.
+
+These are local results. Hosted execution, runner timing, private component
+access and external analysis results remain unverified for 009.
 
 ## Disposition
 
