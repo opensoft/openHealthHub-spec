@@ -25,6 +25,14 @@ class Trace(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 runpy.run_path(str(TRACE), run_name="__main__")
 
+    def test_participant_unmapped(self):
+        self.check("[FR-001, FR-002, FR-003, FR-004, SC-001]", "",
+                   TRACE.parents[1] / "specs/009-participant-opt-in/tasks.md")
+
+    def test_participant_unknown_story(self):
+        self.check("T012 [US4]", "T012 [US5]",
+                   TRACE.parents[1] / "specs/009-participant-opt-in/tasks.md")
+
     def test_screen_unmapped(self):
         self.check("[FR-003, FR-004, SC-002]", "",
                    TRACE.parents[1] / "specs/008-frappe-administration-screen/tasks.md")

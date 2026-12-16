@@ -53,3 +53,19 @@ file opens, process signaling, inspection and socket creation. Repeated
 both paths and verified no remaining qualification runtime. Corrected
 an argument lookup in the independent Rust probe and verified both
 exits before starting the inherited suite.
+
+## Inherited baseline on unchanged code d992660
+
+After entry commit `941c943`, ran the [005 commands](../005-exchange-administration/quickstart.md)
+with the locked private peers and the [006 assessment](../006-openemr-read-assessment/quickstart.md)
+with its exact release. The private profile passed 1 + 45 + 8, Rust
+4 + 31 + 4 and delivery 44. Exchange reported 19 protocol, 11 native and
+34 administration passes. The 132 assessment cases passed without skips.
+The independent assessment returned two authorized histories, 12
+Provenance refusals, 36 rejected bindings, zero targets and ineligible
+status. Verified removal. Both launcher checks passed separately.
+
+Ran `scripts/check-phase1.py`, the two feature-path checks and all 14
+preexisting trace mutations. The original trace program covered 002–008.
+The Frappe launcher and observer passed 19 cases and structural review
+passed 10. Screen boundaries passed 18 and 008 review regressions passed 24.
