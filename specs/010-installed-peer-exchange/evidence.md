@@ -617,3 +617,51 @@ each of four installations. The final installed wrapper required all 18
 distinct results and removal. Separate name and label inventories
 were empty. Local reviews cleared the changes. Recheck the hosted heads
 before applying the owner's conditions.
+
+### Follow-up on private staging
+
+| PR | Intermediate head | GitHub validation |
+|---|---|---|
+| [Spec 11](https://github.com/opensoft/openHealthHub-spec/pull/11) | `5d486f1095c5fb3674c2aee5a1812cd61e511dc3` | [Specification contracts](https://github.com/opensoft/openHealthHub-spec/actions/runs/49833966445) |
+| [Code 9](https://github.com/opensoft/openHealthHub-code/pull/9) | `58ed1f76b8ecb95bb89ee98d788fc2b7410c4842` | [Rust acceptance](https://github.com/opensoft/openHealthHub-code/actions/runs/49834027410) |
+| [Assembly 11](https://github.com/opensoft/openHealthHub/pull/11) | `73d4f4dcd6d0c5228ca5d8398334949efbb5e721` | [Private pin validation](https://github.com/opensoft/openHealthHub/actions/runs/49834014535) |
+
+All GitHub Actions validations passed. The code log confirms 24 exchange
+and 35 administration cases, 39 Rust and 44 delivery cases, eight
+launcher and 45 participant cases, with one offline class skipped
+as before. The specification and assembly SonarCloud quality gates
+passed, checks 153549411752 and 153549864577. The assembly's read-only App checked out both listed
+heads and verified their gitlinks, recomputed digests beginning with
+50e138bf54c7 and 4222626ec71d respectively, manifest and all eleven
+protected files. Local reviewers independently verified both digests.
+Sourcery continued to skip each private head under its public-only
+plan, checks 153549183262, 153549414018 and 153549337586 respectively.
+The [code analysis](https://github.com/opensoft/openHealthHub-code/runs/153549898408)
+cancelled with a single annotation in fresh.py. None of the first 50
+remained. This head also required correction before admission.
+
+The negative verification fixture specified an absent file in a shared
+temporary directory. On test commit 61cf8ba, the new
+`python3 -IB code/installed/test_evidence.py Evidence.test_missing_witness_is_site_local`
+observed the wrong parent directory. The extended
+`python3 -IB code/installed/test_structure.py Structure.test_private_staging`
+also failed on this path. On `d73e5e3d8fbbfa47108338624bcc65bb7695b1a4`
+both passed. The fixture now uses a random missing path inside its
+private site and rejects existing files and symlinks. It never writes
+the missing file. The test verifies unchanged directory contents and
+exact restoration. Both the quality and isolation reviewers confirmed
+the fix. No analysis exclusion or rule change.
+
+The installed inventory of 21 files now hashes to
+`9ba1b9ece3534e83047ea38228acbb5cbfd59176fccdfa685ebf03aa932a4bf6`.
+No change to the Rust binary, browser, peer archives or runtime limits.
+
+The full rerun on d73e5e3 passed all **628 distinct local checks**.
+The extra case is the site-local witness regression. The structural
+assertion expanded one existing check. All seven inherited groups and
+all four installed groups passed. The assessment ran without local
+skips and still returned zero eligible targets. The 66 installed
+fixture controls and all 18 installed behaviors passed, with the same
+independent runtime observations, regular and abandoned removal and
+empty final inventories. The 010 trace, strict change and all-change
+validation and current assembly checks passed.
