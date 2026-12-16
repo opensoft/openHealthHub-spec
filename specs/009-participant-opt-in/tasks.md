@@ -13,7 +13,7 @@ Paths start at the assembly root. Record exact results in
 
 - [x] T003 Verify strict validation, all immutable sources, runtime input inventories, independent isolation and removal before tests per `spec/specs/009-participant-opt-in/quickstart.md` [FR-009, FR-010, SC-005]
 - [ ] T004 Reproduce the entire 008 baseline and separate validation checks in `spec/specs/009-participant-opt-in/evidence.md` [SC-005]
-- [ ] T005 Demonstrate failing 009 coverage in `spec/ci/test_trace.py`, then extend `spec/ci/trace.py` and rerun [FR-009, SC-005]
+- [x] T005 Demonstrate failing 009 coverage in `spec/ci/test_trace.py`, then extend `spec/ci/trace.py` and rerun [FR-009, SC-005]
 
 ## User Story 1 · Review (P1)
 

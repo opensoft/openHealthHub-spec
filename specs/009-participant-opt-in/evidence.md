@@ -69,3 +69,17 @@ Ran `scripts/check-phase1.py`, the two feature-path checks and all 14
 preexisting trace mutations. The original trace program covered 002–008.
 The Frappe launcher and observer passed 19 cases and structural review
 passed 10. Screen boundaries passed 18 and 008 review regressions passed 24.
+
+All 16 installed Frappe sessions passed. All 30 isolated Chromium
+interaction cases passed. The final installed browser group uses
+the already built image and verified 008 app sources.
+
+## Traceability regression
+
+After the original trace checks passed, while the independent installed
+baseline was running, `python3 -IB spec/ci/test_trace.py` failed only the
+two new 009 mutations at `5fbdc3d`. Both expected SystemExit. The old
+validator accepted an unmapped task and an unknown fifth story. Added the
+explicit 009 contract, 10 requirements, five outcomes and four stories to
+`spec/ci/trace.py`. The same 16 tests passed. The validator reports all
+15 identifiers covered and 17 tasks mapped for 009.
