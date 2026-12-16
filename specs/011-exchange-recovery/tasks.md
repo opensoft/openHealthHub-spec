@@ -33,8 +33,8 @@ Paths are assembly-relative. All results go in [evidence](evidence.md).
 
 **Independent test** · Restore behind a committed receipt, consumed read and revoked authority.
 
-- [ ] T010 [US3] Write failing stale copy, replay, missing evidence and separate approval tests under code/recovery [FR-002, FR-006, FR-007, SC-003]
-- [ ] T011 [US3] Implement paused restore and witnessed reconciliation in code/durable-delivery/src/bin and code/recovery [FR-002, FR-006, FR-007, SC-003]
+- [x] T010 [US3] Write failing stale copy, replay, missing evidence and separate approval tests under code/recovery [FR-002, FR-006, FR-007, SC-003]
+- [x] T011 [US3] Implement paused restore and witnessed reconciliation in code/durable-delivery/src/bin and code/recovery [FR-002, FR-006, FR-007, SC-003]
 
 ## User Story 4 (P1)
 

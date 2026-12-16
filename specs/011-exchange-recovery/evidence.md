@@ -190,3 +190,45 @@ transaction before commit, independently verified no receipt and retried
 only after the additional native scheduler delay. Two jobs, two receipts,
 two accepted intents, zero outstanding envelopes and no change to billing
 or batches. Held or unverified outcomes never authorize a blind resend.
+
+## T010 · Restore regressions
+
+The first seven and then nine isolated restore cases failed because the
+service had no authenticated checkpoint operation. The installed additions
+also failed at the first backup request in both scenarios. The same run
+found an intermittent failure entering chart retry at installed_cases.py
+line 53. The previous installed run had passed. Two new chart timing
+assertions failed for a missing independent due-time check. Implemented
+the bounded check against the installed chart schedule. Both cases in
+`python3 -IB code/recovery/test_schedule.py` passed. This replaces the
+fixed extra wait. The native scheduler must also independently accept the
+same original identity, due status, attempt and retry reason.
+
+### Restore service
+
+Rechecked the packaged service cd718e08 and the affected inputs and
+isolation probes. All nine restore checks passed. Verified physical hub
+storage replacement, authenticated restored bytes and independent witness,
+stale or corrupted backup rejection, consumption, revocation, failed and
+successful comparisons, key rotation, separate approval and the pause
+barrier. Installed confirmation remains a separate gate.
+
+### Installed restore and retry verification
+
+The first combined run exposed an early wake. The source still reported
+a positive wait on the second observation, so the exercise stopped.
+Added early-wake and stuck-timer tests and confirmed both failed before
+adding a bounded read-only wait. All four schedule tests then passed.
+Rechecked the source and test inventories, independent isolation with
+28 distinct namespaces and the installed run. The source supplied
+permission to retry only once the original record was actually due.
+
+All 29 combined service checks and four installed cases passed. Verified
+rollback and committed delivery again, then backed up before the third
+event, accepted it, performed the installed review and consumed its
+actual nonce. Reconciled the outboxes, practice receipts, consumption
+records and witnessed state. A mismatch and an operator's resume both
+failed. A different approver resumed only on the matching revision.
+Rejected replay. In a separate transition a link ended at both peers
+and remained unusable after stale restore. Verified runtime removal,
+Rust formatting and Clippy for all targets with warnings denied.

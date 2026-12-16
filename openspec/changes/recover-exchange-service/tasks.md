@@ -16,7 +16,7 @@
 - [ ] 3.2 For each new behavior and finding, record a failing executable assertion and its intended failure before implementing the change. Keep the passing run of the same assertion in Spec Kit evidence.
 - [x] 3.3 RC1 · Compare durable state before and after each source, worker, database and service stop. Require one recovery per eligible commitment.
 - [x] 3.4 RC2 · Check attempts, lease ownership, backoff and receipt reconciliation under late and competing completions.
-- [ ] 3.5 RC3 · Restore behind a revocation and consumed read. Prove stale authority stays invalid and a discrepancy blocks resume.
+- [x] 3.5 RC3 · Restore behind a revocation and consumed read. Prove stale authority stays invalid and a discrepancy blocks resume.
 - [ ] 3.6 RC4 · Exercise both sender transitions and interruption between them. Observe at most one active sender and one effect.
 - [ ] 3.7 RC5 · Check original expiry, exhausted decision counts and independent removal of abandoned recovery material.
 
