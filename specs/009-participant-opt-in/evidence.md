@@ -332,14 +332,14 @@ The [specification](https://github.com/opensoft/openHealthHub-spec/runs/15309499
 and [assembly](https://github.com/opensoft/openHealthHub/runs/153096503900)
 SonarCloud quality gates passed. The [code check](https://github.com/opensoft/openHealthHub-code/runs/153095285979)
 ended cancelled. SonarCloud reported an analysis failure without a cause.
-Two annotations remain open. They do not establish why analysis stopped.
+The check returned two annotations. They do not establish why analysis stopped.
 
 - **Failure** at [client.py line 40](https://github.com/opensoft/openHealthHub-code/blob/69f0446db5c39887e69fe834493552462e07b934/participant/client.py#L40).
   SonarCloud flagged possible path traversal from a command-line argument.
   The launcher passes the front socket descriptor via `pass_fds`. The
   client converts the argument to an integer and calls `os.read` on a
-  descriptor. No filesystem path is opened at the flagged call. Keep
-  the finding open for review of the descriptor boundary.
+  descriptor. No filesystem path is opened at the flagged call. The
+  follow-up below removes the argument.
 - **Warning** at [test_participant.py lines 650–651](https://github.com/opensoft/openHealthHub-code/blob/69f0446db5c39887e69fe834493552462e07b934/participant/test_participant.py#L650-L651).
   The timeout assertion includes both `Late()` construction and
   `receive()`. Constructing the fixture separately would isolate the
@@ -347,6 +347,82 @@ Two annotations remain open. They do not establish why analysis stopped.
 
 Sourcery skipped all three private repositories under its public-only plan.
 No 009 limitation has been accepted. No rules were suppressed.
+
+## Follow-up on the two code annotations
+
+The first code check above reported one failure and one warning. The
+[reviewed code change](https://github.com/opensoft/openHealthHub-code/compare/69f0446db5c39887e69fe834493552462e07b934...0070684b10467c376d2916bddcc986b1021f2cdf)
+is confined to the six participant files. No new endpoint, role, privilege,
+workflow permission, clinical access or QA change.
+
+Before testing, verified the original 002 snapshot, three hosted heads,
+three unchanged main commits, matching selection and prerequisites, both
+pins, private contract comparisons and strict OpenSpec validation. Repeated
+the archive, installed package and binary checks in the entry record. The
+exchange build had a new image ID. All 13 filesystem layers, configuration,
+binary and package hashes matched. Normal and abandoned runs repeated the
+isolation, trust, retention, browser and participant preflights. Verified
+removal before running any suite.
+
+### Regressions first
+
+| New check | Observed on the original implementation | Result on the updated implementation |
+| --- | --- | --- |
+| `test_private_channels_outside_command_line` | The running child command included a channel number. | Both child commands end with the script name. The real session can review its route. |
+| `test_refuse_command_line_channel` | An argument selected an inherited descriptor and the observer received bytes. | The child refuses arguments without sending data or diagnostics. |
+| `test_reject_invalid_channel_header` | The previous interface failed the quiet refusal assertion. | Reserved, repeated, negative and truncated channel headers are refused quietly. |
+| `test_timeout_assertions_isolate_one_call` | The timeout assertion contained two calls, including fixture creation. | The assertion contains only the receive call. The late reply still raises the expected timeout. |
+
+The trusted launcher derives the header from the same sockets it passes to
+each child. It writes the fixed-width numbers and binding tag together over
+the private startup pipe, before exposing a terminal. Each child installs
+the unchanged default-deny filter before reading. The terminal receives
+one channel and the adapter two. The existing binding checks and deadlines
+remain in force. No channel argument, environment entry, new socket or
+additional system call permission is needed. A metadata probe inside the
+filter was denied. The filter stayed unchanged.
+
+The original failing assertions passed unchanged. A separate control checked
+each truncation point of the two-channel header and verified that parsing
+stops before the next frame. Local PR review checked the launch sequence,
+input boundary, failure paths, independent process observations and the
+timeout test against the two annotations.
+
+### Local validation at `0070684`
+
+All **535 checks passed**. Repeated runs, entry probes and mutation
+controls are excluded from the count.
+
+| Group | Passed |
+| --- | ---: |
+| Inherited through 008 | 432 |
+| Separate inherited launcher, observer and structural checks | 31 |
+| Participant acceptance | 45 |
+| Participant launcher and source checks | 8 |
+| Traceability and feature-path checks | 18 |
+| Workflow regression | 1 |
+
+The installed assessment had no skips and returned zero eligible targets.
+The original 006 restriction remains in force. Independent observation
+confirmed that no qualification containers remained. No prior feature's
+external check exception applies to 009.
+
+### Hosted verification
+
+[Code PR #8](https://github.com/opensoft/openHealthHub-code/pull/8)
+updated to `0070684b10467c376d2916bddcc986b1021f2cdf`.
+[GitHub Actions](https://github.com/opensoft/openHealthHub-code/actions/runs/49703270022)
+passed preflight, Rust, delivery and exchange. The exchange job passed
+all eight launcher checks and all 45 participant cases and verified removal.
+The offline assessment still has the installed class skip described above.
+
+The [new SonarCloud check](https://github.com/opensoft/openHealthHub-code/runs/153105807203)
+returned zero annotations. GitHub recorded cancellation and SonarCloud
+reported a failed analysis without giving a cause. Both flagged code paths
+have changed and the regressions passed. A passing code quality gate
+remains unverified. Sourcery skipped private review. No suppression or
+exception was applied. The verification record and its assembly pin
+are checked on their own PR heads.
 
 ## Disposition
 
