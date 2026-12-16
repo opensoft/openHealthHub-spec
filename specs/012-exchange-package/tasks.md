@@ -39,8 +39,8 @@ and [contract](contracts/package.md). All paths are relative to the assembly.
 
 **Independent test** · Interrupt durable steps, repeat on populated state, restart and inspect only owned cleanup.
 
-- [ ] T012 [US4] Write failing repeat, conflict, interruption, restart and ownership tests in code/distribution [FR-008, FR-009, FR-010, SC-004, SC-005]
-- [ ] T013 [US4] Implement scoped recovery, controlled restart and removal in code/distribution [FR-008, FR-009, FR-010, SC-004, SC-005]
+- [x] T012 [US4] Write failing repeat, conflict, interruption, restart and ownership tests in code/distribution [FR-008, FR-009, FR-010, SC-004, SC-005]
+- [x] T013 [US4] Implement scoped recovery, controlled restart and removal in code/distribution [FR-008, FR-009, FR-010, SC-004, SC-005]
 
 ## Verification
 

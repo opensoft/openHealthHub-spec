@@ -196,3 +196,34 @@ image, lock and independent normal and abandoned profiles again.
   The early-abort test at `c894bcc` failed with the reader still open.
   At `ff4bda5` all 36 public tests passed, including the same test.
   Recheck complete installed coverage and absence of warnings at closure.
+
+## T012–T013 · Ownership and interruptions
+
+At `4ffcabf` all six new local ownership tests failed. Ran the three
+tests in `lifecycle_check.py` on separate signed targets with verified
+compiled inputs. The interruption case refused the unknown walk operation.
+Applying the identical plan on a populated target failed ownership.
+The first conflict probe could not locate the owner record. At `f9fc194`
+an explicit assertion confirmed its absence.
+
+At `e6ec32b` verified all 27 distribution and metadata files and repeated
+normal and abandoned seven-container preflights. The 42 public checks
+passed. Ran each lifecycle case against archive
+`805862541caa4aac33f5b19bed386fd1641a6b6cf7d73cd2962681c78b378fca`
+using matching independently compiled binaries and identical build script
+and source inventory. All three passed.
+
+- Killed the operator at reservation, staging, initialization and installation.
+  Confirmed the marker and disabled partial state, resumed and repeated.
+  Killed removal after each, rejected startup and finished scoped removal.
+  Independently reversed all three incomplete stages.
+- Removed the owner marker, service executable, PostgreSQL configuration
+  or witness in turn, checked all refusals and compared each snapshot.
+  An unrelated entry also prevented removal.
+- Completed another real installed transaction. Rejected a parallel apply.
+  The identical stopped repeat preserved every byte and mode. A different
+  owner and plan could not apply, start or remove. Reopening preserved the
+  original deadline, generation, revision, decisions, jobs and receipt.
+  The same job was already known. Verified the unrelated sentinel, all
+  scoped teardown and no retained-reader warnings. Recheck complete
+  builds and milestones on the final tree.
