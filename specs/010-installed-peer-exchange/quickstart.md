@@ -52,6 +52,8 @@ is no site or remote-service parameter.
 ```sh
 python3 -IB code/installed/test_sites.py
 python3 -IB code/installed/test_confirmation.py
+python3 -IB code/installed/test_evidence.py
+python3 -IB code/installed/test_structure.py
 python3 -IB code/installed/test_installed.py "$PEERS"
 ```
 
@@ -65,7 +67,7 @@ hold or loss of ordinary access. This prevents a later case from retrying
 prior work. The host allows four 750-second budgets for the four runs.
 Count the 18 cases once. The outer launcher and diagnostics add no cases.
 Run the native and administration protocol checks using the inherited
-exchange commands. The four historical protocol tests and one new
+exchange commands. The five historical protocol tests and one new
 administration test are included there. Compare the independent runtime
 inventory with the pre-run list, including stopped containers. Repeat
 cumulative suites, strict validation, checks and local reviews.

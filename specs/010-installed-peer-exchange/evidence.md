@@ -491,3 +491,129 @@ maintainability reviewers independently checked the four case lists,
 per-group verification, coverage exactly once, resource bounds and
 removal before reuse. No actionable local findings remained. Hosted
 checks and review of the new pins follow separately.
+
+## T016 · First published heads and review corrections
+
+The first publication used these three matching private PRs on
+16 December 2026. The first validation of each head completed on GitHub.
+
+| PR | Published head | Actions |
+|---|---|---|
+| [Spec 11](https://github.com/opensoft/openHealthHub-spec/pull/11) | `c950364aa1bf6080d477391ca7b27a78f5988158` | [Passed](https://github.com/opensoft/openHealthHub-spec/actions/runs/49825779734) |
+| [Code 9](https://github.com/opensoft/openHealthHub-code/pull/9) | `8dcc7f0496d537038fb308fb3d4372b54c0e89ab` | [All four passed](https://github.com/opensoft/openHealthHub-code/actions/runs/49825837999) |
+| [Assembly 11](https://github.com/opensoft/openHealthHub/pull/11) | `cd66d7f225671a4cfe8da6a885cc8ccf5602e647` | [Passed](https://github.com/opensoft/openHealthHub/actions/runs/49825903854) |
+
+The hosted code log reports 39 Rust tests, 44 delivery cases, 23
+protocol and 35 administration cases, eight launcher and 45
+participant cases with removal. The hosted assessment ran 126 tests
+with one installed-class skip. The local archived release ran all 132
+including that class. The hosted specification log shows 19 mutations,
+all 17 tasks, four stories and 11 strictly validated changes.
+
+The assembly job used the GitHub App with contents read. Both private
+checkouts matched the two full SHAs above. Recomputed tree hashes started
+with d8b6c88e54e4 and 07b41badfdc2 respectively. Both gitlinks, the
+three-leg manifest and eleven protected files passed. Each Actions job
+reported an inherited action runtime deprecation warning. No workflow
+or permission changed. GitHub reported no unresolved review threads.
+
+Sourcery skipped each of those three heads, checks 153520208549,
+153520429685 and 153520766086 respectively. The free review covers
+public repositories only. SonarCloud passed on the specification and
+assembly with zero new issues, checks 153520524268 and 153521391365.
+The [code analysis](https://github.com/opensoft/openHealthHub-code/runs/153521068880)
+cancelled with 50 annotations. Fetched all 50. This did not qualify
+for the optional zero-finding treatment. No finding was waived.
+
+### Regression evidence
+
+The local PR panel compared the full published changes with the 009 bases,
+including the files and discussion reported by GitHub. The 612 passing
+cases left additional negative controls to write. At 2b82b79 before fixes,
+the new tests reproduced these findings.
+
+- `python3 -IB code/ci/exchange.py` failed only
+  test_ended_scope_precedes_verification in 24 protocol cases. The
+  original, altered and absent events could disclose different statuses
+  before the historical authorization check. Require the same refusal,
+  no verifier lookup or extra dispatch and a successful permitted withdrawal.
+  Ordinary authorized conflicts retain their existing behavior.
+- `python3 -IB code/installed/test_evidence.py` failed four tests with
+  twenty failing comparisons. Substitutions included cross-linked,
+  self-referential, repeated or foreign history references, a different
+  event, encounter or message after sign, correction or withdrawal,
+  changed receipt outcome, invalid or changed acceptance time, pending,
+  expired or staged state, and acceptance of a different outbox row.
+- `python3 -IB code/installed/test_sites.py Installation.test_complete_discovered_roster`
+  failed on the missing discovery gate. The controller now compares the
+  schedule with every discovered installed case before filtering the run.
+  The regression rejects missing, duplicate and foreign entries.
+
+At 3f77222, `python3 -IB code/installed/test_structure.py` failed all nine
+checks across 82 locations, including equivalent patterns beyond those
+reported by GitHub. These checks cover packet literals, repeated script
+and query names, branch budgets, single-call exception tests, diagnostic
+assertions, intentional logging suppression, set comparison, ASCII number
+matching and private staging. The set comparison retains the partial
+order of sets. An additional row cannot hide a substituted row. Assertion
+failures reveal the number of stderr bytes only. The peer import file
+uses a private randomized path outside the web root. Provisioning checks
+the staged retention script and its parent before execution.
+
+At code `597c0b2e0746e641c77cf0e4ca66b96f5b36de7d` the same assertions
+passed. The first refactor of the review path failed the pre-existing
+offline closure test by returning the cleanup response. Corrected that
+return value and reran all 36 launcher, 16 confirmation, four evidence
+and nine structural checks. All passed. The new historical check precedes
+inaccessible verification and conflict handling. All 24 exchange protocol
+and 35 administration cases passed. The panel rechecked the exact scope,
+correction edges, post identities, receipt comparison, chart settlement,
+roster and private staging. No upstream, schema, authorization endpoint,
+QA or deployment change.
+
+The 21 installed files hash to
+`c8d8580998e045dd049527102b52019e2f5fd0ab530c951579997b023a05259e`
+using the same sorted inventory method as above. Verified the rebuilt
+exchange against the original ten base layers and configuration, all
+19 packaged inputs, runtime packages and independent expiry. The
+exchange binary SHA-256 is
+`90a52c2c1cb339da1ff1f59c1063c67912df87a4579e609cea53c0a1b09df8fe`.
+
+### Offline refusal
+
+The inherited groups and all four installed groups passed at 597c0b2.
+The follow-up review exposed a remaining problem with the assertion
+itself. When Rust was offline a nonempty response from the practice
+could be discarded. The existing offline check had supplied a successful
+cleanup stub and expected an empty result. Strengthened it with two
+responses, one empty, one containing an unexpected synthetic count.
+`python3 -IB code/installed/test_sites.py Installation.test_offline_read_closes_request`
+failed on the second response with AssertionError not raised before
+the fix. Require no practice result on any denied read and pass the
+actual result back to the caller. Check the single closing call on both
+paths.
+
+At `58ed1f76b8ecb95bb89ee98d788fc2b7410c4842` only handoff.py and
+test_sites.py changed. The installed input inventory is
+`ef8f8830a4a8c4f8cf90b73af3414b5b944d5b0d936d0d99d111d6892b8ae071`.
+The focused test and all 65 fixture controls passed. Review confirmed
+the refusal and cleanup behavior. The Rust build inputs are unchanged.
+
+### Full rerun on 58ed1f7
+
+All **627 distinct local checks passed**. Relative to T014 the count
+adds one historical refusal, one launcher roster check, four evidence
+tests and nine structural checks. The offline regression strengthens
+one existing case. All 132 assessment tests ran with no skips. The
+separate installed assessment still produced no eligible target.
+Both native and administration checks, all participant and browser
+cases and all 16 installed HTTP cases passed. Strict OpenSpec passed
+for 010 and all 11 changes. Rechecked the feature trace, core and
+assembly gates, all five proposal sets and all 64 ratified scenarios.
+
+Repeated the six-peer normal and abandonment probes. The independent
+observer confirmed nine isolated runtimes and the reviewed images for
+each of four installations. The final installed wrapper required all 18
+distinct results and removal. Separate name and label inventories
+were empty. Local reviews cleared the changes. Recheck the hosted heads
+before applying the owner's conditions.
