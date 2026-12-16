@@ -101,3 +101,75 @@ requirement, unmapped task and fifth story were silently accepted.
 After adding the 010 package to `spec/ci/trace.py`, the same 19 passed.
 `python3 -IB spec/ci/trace.py` confirmed 15 identifiers, 17 tasks and
 four stories for 010.
+
+## T006 · Installation and activation tests first
+
+At code a2d1b67, `python3 -IB code/installed/test_sites.py` failed eight
+checks on the missing launcher. `python3 -IB code/installed/test_installed.py
+PATH_TO_PEERS` failed the missing installed qualification assertion.
+The executable acceptance suite requires real withdrawals of access to
+unapproved routes, separate screen and terminal decisions and rejection
+of foreign references. It cannot pass solely on unit checks.
+
+## T007 · Site installation and activation in progress
+
+Verified installed harness input hashes, unchanged inherited sources,
+the pinned peer layer inventory and imports. Repeated independent normal
+and abandoned isolation for all six peer runtimes before the first fresh
+installation. The chart package contains 58 files (d83fbd56) and the
+practice with claimlab contains 195 (52697d4a). Hash sorted relative
+path bytes, NUL and the raw file SHA-256 for each. No build or site
+data entered the dependency archive.
+
+The first eight launcher checks passed. On the installed builder, each of
+six sites went from no EHR tables to 23 InnoDB ascii_bin tables with the
+revocation migration. Verified four admission audit records per site,
+retired witnesses, distinct database, cache and runtime identities and
+normal removal. Repeated participant and browser preflights for activation.
+
+Initial acceptance remained red. Additional launcher regressions in
+`python3 -IB code/installed/test_sites.py` exposed the following gaps.
+
+| Regression | Before | Change and rerun |
+|---|---|---|
+| Peer subject mismatch | Different scope or link-key fingerprints within one pair raised no error | Provision the patient reference once per pair. Compare actual channel scope and link key within and across pairs |
+| Preflight reporting | Unfiltered output from an inherited launcher reached the report | Check the exact captured probe sequence before continuing |
+| Live authority | The initial adapter returned None on an assigned route | Require a fresh, affirmative observation from both installed peers on each grant. Reject foreign, missing or malformed replies |
+
+All 11 launcher checks passed after the changes. Installed activation and
+downstream delivery are counted only after full independent verification.
+
+Two further regressions improved failure reporting and observation.
+An early failure reported a case without a location. The safe-location
+check initially failed and now permits only known module names and
+numeric line numbers. A fresh run located a startup race at control.py
+line 34. The service's TLS greeting can precede its database commit.
+The new readiness regression failed against the immediate lookup.
+Snapshot schema names before launch and require exactly one new ledger
+with all three tables within the deadline. Reject zero or multiple
+candidates. All 13 launcher checks passed at code 85c4453.
+
+The initial activation test also incorrectly expected a grant to leave
+the policy revision unchanged. The failure on test_activation.py line 33
+was consistent with the existing Rust policy. A grant consumes the
+reviewed revision, advances it once and preserves the draft digest.
+Corrected the assertion for both grants, leaving Rust unchanged.
+
+### Installed activation result
+
+The full installed command from T006 passed again at exact code commit
+`85c44534a155972855b921437634200e03d0c6f1`. Recomputed the eight-source
+inventory 217a84f9 before and after execution. Compared the running Rust
+image with the entry image. Architecture, OS, configuration and all layers
+matched. Checked all nine active runtimes independently.
+
+Three installed cases passed. The browser editor drafted and could not
+publish. The two real confined terminal clients confirmed their own grants.
+Zero, one or two grants without publication left delivery and reads disabled.
+A different approver published through the screen. Both peers had to confirm
+the current binding for inbound and outbound capabilities. The second tenant
+stayed disabled. Foreign probes gave no result. The independent PostgreSQL
+observer saw no outbox work or effect from those probes. Setup verified
+the actual channel scopes, keys and migrated state for all three pairs.
+Fresh post-run name and label inventories were empty. Direct and mediated
+clinical effects still require separate evidence.

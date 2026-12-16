@@ -19,8 +19,8 @@ All paths start at the assembly root.
 
 **Independent test** Check two tenant pairs and direct control, fail closed on bad setup and verify each independent decision against the policy journal.
 
-- [ ] T006 [US1] Write failing app, migration, trust, separation, redaction, disposal, role, opt-in and cross-binding cases in `code/installed/test_sites.py` [FR-001, FR-002, FR-003, FR-010, SC-001]
-- [ ] T007 [US1] Install and observe independent sites in `code/installed/site.py` and `code/installed/run.py`, integrate the real screen and participant decisions in `code/installed/control.py` and rerun [FR-001, FR-002, FR-003, FR-010, SC-001]
+- [x] T006 [US1] Write failing app, migration, trust, separation, redaction, disposal, role, opt-in and cross-binding cases in `code/installed/test_sites.py` [FR-001, FR-002, FR-003, FR-010, SC-001]
+- [x] T007 [US1] Install and observe independent sites in `code/installed/site.py` and `code/installed/run.py`, integrate the real screen and participant decisions in `code/installed/control.py` and rerun [FR-001, FR-002, FR-003, FR-010, SC-001]
 
 ## User Story 2 · Account for one signed visit (P1)
 
