@@ -13,3 +13,17 @@ and subsequent private PRs. Apply [Q4 B and Q5 A](../verify-installed-peer-excha
 only after checking the actual revisions. Keep approvals for release,
 recovery and resumption separate. No deployment, QA change, live inputs,
 public release, peer edits, clinical eligibility change or archive.
+
+## T017 · 013 upgrade and rollback
+
+Under [Q4 B](../verify-installed-peer-exchange/standing-directions.md), the standing owner decision applies to the reviewed revisions below. This records conditional admission for the isolated synthetic profile only.
+
+| Component | Reviewed revision |
+|---|---|
+| [Specification 14](https://github.com/opensoft/openHealthHub-spec/pull/14) | `63513f95332d37e4a4f52fee9f60692aeabc13d1` |
+| [Code 12](https://github.com/opensoft/openHealthHub-code/pull/12) | `b946b8b5b9eacdf263d016069416a1805511f821` |
+| [Assembly 14](https://github.com/opensoft/openHealthHub/pull/14) | `74881f96a65c867d0f77dd8b7c53cca93af36aea` |
+
+[Local and hosted evidence](../../../specs/013-exchange-upgrades/evidence.md) covers 975 checks, UP1–UP4, both populated installations, interruption and both return paths. All required checks passed. Q5 A applies only to the documented optional limitations for each identified head. No reported finding or open review thread remains on these changes.
+
+Verify subsequent evidence and pin revisions before merging. Merge specification, then code. Check both merged components and update the assembly to both in a single commit. Verify the assembly, all three mains, cumulative suites and exact restoration of 002 before selecting 014. All prior boundaries remain in force.
