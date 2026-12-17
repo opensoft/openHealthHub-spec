@@ -46,7 +46,7 @@ Use assembly-relative paths.
 ## Verification
 
 - [x] T014 Qualify all ten scenarios through code/upgrades/qualify.py and require public checks in code/.github/workflows with failing tests first [FR-001, FR-004, FR-006, FR-008, FR-009, FR-010, SC-001, SC-002, SC-003, SC-004, SC-005]
-- [ ] T015 Repeat cumulative suites, strict validation, trace checks, local reviews and corrections in spec/specs/013-exchange-upgrades/evidence.md [FR-005, FR-010, SC-001, SC-002, SC-003, SC-004, SC-005]
+- [x] T015 Repeat cumulative suites, strict validation, trace checks, local reviews and corrections in spec/specs/013-exchange-upgrades/evidence.md [FR-005, FR-010, SC-001, SC-002, SC-003, SC-004, SC-005]
 - [ ] T016 Publish three reviewed private PRs and verify hosted revisions, checks, private access and contracts/code-pin.yaml with contracts/spec-pin.yaml [FR-001, FR-010, SC-001, SC-005]
 - [ ] T017 Record conditional admission for the verified actual heads in spec/openspec/changes/rehearse-exchange-upgrades/decision.md [FR-010, SC-001, SC-002, SC-003, SC-004, SC-005]
 

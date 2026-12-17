@@ -275,3 +275,42 @@ An incompatible recovery or configuration manifest remains paused.
 Only the supported late-receipt case authorizes coordinated restoration
 in this profile. Repeat the entire cumulative qualification on review
 and merged inputs before advancement.
+
+## Cumulative validation · 17 December
+
+For code `8b18a57a9d0935245e4ba1e6f67e2f45e84dd543`, specification
+`aeaad64b9693e61e6ca7ccdce55956b22408dc0d` and assembly
+`842e77877d0e4ee61a1d14eb563b7c6fced02749`,
+all 958 distinct checks passed locally without skips. Count the 835
+inherited checks once, three new trace cases, 108 public upgrade
+tests, one workflow guard, eight isolated PostgreSQL checks, one
+reproducibility case and two paired installed groups. The PostgreSQL
+repeat retained one physical journal row with the same insertion
+transaction across restart. Both the additive migration and recovery
+preserved independent workload evidence. The original 012 rebuild
+matched its 4,413,440-byte archive. Verified 11 administration files,
+129 crate identities, all four installed exchanges, all three installed
+recovery groups and all three predecessor package lifecycles.
+
+Two independent builds produced the same 4362240-byte private delta.
+
+| Measurement | SHA-256 |
+|---|---|
+| Archive | `593dcde8a490bab7294c5b6a84a031429c92433422ade7fc20decd34e014636b` |
+| Manifest | `abc6810041aafb70c7ce2f438254864ca38ca1738fe312345114764a93783cf6` |
+| Recovery binary | `f0188893abc499a63005780cc934688b49f30062f3b3010cfe367351327c9e5c` |
+| Disposable public signing key | `90641efeadee67791bad1893aa599ff5ad60f8a66324ac6790e5c132d3de30ba` |
+
+Verified a second valid signature of those bytes is insufficient without
+independent approval. Each pair used six upstream installations, two
+separate targets and current trust. Every transition reopened 21
+boundaries. Verified compatible and coordinated returns, both revoked
+tenants, independent removal and no remaining test containers. The
+OpenEMR 8.6.0 assessment remains ineligible with zero clinical targets.
+
+Rechecked all five ratified inputs and 64 scenarios, the Spec Kit core
+(10/10), 28 trace tests, all 15 feature outcomes, four stories and 17
+tasks, both pins and sorted digests, 11 shape files, manifest and repository
+naming. Strict OpenSpec passed the selected change and all 11 changes.
+Local review corrections passed on these inputs. Hosted review status,
+private component access and application of Q4 and Q5 remain separate.
