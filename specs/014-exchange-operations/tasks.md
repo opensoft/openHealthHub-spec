@@ -13,7 +13,7 @@ behavior and correction, including the tooling. Verify each new input before use
 
 ## Foundation
 
-- [ ] T004 Verify locked CLI, strict scope, inputs, private releases, approved labels and ordinary and abandoned isolation in spec/specs/014-exchange-operations/evidence.md before testing [FR-001, FR-004, FR-007, FR-010, SC-003]
+- [x] T004 Verify locked CLI, strict scope, inputs, private releases, approved labels and ordinary and abandoned isolation in spec/specs/014-exchange-operations/evidence.md before testing [FR-001, FR-004, FR-007, FR-010, SC-003]
 - [ ] T005 Reproduce 975 inherited checks through code/upgrades/qualify.py and record any gaps in spec/specs/014-exchange-operations/evidence.md [FR-009, FR-010, SC-005]
 
 ## User Story 1 (P1)

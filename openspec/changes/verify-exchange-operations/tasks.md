@@ -6,9 +6,9 @@
 
 ## 2. Entry before any suite
 
-- [ ] 2.1 Record strict validation of this change and all changes, the verified CLI and core, predecessor inputs and immutable peer contracts. Stop on any mismatch.
-- [ ] 2.2 Verify the predecessor package and guide hashes, supported targets, independent operator and observer boundaries, local alert destination and controlled-clock inputs. Record the approved output vocabulary.
-- [ ] 2.3 Independently verify all intended isolation, authority, retention and cleanup configurations. Record normal and abandoned removal before the first test and stop on missing evidence.
+- [x] 2.1 Record strict validation of this change and all changes, the verified CLI and core, predecessor inputs and immutable peer contracts. Stop on any mismatch.
+- [x] 2.2 Verify the predecessor package and guide hashes, supported targets, independent operator and observer boundaries, local alert destination and controlled-clock inputs. Record the approved output vocabulary.
+- [x] 2.3 Independently verify all intended isolation, authority, retention and cleanup configurations. Record normal and abandoned removal before the first test and stop on missing evidence.
 
 ## 3. Test-first qualification
 
