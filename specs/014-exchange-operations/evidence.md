@@ -283,3 +283,63 @@ Red · The handoff lacked a way to check the private runtime prerequisite before
 - Assembly `d549660be151d23e0d995f45aba4dd2088e6ec6e` · [Actions](https://github.com/opensoft/openHealthHub/actions/runs/50153969760) passed. [SonarCloud](https://github.com/opensoft/openHealthHub/runs/154659252466) passed with zero new issues. Sourcery suite 135554364818 emitted no run, finding or review. Its suite retry returned HTTP 404. Branch rules required no Sourcery check. No review or skip is credited.
 
 The read-only App retrieved both initial private commits and recomputed both digests. Actions warned about inherited Node 20 actions. The local PR panel repeated all nine specialist reviews. In addition to the hosted corrections it found controller termination, slow receiver shutdown and incomplete prelaunch instructions. All passed their test-first fixes on the updated implementation. The staging checklist succeeded under uid 1000 on an owner-only tmpfs. The clock test now uses an advancing return value. The updated launcher verifies mount, mode, ownership and canonical path, and checks signatures in anonymous memory. The intermediate 80cd3b0 installation passed four cases but is superseded. All 83 public operations tests pass with the final corrections. Requalify the exact signed package again before pushing.
+
+## Requalified candidate after review corrections
+
+| Verified object | Value |
+|---|---|
+| Release | 0.14.0 · 9216000 bytes · 63 members plus manifest |
+| Source | `3232efc38559f6f63b06a54c36aa118a6d11ffc2` |
+| Archive SHA-256 | `5d4e4ffdd8ec0dab3b91dc242ab5b1ca6714ce043a1d6d0ed16591b67bae83a2` |
+| Manifest SHA-256 | `a6cd8a9dbc6ed53252cf8f9439d9977e0d8661bfe6a2e3ec61b95d7433d820f6` |
+| Guide SHA-256 | `11852e6191c52d469284d33b3d391ad9b1844b8bc256c7653139cb9bf10d0c7d` |
+| Launcher SHA-256 | `0f4b093676d40c917219beaa25d112748269d056c67a8d0d186ab08109050569` |
+| Public signer fingerprint | `6bd262c3e4e1c660f1dd5821561b270e9e3d590319f27e1a7e9b75f7476524c8` |
+| Detached approval file SHA-256 | `223661ee824fda36bd3b305d0970959ae8458a1c813d828251ab75c2465c7634` |
+| Independent result SHA-256 | `fb3957e120896e0422faf4a07cd3f4fcb7887e49fc6444b015ee9b0a1a648103` |
+
+The separately verified launcher used the owner-only files, six pinned
+bare repositories, local image inventory and no developer checkout.
+Two builds matched. The signed inventory includes the independently
+approved [012 base](../012-exchange-package/evidence.md) and
+[013 upgrade](../013-exchange-upgrades/evidence.md) with their original
+post-merge public approvals. The reviewed [observation index](matrix.md)
+has SHA-256 `4a8e8fba8b3f99d4d38700514cdacc6975872393fb071920932596383072ade6`.
+Read the [decision](../../openspec/changes/verify-exchange-operations/decision.md)
+and PR records for the corresponding exact spec and assembly revisions.
+
+### Installed cases and controlled faults
+
+| Undisclosed fault | Verified guide actions | Outcome |
+|---|---|---|
+| Service stopped | 15 | Process absence, storage offline and work unknown. Verified the same installation on restart, paused and fenced. |
+| Authority lost | 14 | Service alive, current vote unavailable. Denied the affected request and verified emergency pause. |
+| Storage unavailable | 13 | Service alive with unavailable storage and unknown work. The attempted operation failed closed. |
+| Lost receipt | 19 | Paused, compared both native histories, verified all 21 upgrade boundaries and failed readiness. Restored, proved the earlier binary alone, settled once in generation 2 and required comparison and separate approval. |
+
+All four passed the private launcher and independent custodian verifier.
+Each used a fresh target and one authorized read. Two separate six-peer
+groups checked the other tenant and a direct control. The late reply
+case ended with two native effects and two receipts. Each other case
+ended with one of each. No duplicate dispatch, fingerprint drift,
+unintended effect, leftover delivery, bill or batch occurred.
+
+OP1 distinguished disabled, idle, working, paused and unavailable state.
+OP2 used an independent five-second clock. It opened the actual cause,
+reported observation loss at ten seconds without inventing counts,
+then required two fresh samples before acting. Controlled regressions
+covered the 30-second eligibility threshold, progress, repeat alerts,
+receiver EOF, private markers, cleanup failures and interrupted writes.
+OP3 verified every guide action including the handback, without
+supplying the cause to the clean operator. OP4 rejected changed
+approval, missing or substituted observations, skipped actions,
+disagreement on native effects and incomplete disposal.
+All scoped runtimes were independently verified absent. The
+[operator contract](contracts/operations.md) still limits evidence
+retention and grants no site, billing or deployment authority.
+
+### Cumulative local verification
+
+1075 distinct checks passed without skips. Counted once each were the 975 inherited checks through 013, nine new trace tests, 83 operations tests, one workflow guard, two guide checks, one reproducibility comparison and four installed operator cases. All 37 trace mutations passed. All 204 requirement and success references, 17 tasks and four stories checked. Spec Kit core and explicit selection passed. Strict OpenSpec passed this change and all eleven changes. The 64 ratified 010–014 scenarios were unchanged. Local expert review covered the nine standard specialist roles and the coordinated corrections.
+
+The latest 0.14.0 table supersedes previous qualification candidates. Only this reviewed archive, guide, launcher and independent approval are eligible for the conditional 014 decision. Earlier results and temporary signatures cannot authorize a different build.
