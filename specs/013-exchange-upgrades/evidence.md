@@ -314,3 +314,48 @@ tasks, both pins and sorted digests, 11 shape files, manifest and repository
 naming. Strict OpenSpec passed the selected change and all 11 changes.
 Local review corrections passed on these inputs. Hosted review status,
 private component access and application of Q4 and Q5 remain separate.
+
+Red · PR startup follow-up · The operator lacked a verified post-failure record that permits a safe reversal after the real service has touched PostgreSQL. Require an independent unchanged inventory and authenticated stopped observation before allowing a return. Run `python3 -IB -m unittest discover -s code/upgrades -p test_followup.py -k failure` returned `failures=2`.
+
+Red · Initial hosted analysis · [Three annotations on code 8b18a57](https://github.com/opensoft/openHealthHub-code/runs/154419744613) flagged two fixture methods and a caller-supplied prior release path. Verify the source location before even attempting to read a member. Run `python3 -IB -m unittest discover -s code/upgrades -p test_hosted_review.py` returned `failures=3`.
+
+## T016 private PR review and test-first corrections
+
+Initial PR heads [spec #14](https://github.com/opensoft/openHealthHub-spec/pull/14) `7e3989fe9cec376dd0901576755781c24eace842`,
+[code #12](https://github.com/opensoft/openHealthHub-code/pull/12) `8b18a57a9d0935245e4ba1e6f67e2f45e84dd543`
+and [assembly #14](https://github.com/opensoft/openHealthHub/pull/14) `01068fc327f8821b0b99da3b4af22321aedc90ed`.
+[Specification](https://github.com/opensoft/openHealthHub-spec/actions/runs/50084540358),
+[seven implementation jobs](https://github.com/opensoft/openHealthHub-code/actions/runs/50084626428) and
+[private component verification](https://github.com/opensoft/openHealthHub/actions/runs/50084707389) passed.
+These results cannot admit the revisions. Local PR review found additional issues.
+The [cancelled code analysis](https://github.com/opensoft/openHealthHub-code/runs/154419744613)
+reported three annotations. None received an exception.
+
+- Red before controller fixes. The Python upgrade suite produced eight failures
+  and six errors across 119 tests. The cases cover interrupted ownership,
+  post-effect observations, progress resumption, wrong-generation lease leakage,
+  deadline and retired-service handling, plan constraints, independent identities
+  and return proof. Further tests failed on absent startup evidence and missing
+  independent verification. A first launch failure called the failure recorder
+  zero times even with independently proven unchanged work.
+- Red before changing Rust. A separate PostgreSQL case could not recover the
+  committed message and read identities. After adding commitments computed
+  from the sorted identities all nine isolated database cases passed with
+  removal verified. The database job now requires nine.
+- Red before hosted fixes. Two tests in test_hosted_review failed three
+  assertions for fixture helpers on test classes and filesystem access through
+  an unapproved directory. Limit prior release reads to the reviewed local
+  directory and isolate helpers from test methods.
+
+Local PR follow-up on `b946b8b5b9eacdf263d016069416a1805511f821` passed 124 upgrade tests and the
+workflow guard. The two optimized Rust builds agreed on
+`e3d9f659c6e5b6313921c5152499270a10f7bd875cf204b473a1a63a210378da`
+with 129 dependencies. A focused signed run reopened all 21 boundaries
+on each of two targets with six independent peers. One exercised a
+failed readiness check with a real paused process before any forwarding,
+the other a late practice commitment. Both authenticated earlier binaries,
+confirmed exact receipts, enforced one path and verified teardown.
+The test also rebuilt the console from its last acknowledged stamp.
+No expiry, retry or decision budget was extended. Uncertain effects,
+missing observations and unsupported versions remain fenced.
+Full cumulative and hosted evidence follows separately.
