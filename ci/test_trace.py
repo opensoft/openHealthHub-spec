@@ -25,6 +25,18 @@ class Trace(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 runpy.run_path(str(TRACE), run_name="__main__")
 
+    def test_upgrade_unmapped(self):
+        self.check("[FR-006, FR-007, SC-003]", "",
+                   TRACE.parents[1] / "specs/013-exchange-upgrades/tasks.md")
+
+    def test_upgrade_unknown_story(self):
+        self.check("T008 [US2]", "T008 [US7]",
+                   TRACE.parents[1] / "specs/013-exchange-upgrades/tasks.md")
+
+    def test_upgrade_unknown_criterion(self):
+        self.check("**SC-004**", "**SC-088**",
+                   TRACE.parents[1] / "specs/013-exchange-upgrades/spec.md")
+
     def test_package_unmapped(self):
         self.check("[FR-004, FR-005, SC-002]", "",
                    TRACE.parents[1] / "specs/012-exchange-package/tasks.md")
