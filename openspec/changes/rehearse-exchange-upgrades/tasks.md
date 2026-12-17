@@ -13,11 +13,11 @@
 ## 3. Test-first qualification
 
 - [x] 3.1 After all gates pass, reproduce the cumulative baseline through 012. Reconcile reported groups, skipped cases and independent inventories.
-- [ ] 3.2 For each new behavior and finding, record a failing executable assertion and its intended failure before implementing the change. Keep the passing run of the same assertion in Spec Kit evidence.
-- [ ] 3.3 UP1 · Verify both distinct packages and the actual migration before rehearsal. Compare the accepted transition plan with refused combinations and verify zero changes on failed preflight.
-- [ ] 3.4 UP2 · Verify exact versions and preserved commitments after migration. Confirm mixed versions and competing plans cannot serve.
-- [ ] 3.5 UP3 · Interrupt each durable boundary. Confirm replay never repeats a migration and contradictory evidence stops progress.
-- [ ] 3.6 UP4 · Verify compatible reversal, coordinated recovery and refusal when no safe checkpoint exists. Reconcile the late receipt and sender counts.
+- [x] 3.2 For each new behavior and finding, record a failing executable assertion and its intended failure before implementing the change. Keep the passing run of the same assertion in Spec Kit evidence.
+- [x] 3.3 UP1 · Verify both distinct packages and the actual migration before rehearsal. Compare the accepted transition plan with refused combinations and verify zero changes on failed preflight.
+- [x] 3.4 UP2 · Verify exact versions and preserved commitments after migration. Confirm mixed versions and competing plans cannot serve.
+- [x] 3.5 UP3 · Interrupt each durable boundary. Confirm replay never repeats a migration and contradictory evidence stops progress.
+- [x] 3.6 UP4 · Verify compatible reversal, coordinated recovery and refusal when no safe checkpoint exists. Reconcile the late receipt and sender counts.
 
 ## 4. Review and disposition
 

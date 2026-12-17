@@ -94,3 +94,184 @@ failures. A lost mapping, an unknown story and a substituted success
 criterion in 013 were accepted without the required exit.
 
 Green · The same 28 passed. `python3 -IB spec/ci/trace.py` covered 15 identifiers, 17 tasks and four stories for 013.
+
+## T006 and T007 · Compatibility
+
+Red · `python3 -IB -m unittest discover -s code/upgrades` first returned 12 failures for the missing
+release pair, invalid archive and unsupported plan assertions. No
+upgrade implementation was present.
+
+Red · Independent trust · Five additional checks require the prior release reader, pinned source, role separation, schema and actual endorsement validation. Run `python3 -IB -m unittest discover -s code/upgrades` returned `failures=17`.
+
+The negative cases retain the original artifact, plan and evidence for comparison.
+
+Green · All 17 passed unchanged. Verified the retained archive, detached
+signature, trusted public key and exact bootstrap through the new prior
+reader. The candidate builder requires identical controlled builds before
+signing and rejects an unchanged binary. Signed candidate and populated
+readback are separate checks after migration and coordinator implementation.
+
+## T008 and T009 · Installed migration
+
+Red · Launched `code/upgrades/migration_check.py` with the 011 isolated
+launcher, probe and admitted recovery binary. Excluded an initial unittest
+argument selection error and fixed only the harness before proceeding.
+The actual five cases (input digest 9ae57743) then ran against private
+PostgreSQL. Four failed at the new upgrade request. The high-water
+negative control already refused. Verified removal.
+
+Red · Switch and verification · Concurrent owners, mixed endpoint, ownership and work continuity checks need the coordinator. Run `python3 -IB -m unittest discover -s code/upgrades` returned `failures=6`.
+
+Preconditions identified before mutation. Reject absent upgrade support and hold stale or ambiguous work.
+
+Green · Rebuilt the Rust image with locked dependencies. Checked unchanged
+base layers, package inventory, exchange executable, isolated images and
+both normal and abandoned private recovery topologies before the probe.
+The same 9ae57743 input passed all five checks against b599af92, including
+preserved transaction ID after repetition and restart, duplicate row refusal,
+checkpoint loss, terminal revocation and coordinated restore. The six switch
+and exclusion checks also passed. The complete operator path still needs
+separate executable checks.
+
+Red · Operator integration · Actual ledger probe, installed evidence, additive storage check and authenticated ownership transfer are absent. Run `python3 -IB -m unittest discover -s code/upgrades` returned `errors=6`.
+
+Green · 29 upgrade checks passed, including exact private probe frames, rejected physical paths, mismatched components and authenticated transfer of installed ownership. Installed PostgreSQL and peer readback remain part of T014.
+
+Red · T010 · Interruption · Reopen after each intent, applied effect and verified outcome. Detect changed evidence, missing entries, competing plan and premature handback. Run `python3 -IB -m unittest discover -s code/upgrades` returned `failures=7`.
+
+Use an authenticated append-only sequence with an independent before and after measurement. Each action has three durable boundaries.
+
+Green · Corrected a harness attribute collision that hid the planning
+helper without changing assertions. All 36 passed, including 21 reopen
+points, duplicate completion, competing keys, partial deletion and changed
+state. A disagreement keeps the installation fenced. Real interruption
+and startup remain separate installed checks.
+
+Red · Operator boundaries · The new transition must reject wrong generations, unsupported actions, absent proof and traffic before verification. Run `python3 -IB -m unittest discover -s code/upgrades` returned `failures=8`.
+
+Red · Independent checkpoint · The checkpoint step used its previous drain measurement without checking the ledger again. Substituting a new work count should stop migration. Run `python3 -IB -m unittest discover -s code/upgrades` returned `failures=1`.
+
+Green · All 45 passed. The independent checkpoint now reopens the ledger
+and compares the complete fresh inventory with the bound work and prior
+drain before permitting a migration.
+
+Red · T012 · Return · Require the original compatibility range, independently attested current observations, late receiver accounting and approved generation changes. Run `python3 -IB -m unittest discover -s code/upgrades` returned `failures=9`.
+
+Red · T012 counter alignment · Aligned the return fixture with the independent one-job and two-job baselines and reran before implementation. Run `python3 -IB -m unittest discover -s code/upgrades` returned `failures=9`.
+
+Record refusal before any restore or executable change. No automatic retries.
+
+Green · 54 checks passed, including refusal of stale reports, missing
+votes, late effects on a direct return and unresolved work.
+
+Red · `python3 -IB -m unittest discover -s code/upgrades -p test_handback.py`
+reported one failure and four missing operations. The forward path could
+start in the presence of a pending return. Require a separately verified
+outcome, owner and component generation before earlier service startup.
+
+Green · 59 checks passed. A pending return excludes forward startup.
+Returning to the prior binary requires independently verified completion,
+a distinct ownership key and fresh component generation. T014 exercises
+the actual two release artifacts and installed senders.
+
+Red · T014 · Trusted entry · Check exact stream framing, reject wrong inputs before loading executable content, require operator instructions and both verified releases. Run `python3 -IB -m unittest discover -s code/upgrades` returned `failures=6`.
+
+Green · 65 public-input checks passed with bounded frames, verified member selection and the operator procedure. Candidate bytes are generated only from a committed review input.
+
+Red · Installed rehearsal · Excluded a test filename collision with 012. The new public assertions require two separate paired installations, the complete work inventory, exact peer reconciliation and version comparisons. Run `python3 -IB -m unittest discover -s code/upgrades` returned `failures=6`.
+
+Red · Hosted job · The existing workflow omits the new upgrade checks. Run `python3 -IB code/ci/test_upgrades.py` returned `failures=1`.
+
+Green · All 71 upgrade checks and the hosted workflow assertion passed.
+Two independent offline builds at 47e5744 produced the same candidate
+binary `0905b9810067a07bbad252cda99fd2563f787ab58feab1aecae228d7dd8011cf`
+with 129 packages. For development runs alone, reuse compiled inputs after
+checking the cache digest, compiler input archive, driver and independent
+inventory. Rebuild twice for qualification.
+
+Red · Installed follow-up · The revoked pair completed and a diagnostic run exercised compatible and coordinated returns. A separate isolated, queued-work restart failed after clean shutdown. Protect authenticated activation, scope each vote to the complete plan and return, expose only bounded failure categories, measure candidate health and check each mixed component. Run `python3 -IB -m unittest discover -s code/upgrades` returned `failures=6, errors=1`.
+
+Green · 77 public checks + workflow passed. The queued-work smoke test reopened a second time and both installed returns passed with the normal transport. Nine local review roles then inspected code a6aaad0, the Spec Kit and OpenSpec changes and assembly selection.
+
+Red · Local panel · Exercise authorized signer and immutable plan, preflight against actual evidence, first legacy fence, idempotent requests, late-effect reconciliation, accurate retained schema reports, paused startup, current frame and restore approvals, duplicate checks, publisher version and child timeouts. Run `python3 -IB -m unittest discover -s code/upgrades` returned `FAILED`.
+
+Red · Hosted migration guard · The public PostgreSQL gate and its own job guard were absent from hosted validation. Run `python3 -IB code/ci/test_upgrades.py` returned `failures=1`.
+
+Red · PostgreSQL commit · The SQL transaction could cross the original work deadline without a check before commit. Run `python3 -IB -m unittest discover -s code/upgrades -p test_migration.py` returned `failures=1`.
+
+Red · 21 public regression failures at a6aaad0. Disposable PostgreSQL returned three failures in eight cases. A committed job placed on hold lost that flag in totals, an altered nullable journal column was accepted, and the executable lacked read-only stopped-witness inspection.
+
+Red · Installed inventory · A valid 012 manifest includes named contract versions as well as individual content pins. The isolated queued-work preflight refused that valid profile. Check each independently and reject unsupported versions. Run `python3 -IB -m unittest discover -s code/upgrades` returned `failures=1`.
+
+Green · Eight PostgreSQL checks and the workflow guard passed locally,
+including the hosted migration command and removal check. 101 public
+checks passed. Two fresh optimized binaries matched at f0188893.
+A different valid signer of the same artifact was refused and the
+isolated queued-work probe reopened the service twice. Both installed
+pairs had passed at a6aaad0. Recheck them on the revised operator.
+
+Red · Local static review. `python3 -IB -m unittest discover -s code/upgrades -p test_quality_review.py`
+reported 28 failures covering ambiguous exception scopes, packet
+construction, repeated names, byte patterns and assertion precision.
+
+Green · All 107 public upgrade checks pass. Enforce a single call
+per exception assertion, directly compare required sets and use one
+definition for each repeated return marker. The hosted database launch
+requires exactly eight successful cases without skips.
+
+## Local review and resolution
+
+A nine-role pre-PR panel reviewed a6aaad0 across the three repositories.
+The operator uses the earlier package in its original form. Its publisher
+now refuses to mark a new HEAD as 0.12.0. Bind the new signature and digest
+before loading candidate code, verify the authenticated witness with
+the stopped cluster identifier and recheck the actual paused service,
+migration relation and executable. Return can use only a verified schema
+with an additive journal. A deployment already in another recovery
+generation requires a separate supported upgrade path. This pair
+refuses it during planning. A late receipt on the supported pair requires
+coordinated restoration. Require fresh authority during the actual write
+and before switching. A client that cannot authenticate the new component
+generation cannot send commands through either executable.
+
+The reviewer regressions cover an earlier owner attempting to reopen at
+first intent, a competing plan, replay of a lost reply, an independently
+provable completed operation, contradictory records, elapsed approval
+time, missing votes, unsupported schema, stale service frames and both
+senders for every returned job. Verify command timeouts and child cleanup,
+bound diagnostic categories and report the retained journal even when
+the earlier executable runs. Approval of a rehearsal identity conveys
+no permission to install outside the disposable environment.
+
+Red · Independent timing · The sequential rehearsal reached the late tenant’s health assertion only after waiting on the entire earlier transition, with little or no original lifetime left. It failed there and all eight resources were removed. Require separate installations to run their stopped-target checks independently. Keep all live-peer decisions serial and preserve both deadlines. Run `python3 -IB -m unittest discover -s code/upgrades -p test_installed_upgrade.py` returned `failures=1`.
+
+Green · All 108 public upgrade checks and the workflow guard passed. The new scheduling regression requires two separate target identities and waits for both stopped-state verifications before any live peer action. The pinned Rust checks stage passed formatting, locked Clippy with warnings denied and test compilation.
+
+## Installed verification · 16–17 December
+
+Code 8b18a57 verified two groups with two installations and six peers
+per group, including the unrelated control. The first prior run of
+the revoked pair expired before handback after the observation gap.
+Excluded it, confirmed cleanup and reran both revoked installations.
+Each reopened 21 boundaries. They had 82 and 101 whole seconds left
+after transition, respectively. Their four deliveries retained the
+settled, queued, uncertain and held states and one consumed read.
+Revocation persisted across two real process starts, including refusal
+of competing ownership, legacy startup and resume.
+
+The other pair preserved one compatible commitment and reconciled a
+second late commitment after coordinated restoration. The last pre-vote
+observation had 46 whole seconds left. Valid and stale frames exercised
+the same operator transport. Both peers agreed and both sender roles
+were denied a second attempt on every settled item. No clinical ledger,
+billing or control changes were attributed to the upgrade. Checked
+both receipt histories, clean shutdown and removal. Retain the 240-second
+lifetime, 64 decisions and original attempt limits.
+
+The ten ratified cases use the signed 012 package, pinned inventories,
+real migration, standalone PostgreSQL repeat and contradiction checks,
+two installed groups, interruption records and independent observations.
+An incompatible recovery or configuration manifest remains paused.
+Only the supported late-receipt case authorizes coordinated restoration
+in this profile. Repeat the entire cumulative qualification on review
+and merged inputs before advancement.
