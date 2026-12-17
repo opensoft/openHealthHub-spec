@@ -207,3 +207,63 @@ operations tests passed at `8a5d812`. Rechecks of the panel findings
 confirmed the corrections, including cleanup priority on a second error.
 The changed launcher and resulting signed release still require a full
 fresh run.
+
+## First reviewed operations candidate
+
+| Verified object | Value |
+|---|---|
+| Release | 0.14.0 · 9216000 bytes · 63 members plus manifest |
+| Source | `8a5d8126d170598c3b05777f91f15ddea591900d` |
+| Archive SHA-256 | `fb7d211adf80109818cff27928ff5c139791016cda38106287d0f0d55247a06b` |
+| Manifest SHA-256 | `0a192cddc408c585c83a3cd198d62140fc2b17f57e026c5745058fc96c879af1` |
+| Guide SHA-256 | `bde2efc97a26bbf00b673d4c9851416c9de6221d24cf42037f4bdcca63fc692a` |
+| Launcher SHA-256 | `22bffd88b871405cf80fc8839924e4d7d65532041c81fe03db7c5782a895500d` |
+| Public signer fingerprint | `feb4e6937400059d9a8939e5e99ae11713ed5972d0129046fb2eaec4f2fc247d` |
+| Detached approval file SHA-256 | `19df47296dca73d809ccc3b0ab70bfa30a913f2acfae1638002a423f194b5c22` |
+| Independent result SHA-256 | `8e47c5614d099ff814426b85445ec37594961710fb0a16592f06d0e43a34cb42` |
+
+The separately verified launcher used the owner-only files, six pinned
+bare repositories, local image inventory and no developer checkout.
+Two builds matched. The signed inventory includes the independently
+approved [012 base](../012-exchange-package/evidence.md) and
+[013 upgrade](../013-exchange-upgrades/evidence.md) with their original
+post-merge public approvals. The reviewed [observation index](matrix.md)
+has SHA-256 `4a8e8fba8b3f99d4d38700514cdacc6975872393fb071920932596383072ade6`.
+Read the [decision](../../openspec/changes/verify-exchange-operations/decision.md)
+and PR records for the corresponding exact spec and assembly revisions.
+
+### Installed cases and controlled faults
+
+| Undisclosed fault | Verified guide actions | Outcome |
+|---|---|---|
+| Service stopped | 15 | Process absence, storage offline and work unknown. Verified the same installation on restart, paused and fenced. |
+| Authority lost | 14 | Service alive, current vote unavailable. Denied the affected request and verified emergency pause. |
+| Storage unavailable | 13 | Service alive with unavailable storage and unknown work. The attempted operation failed closed. |
+| Lost receipt | 19 | Paused, compared both native histories, verified all 21 upgrade boundaries and failed readiness. Restored, proved the earlier binary alone, settled once in generation 2 and required comparison and separate approval. |
+
+All four passed the private launcher and independent custodian verifier.
+Each used a fresh target and one authorized read. Two separate six-peer
+groups checked the other tenant and a direct control. The late reply
+case ended with two native effects and two receipts. Each other case
+ended with one of each. No duplicate dispatch, fingerprint drift,
+unintended effect, leftover delivery, bill or batch occurred.
+
+OP1 distinguished disabled, idle, working, paused and unavailable state.
+OP2 used an independent five-second clock. It opened the actual cause,
+reported observation loss at ten seconds without inventing counts,
+then required two fresh samples before acting. Controlled regressions
+covered the 30-second eligibility threshold, progress, repeat alerts,
+receiver EOF, private markers, cleanup failures and interrupted writes.
+OP3 verified every guide action including the handback, without
+supplying the cause to the clean operator. OP4 rejected changed
+approval, missing or substituted observations, skipped actions,
+disagreement on native effects and incomplete disposal.
+All scoped runtimes were independently verified absent. The
+[operator contract](contracts/operations.md) still limits evidence
+retention and grants no site, billing or deployment authority.
+
+### Cumulative local verification
+
+1067 distinct checks passed without skips. Counted once each were the 975 inherited checks through 013, nine new trace tests, 75 operations tests, one workflow guard, two guide checks, one reproducibility comparison and four installed operator cases. All 37 trace mutations passed. All 204 requirement and success references, 17 tasks and four stories checked. Spec Kit core and explicit selection passed. Strict OpenSpec passed this change and all eleven changes. The 64 ratified 010–014 scenarios were unchanged. Local expert review covered the nine standard specialist roles and the coordinated corrections.
+
+The public CI and private component access checks are pending on the first published revisions. The signed candidate and all rehearsal inputs stay private.
