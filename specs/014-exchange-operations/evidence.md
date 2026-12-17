@@ -343,3 +343,23 @@ retention and grants no site, billing or deployment authority.
 1075 distinct checks passed without skips. Counted once each were the 975 inherited checks through 013, nine new trace tests, 83 operations tests, one workflow guard, two guide checks, one reproducibility comparison and four installed operator cases. All 37 trace mutations passed. All 204 requirement and success references, 17 tasks and four stories checked. Spec Kit core and explicit selection passed. Strict OpenSpec passed this change and all eleven changes. The 64 ratified 010–014 scenarios were unchanged. Local expert review covered the nine standard specialist roles and the coordinated corrections.
 
 The latest 0.14.0 table supersedes previous qualification candidates. Only this reviewed archive, guide, launcher and independent approval are eligible for the conditional 014 decision. Earlier results and temporary signatures cannot authorize a different build.
+
+## T016 hosted verification and T017 disposition
+
+### Follow-up on the first three revisions
+
+Sourcery subsequently posted the following public-only plan notices. They supersede the earlier observations of empty suites. No substantive review was supplied.
+
+- Specification `703fb656a8dc5d24318acbbcfe71c74c92c11f12` · [Sourcery](https://github.com/opensoft/openHealthHub-spec/runs/154666370567) skipped this private revision with zero annotations.
+- Code `8a5d8126d170598c3b05777f91f15ddea591900d` · [Sourcery](https://github.com/opensoft/openHealthHub-code/runs/154666657534) skipped this private revision with zero annotations.
+- Assembly `d549660be151d23e0d995f45aba4dd2088e6ec6e` · [Sourcery](https://github.com/opensoft/openHealthHub/runs/154666752131) skipped this private revision with zero annotations.
+
+### Corrected revisions
+
+- Specification `78c3d55a43d9579ad7b321724281640f56dab060` · [Required validation](https://github.com/opensoft/openHealthHub-spec/actions/runs/50167000912) passed. [SonarCloud](https://github.com/opensoft/openHealthHub-spec/runs/154704909388) passed with zero new issues. Sourcery suite 135589143830 emitted no run, finding or review. Its suite retry returned HTTP 404. Branch rules required no Sourcery check. No review or skip is credited.
+- Code `3232efc38559f6f63b06a54c36aa118a6d11ffc2` · [Required validation](https://github.com/opensoft/openHealthHub-code/actions/runs/50167032074) passed. [SonarCloud analysis](https://github.com/opensoft/openHealthHub-code/runs/154705283462) cancelled with zero annotations after both initial findings were fixed and rechecked. Both check and suite retries returned HTTP 404. Diagnostics required authentication. The visible issue query returned zero. The private quality gate remains unverified. Sourcery suite 135589245957 emitted no run, finding or review. Its suite retry returned HTTP 404. Branch rules required no Sourcery check. No review or skip is credited.
+- Assembly `ddc37c65b3c253aa2c44d9385079ff5897cf5b7b` · [Required validation](https://github.com/opensoft/openHealthHub/actions/runs/50167067902) passed. [SonarCloud](https://github.com/opensoft/openHealthHub/runs/154705539250) passed with zero new issues. Sourcery suite 135589344001 emitted no run, finding or review. Its suite retry returned HTTP 404. Branch rules required no Sourcery check. No review or skip is credited.
+
+All eight code jobs passed, including the 83 public operations tests. The hosted offline assessment ran 126 checks and skipped one installed class. The local assessment ran all 132 checks with no skips and found zero eligible clinical targets. Installed peers, browser exercises and the signed operator rehearsal ran locally. Hosted validation included strict specification checks and verification of both private components through the read-only GitHub App. Both gitlinks and recomputed tree digests matched. Actions also reported inherited Node 20 deprecation warnings.
+
+The local panels rechecked the corrections to clock behavior, private staging, cleanup incidents, late receiver teardown and the prerequisite handoff. The 1,075 local checks above passed on the corrected implementation without skips. There were no unresolved threads on the three PRs. The [conditional decision](../../openspec/changes/verify-exchange-operations/decision.md) applies only to the latest candidate recorded above. Record subsequent evidence and pin checks in the PRs, including the final merged trees and independent verification of the same signed bytes. The separate site readiness decision remains open.

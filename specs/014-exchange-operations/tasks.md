@@ -48,8 +48,8 @@ behavior and correction, including the tooling. Verify each new input before use
 
 - [x] T014 Require public tests in code/.github/workflows and independently qualify the exact guide and candidate through code/operations for all thirteen scenarios [FR-001, FR-004, FR-007, FR-008, FR-009, SC-001, SC-002, SC-003, SC-004, SC-005]
 - [x] T015 Repeat cumulative, strict, trace, local reviews and test-first corrections in spec/specs/014-exchange-operations/evidence.md [FR-009, FR-010, SC-005]
-- [ ] T016 Verify private PR heads, hosted evidence and read-only access for contracts/spec-pin.yaml and contracts/code-pin.yaml [FR-009, FR-010, SC-005]
-- [ ] T017 Record the standing decision against actual reviewed heads in spec/openspec/changes/verify-exchange-operations/decision.md [FR-009, FR-010, SC-005]
+- [x] T016 Verify private PR heads, hosted evidence and read-only access for contracts/spec-pin.yaml and contracts/code-pin.yaml [FR-009, FR-010, SC-005]
+- [x] T017 Record the standing decision against actual reviewed heads in spec/openspec/changes/verify-exchange-operations/decision.md [FR-009, FR-010, SC-005]
 
 ## Dependencies and opportunities to parallelize
 
