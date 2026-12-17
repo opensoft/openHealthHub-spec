@@ -197,3 +197,13 @@ fingerprints. Recheck all four on the corrected release. The earlier
 workflow guard failure was corrected by adding the unconditional
 operations job. The binder now checks reviewed matrix bytes and all
 nonempty evidence records.
+
+Red · A host staging deletion failure could mask the independent cleanup outcome, even after a child had already signalled cleanup. No successful receipt may escape either path. Run `python3 -IB -m unittest discover -s code/operations -p test_staging.py` returned `FAILED (errors=2)`.
+
+Green · The corrected `b45b4af` exercise verified all four installed
+faults and detached results on two six-peer groups. A later change to
+report staging cleanup failures passed both new regressions. All 75
+operations tests passed at `8a5d812`. Rechecks of the panel findings
+confirmed the corrections, including cleanup priority on a second error.
+The changed launcher and resulting signed release still require a full
+fresh run.
