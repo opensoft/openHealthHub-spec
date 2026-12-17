@@ -2,7 +2,27 @@
 
 [Assembly](https://github.com/opensoft/openHealthHub) · [Offline checker](https://github.com/opensoft/openHealthHub-code)
 
-Phase 1 defines an exchange contract for synthetic comparisons. The owner ratified the baseline on 2026-12-13. Runtime requirements remain open for a separate implementation proposal. No site change was approved.
+Phase 1 defines an exchange contract for synthetic comparisons. The owner ratified the baseline on 2026-12-13. Phase 2 records its own decisions in each approved change. No site change was approved.
+
+## Phase 2 · 0.14.0
+
+Use the [operations procedure](specs/014-exchange-operations/quickstart.md)
+with the [decision](openspec/changes/verify-exchange-operations/decision.md),
+[requirement matrix](specs/014-exchange-operations/matrix.md) and
+[observed results](specs/014-exchange-operations/evidence.md).
+Consult the pinned code component’s `operations/operator.md` through the
+assembly. Check the approved release, launcher and six bare repositories
+before running the clean-directory command.
+
+`python3 -IB intake.py "$PEERS" < approval.json`
+
+The offline checker verifies synthetic contract examples. Installed
+qualification exercises transient services, real framework sessions
+and native outcomes within isolated synthetic installations. Hosted
+checks have separate coverage. Nothing here grants site acceptance,
+deployment or permission to change QA. OpenEMR 8.6.0 remains ineligible.
+
+## Phase 1
 
 - [Why this change exists](openspec/changes/define-exchange-baseline/proposal.md)
 - [Architecture and recovery](openspec/changes/define-exchange-baseline/design.md)

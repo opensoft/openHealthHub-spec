@@ -12,10 +12,10 @@
 
 ## 3. Test-first qualification
 
-- [ ] 3.1 After all gates pass, reproduce the cumulative baseline through 013. Reconcile reported groups, skipped cases and independent inventories.
+- [x] 3.1 After all gates pass, reproduce the cumulative baseline through 013. Reconcile reported groups, skipped cases and independent inventories.
 - [ ] 3.2 For each new behavior and finding, record a failing executable assertion and its intended failure before implementing the change. Keep the passing run of the same assertion in Spec Kit evidence.
-- [ ] 3.3 OP1 · Compare liveness, readiness and route state with independent observations, including unavailable storage and two missed samples.
-- [ ] 3.4 OP2 · Check alert openings, deduplication, the 30-second stall boundary, verified clearing and marker-free outputs.
+- [x] 3.3 OP1 · Compare liveness, readiness and route state with independent observations, including unavailable storage and two missed samples.
+- [x] 3.4 OP2 · Check alert openings, deduplication, the 30-second stall boundary, verified clearing and marker-free outputs.
 - [ ] 3.5 OP3 · Verify the final candidate and guide hashes before rehearsal. Follow the bundled guide from clean installation through an undisclosed fault, reversal and disposal. Record every undocumented dependency or unsafe step.
 - [ ] 3.6 OP4 · Bind the complete evidence matrix to the final candidate and guide. Prove changed or missing evidence prevents an unsupported readiness claim.
 

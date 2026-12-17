@@ -1,4 +1,4 @@
-"""Check 002 through 013 traceability. This does not grant admission."""
+"""Check 002 through 014 traceability. This does not grant admission."""
 from base64 import b64encode
 from hashlib import sha512
 import json
@@ -63,6 +63,29 @@ def check_trace(feature, contract, requirements, criteria, stories):
     print(f"{feature.name} {len(coverage)} covered FR/SC, {len(rows)} mapped tasks, {stories} stories")
 
 
+def check_matrix():
+    features = sorted((ROOT/"specs").glob("[0-9][0-9][0-9]-*"))
+    require([p.name[:3] for p in features] == [f"{n:03}" for n in range(1, 15)],
+            "missing feature inventory")
+    matrix = (features[-1]/"matrix.md").read_text(encoding="utf-8")
+    rows = [line.split(" | ") for line in matrix.splitlines() if re.match(r"^\| \d", line)]
+    expected = []
+    for folder in features:
+        spec = (folder/"spec.md").read_text(encoding="utf-8")
+        names = re.findall(r"^- \*\*((?:FR|SC)-\d{3})\*\*", spec, re.M)
+        require((folder/"evidence.md").is_file(), "missing observed results")
+        expected.extend((folder.name, key) for key in names)
+    require(len(rows) == len(expected) == 204, "missing evidence row")
+    for cells, (slug, key) in zip(rows, expected, strict=True):
+        require(len(cells) == 4, "invalid observation")
+        identity, scope, observation, link = cells
+        require(identity == f"| {slug[:3]}.{key}", "wrong requirement")
+        require(scope in ("local", "installed", "controlled"), "unobserved scope")
+        require(len(observation.strip()) >= 10, "missing observation")
+        require(link == f"[{slug[4:]}](../{slug}/evidence.md) |", "foreign evidence")
+    print("204 distinct evidence references, including retrospective 001")
+
+
 if __name__ == "__main__":
     check_cli()
     check_trace(FEATURE, "authority", 7, 4, 3)
@@ -77,3 +100,5 @@ if __name__ == "__main__":
     check_trace(ROOT / "specs/011-exchange-recovery", "recovery", 10, 5, 4)
     check_trace(ROOT / "specs/012-exchange-package", "package", 10, 5, 4)
     check_trace(ROOT / "specs/013-exchange-upgrades", "upgrade", 10, 5, 4)
+    check_trace(ROOT / "specs/014-exchange-operations", "operations", 10, 5, 4)
+    check_matrix()

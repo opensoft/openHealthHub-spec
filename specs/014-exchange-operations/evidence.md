@@ -96,3 +96,71 @@ storage, service, missing observation, receipt, cleanup or stall. No
 scope ID, raw message, user label, private marker or key may appear.
 The controller alone knows the injected cause. No behavior test ran before
 these gates. Later additions require their own input verification.
+
+## T005 · inherited baseline
+
+After entry reproduced all **975** distinct predecessor checks without skips
+on code `e526e12e2949a02cc97461040b4187735edd4bfb`. Repeated the recorded
+[013 suites and counting rules](../013-exchange-upgrades/evidence.md).
+All 731 inherited, trace and timing cases passed, including four observed
+peer groups, 16 HTTP cases, 11 installed screen cases and all 132 assessment
+checks. OpenEMR remains ineligible with zero targets. The 100 distribution
+checks plus seven workflow and installed checks brought the total to 838.
+The workflow guard, 124 upgrade tests, nine isolated database cases, one
+reproducibility check and two installed groups added 137. The approved
+012 and 013 payloads, inventories and binaries were reproduced. A fresh
+signer did not replace an earlier approval. The four upgraded targets
+reopened 21 boundaries each and verified revocation and both returns.
+All disposable installations were removed. No 014 behavior was included.
+
+Red · OP1 required a receiver that separates live, ready, route and age, ignores early and replayed samples, treats missing work as unknown and leaves emergency pause independent. Run `python3 -IB -m unittest discover -s code/operations -p test_observation.py` returned `FAILED (failures=9)`.
+
+Green · All nine OP1 observation regressions passed after adding a private authenticated report, independent elapsed time, explicit unknown fields and the separate authorized pause path. Live dependency and pause checks remain mandatory under OP3.
+
+Red · OP2 expected receiver-owned alerts, bounded label and counter handling, 30-second eligibility and two verified healthy samples. Run `python3 -IB -m unittest discover -s code/operations -p test_alerts.py` returned `FAILED (failures=11)`.
+
+Red · After verified progress, two healthy samples must clear the old stall even if new work is queued. Missing samples cannot clear the original stall. Run `python3 -IB -m unittest discover -s code/operations -p test_alerts.py` returned `FAILED (failures=1)`.
+
+Green · All 22 observation and incident cases passed, including a continuing queue after verified progress. Missing, early and replayed reports cannot produce verified recovery. The independent installed receiver remains to be exercised.
+
+Red · OP3 requires a complete verified guide, independent diagnosis, source-free launch and authenticated deterministic inventory including both earlier releases. The procedure and intake modules were absent. Run `python3 -IB -m unittest discover -s code/operations` returned `FAILED (failures=11)`.
+
+Red · The broker, current dependency probes, independent timed receiver, unverified input refusal and native count checks were absent before the first operator run. Run `python3 -IB -m unittest discover -s code/operations -p test_operator_runtime.py` returned `FAILED (failures=6)`.
+
+Red · The first clean rehearsal stopped before dispatch. A newly admitted task has one native outbox item until the receiver confirms its commitment. The assertion must permit exactly one here and zero after delivery. Run `python3 -IB -m unittest discover -s code/operations -p test_operator_runtime.py` returned `FAILED (errors=1)`.
+
+Green · All 40 public cases passed. The second clean, source-free rehearsal
+on code `914790d36a18e161b5f04ee0bd4e9a7bf7565b02` verified two builds
+of SHA-256 `88a04490ecfbd558e20d6420951b0003c50b4de13590b8c3fbde927b9032481b`
+with the approved predecessor signatures and guide
+`bde2efc97a26bbf00b673d4c9851416c9de6221d24cf42037f4bdcca63fc692a`. Two separate groups each installed
+six synthetic peers and two fresh targets with disjoint keys and ledgers.
+The isolated operator diagnosed service, authority, storage and receipt
+in that order. A separate receiver sampled twice, then missed two
+five-second intervals and reported unknown state. Pause still worked.
+The late receipt case verified both native effects and two receipts after
+21 upgrade boundaries, failed health, restore, earlier binary and
+new approval. The other three cases each observed one native effect and
+one receipt. No billing, batches, outbound backlog, foreign effects or
+surviving runtimes. This proves the first operator implementation.
+Repeat on the final candidate with the detached report.
+
+Red · OP4 requires independent digest, procedure, effect, observation, approval and cross-run evidence checks. No detached verifier existed. Run `python3 -IB -m unittest discover -s code/operations -p test_evidence14.py` returned `FAILED (failures=8)`.
+
+Red · OP4 mutation tests require 014 task and story references, the fifth criterion, and complete evidence mappings including 001. The six mutations previously escaped the trace check. Run `python3 -IB spec/ci/test_trace.py` returned `FAILED (failures=6)`.
+
+Red · The documented packaging command needs to create its own private version directory, prevent replacement and check independent approval bytes. The original entry required an undeclared directory. Run `python3 -IB -m unittest discover -s code/operations -p test_bundle.py` returned `FAILED (failures=1, errors=1)`.
+
+Red · With the test root corrected to the assembly, none of the three README files identified this candidate and operator procedure. Both the shared launch and local build and verification commands were missing. Run `python3 -IB scripts/test-operations-guide.py` returned `FAILED (failures=4)`.
+
+Green · All 50 operations cases, 34 trace mutations and two assembly
+guide checks now pass. [The evidence index](matrix.md) covers 204
+requirements and criteria with a source-specific record per feature.
+The detached verifier independently checks the custodian approval
+digest, exact signed archive and guide, run, all commands, fault
+observations, generations, native effects and confirmed disposal. A
+different version, replayed case or missing observation fails closed.
+Release and run evidence remains separate from the hosted review and
+site decisions.
+
+Red · The required public operations job was missing from the code workflow. The guard requires preflight, fixed checkout, read-only permissions and unconditional steps. Run `python3 -IB code/ci/test_operations.py` returned `FAILED (failures=1)`.

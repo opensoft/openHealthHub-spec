@@ -25,6 +25,30 @@ class Trace(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 runpy.run_path(str(TRACE), run_name="__main__")
 
+    def test_operations_unmapped(self):
+        self.check("[FR-001, FR-002, FR-003, SC-001]", "",
+                   TRACE.parents[1] / "specs/014-exchange-operations/tasks.md")
+
+    def test_operations_story(self):
+        self.check("T010 [US3]", "T010 [US6]",
+                   TRACE.parents[1] / "specs/014-exchange-operations/tasks.md")
+
+    def test_operations_missing_criterion(self):
+        self.check("**SC-005**", "**SC-009**",
+                   TRACE.parents[1] / "specs/014-exchange-operations/spec.md")
+
+    def test_operations_inventory_omission(self):
+        self.check("| 001.FR-001 |", "| 999.FR-001 |",
+                   TRACE.parents[1] / "specs/014-exchange-operations/matrix.md")
+
+    def test_operations_wrong_evidence(self):
+        self.check("../003-durable-delivery/evidence.md", "../004-exchange-api/evidence.md",
+                   TRACE.parents[1] / "specs/014-exchange-operations/matrix.md")
+
+    def test_operations_unobserved(self):
+        self.check("| installed |", "| skipped |",
+                   TRACE.parents[1] / "specs/014-exchange-operations/matrix.md")
+
     def test_upgrade_unmapped(self):
         self.check("[FR-006, FR-007, SC-003]", "",
                    TRACE.parents[1] / "specs/013-exchange-upgrades/tasks.md")
