@@ -1,4 +1,4 @@
-"""Check 002 through 012 traceability. This does not grant admission."""
+"""Check 002 through 013 traceability. This does not grant admission."""
 from base64 import b64encode
 from hashlib import sha512
 import json
@@ -76,3 +76,4 @@ if __name__ == "__main__":
     check_trace(ROOT / "specs/010-installed-peer-exchange", "installed", 10, 5, 4)
     check_trace(ROOT / "specs/011-exchange-recovery", "recovery", 10, 5, 4)
     check_trace(ROOT / "specs/012-exchange-package", "package", 10, 5, 4)
+    check_trace(ROOT / "specs/013-exchange-upgrades", "upgrade", 10, 5, 4)
