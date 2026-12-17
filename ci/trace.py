@@ -1,6 +1,6 @@
 """Check 002 through 014 traceability. This does not grant admission."""
 from base64 import b64encode
-from hashlib import sha512
+from hashlib import sha256, sha512
 import json
 from pathlib import Path
 import re
@@ -68,12 +68,14 @@ def check_matrix():
     require([p.name[:3] for p in features] == [f"{n:03}" for n in range(1, 15)],
             "missing feature inventory")
     matrix = (features[-1]/"matrix.md").read_text(encoding="utf-8")
+    expected_hash = "4a8e8fba8b3f99d4d38700514cdacc6975872393fb071920932596383072ade6"
+    require(sha256(matrix.encode()).hexdigest() == expected_hash, "review changed observations")
     rows = [line.split(" | ") for line in matrix.splitlines() if re.match(r"^\| \d", line)]
     expected = []
     for folder in features:
         spec = (folder/"spec.md").read_text(encoding="utf-8")
         names = re.findall(r"^- \*\*((?:FR|SC)-\d{3})\*\*", spec, re.M)
-        require((folder/"evidence.md").is_file(), "missing observed results")
+        require((folder/"evidence.md").read_text(encoding="utf-8").strip(), "missing observed results")
         expected.extend((folder.name, key) for key in names)
     require(len(rows) == len(expected) == 204, "missing evidence row")
     for cells, (slug, key) in zip(rows, expected, strict=True):

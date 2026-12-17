@@ -164,3 +164,36 @@ Release and run evidence remains separate from the hosted review and
 site decisions.
 
 Red · The required public operations job was missing from the code workflow. The guard requires preflight, fixed checkout, read-only permissions and unconditional steps. Run `python3 -IB code/ci/test_operations.py` returned `FAILED (failures=1)`.
+
+Red · Local review found that the operator received the old symptom after two missed observations, and a closed writer stopped the independent clock. Require two fresh samples after loss and a specific alert after EOF. Run `python3 -IB -m unittest discover -s code/operations -p test_live_clock.py` returned `FAILED (errors=2)`.
+
+Red · Independent verification read entire files and could accept linked or shared inputs. Require bounded owner-only regular-file reads for all artifacts, even on a FIFO. Run `python3 -IB -m unittest discover -s code/operations -p test_custody.py` returned `FAILED (failures=3)`.
+
+Red · A broken station client could bypass verified teardown. Capturing native fingerprints after a fault could hide a same-count rewrite. Require scoped watchdog cleanup and verify pre-fault evidence on all four paths. Run `python3 -IB -m unittest discover -s code/operations -p test_controller.py` returned `FAILED (failures=5)`.
+
+Red · Local review demonstrated that a fresh-looking view could direct restart with impossible work counts or recovery on an unpublished route. Stop on contradictory symptoms before any post-watch action. Run `python3 -IB -m unittest discover -s code/operations -p test_runbook.py` returned `FAILED (failures=2)`.
+
+Red · Review exposed cached route and work counts without live storage, an operator path unable to pause after receiver failure, noncanonical approval acceptance and no distinct cleanup warning. Test these fail-closed boundaries before corrections. Run `python3 -IB -m unittest discover -s code/operations -p test_safety.py` returned `FAILED (failures=4, errors=1)` before the invalid approval unexpectedly produced an empty object.
+
+Red · The trace guard still allowed a different but syntactically valid scope, a rewritten observation and an empty 001 record. Bind reviewed rows and verify the retrospective record. Run `python3 -IB spec/ci/test_trace.py` returned `FAILED (failures=3)`.
+
+Red · A stalled client could block the private upload. A failure writing the second distribution file occupied the final directory. Verify the full pipe, partial writes and a fresh retry without overwriting a completed release. Run `python3 -IB -m unittest discover -s code/operations -p test_boundaries.py` returned `FAILED (failures=1, errors=2)`.
+
+Red · Before cleanup and maintainability changes, `python3 -IB -m unittest discover -s code/operations -p test_review.py` failed 14 assertions across five tests for ambiguous exception assertions, parameter count, repeated release names, literal objects, subset checks and unexpected profile order.
+
+Red · Rechecking the panel fixes showed that emergency or shutdown errors could obscure a cleanup incident. Keep the bounded cleanup indication even after a second failure. Run `python3 -IB -m unittest discover -s code/operations -p test_safety.py` returned `FAILED (failures=1, errors=1)`.
+
+Green · All 73 public operations cases, 37 trace tests, the
+mandatory CI guard and both README checks passed after panel corrections.
+The nine specialists covered architecture, cost, security, testing,
+static analysis, API and guide contracts, integrity, reliability and
+maintainability. Review found a stale pre-gap reading offered as fresh in
+the original exercise. Discard that qualification and the `ae8be7a`
+draft which stopped at detached verification. Neither can support a
+release claim. Require two new verified observations after the gap,
+unknown service state without a usable dependency, fail-closed diagnosis,
+a separate pause on observation loss and independent native before/after
+fingerprints. Recheck all four on the corrected release. The earlier
+workflow guard failure was corrected by adding the unconditional
+operations job. The binder now checks reviewed matrix bytes and all
+nonempty evidence records.

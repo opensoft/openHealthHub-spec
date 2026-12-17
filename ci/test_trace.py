@@ -49,6 +49,18 @@ class Trace(unittest.TestCase):
         self.check("| installed |", "| skipped |",
                    TRACE.parents[1] / "specs/014-exchange-operations/matrix.md")
 
+    def test_operations_foreign_scope(self):
+        self.check("014.FR-008 | installed", "014.FR-008 | local",
+                   TRACE.parents[1] / "specs/014-exchange-operations/matrix.md")
+
+    def test_operations_substituted_claim(self):
+        self.check("cold operation and four hidden faults", "no evidence collected",
+                   TRACE.parents[1] / "specs/014-exchange-operations/matrix.md")
+
+    def test_operations_empty_retrospective(self):
+        source = TRACE.parents[1] / "specs/001-exchange-foundation/evidence.md"
+        self.check(source.read_text(), "", source)
+
     def test_upgrade_unmapped(self):
         self.check("[FR-006, FR-007, SC-003]", "",
                    TRACE.parents[1] / "specs/013-exchange-upgrades/tasks.md")
