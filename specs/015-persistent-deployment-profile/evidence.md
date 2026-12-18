@@ -307,3 +307,26 @@ At `d57a3d2` seven new assertions failed in 55 cases before changing the observe
 ### Owner coordination
 
 Brett designated `engineer001` as the independent attendance witness and local coordinator, with separate role controls. This records the assignment only. Verify the actual handoff, readiness and control separation with that coordinator outside the subject. No local endpoint, enrollment, grant, attendance or schedule follows from a name. A fixture-only connectivity check exchanged 22 non-authorizing readiness proofs and closed all 22 channels without opening any window. Require the real roster and independent observation before proceeding. No external contact was made.
+
+### Final local preflight for T010 · 18 December 2026
+
+| Frozen input to the observed rehearsal | Revision |
+|---|---|
+| Assembly | `2b5c552c544a224f56ffbf4af8c5bc80f1a952c9` |
+| Specification before this result | `7b4a0b2c34db78f1d00572e26d5df21c6324fb81` |
+| Code | `d19ef93da10080f4b9302b8b8ba2187732dcfe4e` |
+
+**Separate checks.** All 55 day-control tests, 42 runner tests, 120 isolated tests and seven installed drills passed. The latter covered the standard comparison, lost and recovered replies, revocation, explicit retry, cold restore and failover. Two offline builds reproduced the same locked writer. Recovery reached independently verified pause in 2,236 ms for cold restore and 26,449 ms for simulated host loss. A separate stop-only process confirmed target removal in 494 ms on control loss and 622 ms from heartbeat expiry. There were no surviving scoped containers before the measured preflight.
+
+**Measured exercise.** A new invocation of the installed `check_day` entry point used one supervisor, seven separate private preflight responders and two sequential sets. Diagnostics observed clock deltas and the redacted cohort returns without supplying any time or authorization. The raw observer measured **600,000 ms** for **120/120** samples. Maximum sample lateness was 72 ms. Maximum absolute UTC difference was 117 ms. There were no missed intervals. The independent stop process verified both populations and their absence. Controller and signing processes exited. Scoped container inventory was empty.
+
+| Interval | Whole set including removal | Admission to native confirmation | Sum of memory peaks | Peak pending | Peak accepted commits in a second | Highest decisions per sender | Capacity refusals |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 73,844 ms | 1,228 ms | 4,203,212,800 bytes | 1 | 1 | 6 of 64 | 0 |
+| 2 | 71,170 ms | 1,048 ms | 4,204,867,584 bytes | 1 | 1 | 6 of 64 | 0 |
+
+Each set verified one mediated commitment, its native receipt, a separately authorized fresh read and one disjoint comparison. Both closed with signed pause and fence evidence and zero outstanding work. The peak memory column adds independent high-water marks. The small offered load gives no site capacity guarantee.
+
+**Disposition.** Rehearsal credit is zero. T010 and OpenSpec 4.3 remain open. Require a verified coordinator handoff, separate presence control, distinct independently controlled synthetic operators, live role decisions and separate checks of external observation and escalation. Recompute the installation scope on the exact inputs before starting. Require three fresh eight-hour grants, one independently witnessed human window, observed turnover, 17,280 timely samples and all 288 complete sets in a single 86,400-second run. Preserve original copy and export deadlines. T015 independent assessment, full inherited validation, publication, hosted checks, admission and site acceptance remain separate. No QA, live, merge or deployment authority was exercised.
+
+Focused and all 12 strict OpenSpec validations passed, as did the 46 trace checks. Coverage retained 31 scenarios, 17 FR/SC identifiers, 17 mapped tasks, five stories and 204 distinct evidence references. All ten assembly core digests, prerequisites, naming, manifest and existing release pins verified. Assembly pins remain unchanged pending qualification. The two proposed dates are availability requests only. No start or booking was made.
