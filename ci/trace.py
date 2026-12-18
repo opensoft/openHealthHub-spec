@@ -67,7 +67,11 @@ def check_trace(feature, contract, requirements, criteria, stories):
 def check_persistent():
     source = ROOT / "openspec/changes/add-persistent-deployment-profile/specs"
     delta = (source / "persistent-deployment-profile/spec.md").read_text(encoding="utf-8")
-    approved = "5c0efc3b15eeb4d5adcdeda2806d3d00968212160b711a51033095e6b339af63"
+    companion = source.parent.parent / "amend-015-synthetic-qualification/specs"
+    overlay = (companion / "persistent-deployment-profile/spec.md").read_text(encoding="utf-8")
+    ratified = "8a5cd46fe21c6aa98a62159b892734a6ac72c3ac243f31b8fd1a5f416224bab7"
+    require(sha256(overlay.encode()).hexdigest() == ratified, "changed 015 amendment")
+    approved = "ed7bcdc6b2ef88d06e6c992e0bc94977c394100554434d03088c003f8be87be3"
     require(sha256(delta.encode()).hexdigest() == approved, "changed 015 source")
 
     expected = []
@@ -78,11 +82,11 @@ def check_persistent():
 
     matrix = (PERSISTENT / "matrix.md").read_text(encoding="utf-8")
     rows = re.findall(r"^\| (PD\d+\.\d+) \| ([^|]+) \| ", matrix, re.M)
-    require(len(rows) == 31 and rows == expected, "015 scenario inventory")
+    require(len(rows) == 37 and rows == expected, "015 scenario inventory")
     # Changes to assignments or status need explicit review alongside new evidence.
-    planned = "5c31fc0680fa85dde55c9fdc12d497c1d14d6fc63004b13e79492e1f6882bef3"
+    planned = "7718d78cef477a4b38d1cb10f306e0b1ae146a1f6145f62de2facf236a743cd9"
     require(sha256(matrix.encode()).hexdigest() == planned, "changed 015 mapping")
-    print("31 mapped scenarios, no qualification inferred")
+    print("37 mapped scenarios, no qualification inferred")
 
 
 def check_matrix():
