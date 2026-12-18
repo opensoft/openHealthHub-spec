@@ -191,3 +191,61 @@ The current Spec Kit tasks and [31-row scenario map](matrix.md) distinguish comp
 | PD9 | Exact local per-group checks, scoped evidence reducer and targeted local reviewers | Final rerun including all 1,075 inherited checks, final local panel and a separately executed qualified security assessment. No external provider disposition or substitute assessment is credited |
 
 The first full inherited run is pre-change entry evidence only. The final T015 rerun depends on the completed stories. The approved 015 exception under Q8 is conditional on completed local qualification. T016 has no private 015 publication or hosted result here. Keep assembly gitlinks and pins on the verified merged 014 components until that condition holds. Q10 cannot turn a cancelled optional check into a pass. T017 has no admission. There is no site decision, installation approval, route activation, merge, archive, QA change or deployment.
+
+## T012 and T010 preparation entry, 2026-12-18
+
+Brett continued 015 only under the standing decisions. The approved launcher verified the Linux placement. The saved 002 inventory, original indexes, stashes and ignored selection matched before selection. Remote mains and inherited pins matched the recorded baseline. Selected assembly 2b5c552, specification e6c4cb0 and code 150cd8c. Ratification, read-only analysis, 16 checklist items, explicit selection and prerequisites, strict focused and all-item OpenSpec validation, immutable images, six upstream inputs and the approved prior release inputs were rechecked before testing.
+
+The independent target inventory, private socket, PG15 restart and cold copy canary, executable and socket ownership probe, peer packages (58 chart, 195 practice), normal teardown and abandoned watchdog removal passed. The canary copied 40,308,736 bytes with 389,144,576 bytes spare. The locked offline build and license check reproduced writer SHA-256 0fbf0c3830b8c9a99aec2e11c8999a28363391e6301153243feadec6c2cfef42 from input 45bec35d912f0916238423fe22edc06dec29c8e924cff8f54472127623318aa5. Use only synthetic private containers on this kernel. Keep disruptions separate from any interval credited to a real day. No operator attendance, grant, hosted result or site permission inferred.
+
+### Test-first corrections and specialist review
+
+The following are local checkpoints. Every unsuccessful test or preflight below blocked the corresponding result.
+
+| First failing input | Observation | Correction |
+|---|---|---|
+| Code `ade90af`, `c5c2a86` and `34ddd98` | Five isolated failures, then missing installed coverage, unverified handback and missing measurement guards. The old monitor accepted the name of a responder. | `29333c9`, `cce7941` and `c9555d8` introduced signed acknowledgements, bounded transfer and the whole-target interruption drill. The first 30,557 ms observation lacked fresh status checks. No credit. |
+| `4137473` | Interrupted copy, unrelated competitor exit and later revocation failed in the isolated tests. Host checks also exposed missing storage verification, improper stop dependencies, replay and absent handover controls. | `b0cd6aa` added private staging, independent PG and exclusion checks, responder separation and a one-use handback. The initial 26,491 ms observation predated signed status and resume confirmation. No credit. |
+| `f501fe9` and the earlier pending rehearsal assertions | Six runner failures for timing, omission, resource pressure, removal and authorization. | `665e06b` and `5d89ab6` connected the disposable workload. The first installed measurement then stopped because the already-removed approval process was still in the launch inventory. No row was credited. |
+| `4e84f8d` | Seven runner failures included the retired process, delayed collection and halt, early stop scope, status and return proof and expiry. An invalid version directory raised an unexpected exception. The old writer failed the new signed-status test. | `48db286` restricts the meter to the six live site processes and writer while preserving approval cleanup. It checks the complete control files, polls for lost authority during installation, signals halt before joining, verifies the signed status and requires the writer's receipt for the exact resume within the independent decision deadline. |
+
+The approved local panel covered architecture, performance, defensive controls, QA, static analysis, integration, persistence, reliability and maintainability. The coordinator checked the revised assertions and installed cases. This was incremental review. Final branch review and the independently executed security assessment under T015 remain separate. There was no remote review request.
+
+### Candidate and preliminary observation
+
+The corrected candidate is code `48db286183da18dcdd9f931e1f33f78db3836bf7`. The locked source archive SHA-256 is `b2eb42b2c46c23bf62803762aee73b1324628bfc08e4d0ed5e01a3c4e9398bab`. The new offline binary SHA-256 is `afd77cfaaa1c380ff951cf83e9dba1d6320f00bad159d28a20eec727f2797a95`. The status signature binds a new challenge, the previous request digest, observed time, generation, pause, fence and checkpoint. It cannot grant a command. The old profile and prior distribution releases are unchanged.
+
+All 17 focused checks and 42 runner checks passed. In the preliminary installed rerun the simulated loss reached verified pause in 31,643 ms. A separate measurement preflight took 66,631 ms including setup and removal. It verified one commitment, receipt, fresh review and separate control, with zero outstanding items and 4,212,310,016 bytes summed container peaks. These runs contribute zero day samples.
+
+### T012 complete locally · PD6 and PD7 · 18 December 2026
+
+On code `48db286183da18dcdd9f931e1f33f78db3836bf7` the first combined run stopped at cleanup for the parallel writer group. The suite failed even though all seven installed drills reported success (1,457 ms and 25,871 ms for the two recoveries). The paired cleanup exception obscured the initiating failure. No cause was established. The 41 writer tests passed separately, the isolated inventory returned to empty and the entire run was repeated with group timings and bounded diagnostic locations. No code, timeout, concurrency limit or acceptance condition changed between those runs. Only the complete repeat is counted below.
+
+| Check on the clean code revision | Result |
+|---|---|
+| Runner assertions | 42 passed |
+| Independent offline builds | Both reproduced the corrected writer digest above |
+| Private target | 120 passed across 29 intake and custody, 47 evidence, 41 writer, one emergency stop, one deadline and one bounded retry test |
+| Installed drills | Seven passed, no skipped, exceptional or missing result |
+| Teardown | Scoped container inventory empty after the repeat |
+
+The 41-case group took 167 seconds including removal. The deadline case took 243.78 seconds. The runner used the [reproduction procedure](quickstart.md), calling the same main function from the approved launcher with elapsed timers around each group. The 1,075 inherited checks belong to the recorded entry baseline. T015 still requires repetition on the final candidate.
+
+**PD6.** The eligible stall opened at 30 seconds on the receiver clock. Primary non-response escalated to the backup with a distinct signed receipt. Wrong-role, stale and duplicate acknowledgements failed. A stopped sender was externally terminated and its advisory lock released without Frappe. During the installed loss drill the outside receiver saw missing samples at five-second intervals. After two misses the workload was unknown. The backup acknowledged the escalation, and two live, separately signed status reports and independent PostgreSQL and peer checks were necessary to clear it. The observer granted no delivery authority.
+
+**PD7.** The observer started timing at or before disruption. An immediate PG15 interruption, crash recovery and physical copy reached the reconciled paused state in **1,647 ms**. Simulated loss of the whole disposable writer target during partial image staging reached that state on a new target in **26,228 ms**. Both were within 3,600,000 ms. The old writer container and its private storage were removed. The replacement reused the authenticated Linux boot epoch and PostgreSQL cluster identity. This exercises loss of the disposable target on the same kernel. A physical reboot, transfer to another kernel and a production upgrade have no result here.
+
+The independent comparison covered one mediated commit, one accepted native receipt, one consumed review read, one attempt and zero pending items for each recovered binding. The external witness, current grants, generation, budgets and peer histories matched. No acknowledged effect was lost or duplicated. The disjoint control committed a different notification. Foreign and billing state stayed unchanged. Conflicting checkpoints, a later revocation, lost authority, spent requests, uncertainty and a missed deadline all hold the affected path. A partial binary could not launch. The return used the same approved synthetic writer image under a fresh worker generation. A competing writer was excluded and the successor remained paused pending a separate one-use, generation-specific decision. Resume required a signed acknowledgement from the new writer before final fencing. No reversal used 0.14.0. The installed lost-reply, revoked-grant, supported confirmation and explicit retry cases ran separately from these recoveries. These are synthetic observations only. No grant, site approval, hosted result or final admission follows.
+
+### T010 preparation · two real intervals · 18 December 2026
+
+On `48db286183da18dcdd9f931e1f33f78db3836bf7` the independent rehearsal invocation followed the seven disruption and control cases and confirmed empty inventory at entry. The 42 host tests passed and both offline builds reproduced the corrected binary. The same qualification main function ran with rehearsal enabled for **600,001 ms** and collected **120 of 120** five-second samples. It held one observer process across two fresh installed sets. The signer fixtures did not represent Brett or an independent shift grant. The qualification clock remains at zero.
+
+| Five-minute interval | Mediated commits | Verified receipts | Fresh reads | Disjoint controls | Workload including removal | Sum of memory peaks | Backlog | Memory-limit events |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 1 | 1 | 1 | 1 | 62,502 ms | 4,197,683,200 bytes | 0 | 0 |
+| 2 | 1 | 1 | 1 | 1 | 71,099 ms | 4,196,339,712 bytes | 0 | 0 |
+
+For each set, the temporary approval process exited and its removal was verified independently of the six live site processes and writer. Each set supplied signed pause and fence receipts and all seven subsequent container absence checks passed. The final scoped inventory was empty. The peak column adds the seven cgroup high-water marks. It is neither simultaneous consumption nor evidence of maximum throughput. Keep application capacity evidence and the full PD8 disposal proof open.
+
+**No qualifying interval or shift claimed.** T010 and OpenSpec 4.3 remain open. The [day handoff procedure](quickstart.md) identifies the remaining work. Connect an independently observed full-day supervisor to the actual grant, presence, stop and turnover checks. Demonstrate independent disposal, continuity, saturation and refusal measurement throughout the day. Confirm external role holders, including two distinct synthetic operators, independent attendance observation, emergency stop ownership and backup response. Coordinate Brett's eight continuous hours and exact UTC bounds once these inputs are ready. Obtain all three fresh window decisions at the appropriate boundaries. No dates are reserved. No authority for QA, merge, deployment or live activity was used.

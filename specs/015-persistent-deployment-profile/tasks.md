@@ -38,7 +38,7 @@
 **Independent test** Remove primary response and storage. Observe backup escalation, externally fenced pause, clean restoration and exclusive handback.
 
 - [x] T011 [US4] Fail missing and stale alerts, unconfirmed stop, stale restore, timeout and rollback in code/persistent/test_recovery.py [FR-008, FR-009, SC-004]
-- [ ] T012 [US4] Implement receiver escalation and timed reconciled recovery in code/persistent/recovery.py and verify independent failure drills in spec/specs/015-persistent-deployment-profile/evidence.md [FR-008, FR-009, SC-002, SC-004]
+- [x] T012 [US4] Implement receiver escalation and timed reconciled recovery in code/persistent/recovery.py and verify independent failure drills in spec/specs/015-persistent-deployment-profile/evidence.md [FR-008, FR-009, SC-002, SC-004]
 
 ## User Story 5 (P3) · Evidence and decisions
 
