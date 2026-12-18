@@ -1,6 +1,6 @@
 # Conditional work after the 015 amendment decision
 
-All items are pending. The proposal grants no authority to implement, run a simulation, restart attended attempts or admit the feature. The existing Spec Kit feature owns execution. Keep the original evidence and all holds.
+Track completion below. See the [entry and trial evidence](../../../specs/015-persistent-deployment-profile/evidence.md) for the execution hold. The proposal grants no authority to implement, run a simulation, restart attended attempts or admit the feature. The existing Spec Kit feature owns execution. Keep the original evidence and all holds.
 
 ## 1. Owner decision and specification alignment
 

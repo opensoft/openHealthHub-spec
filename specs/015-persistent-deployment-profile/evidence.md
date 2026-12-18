@@ -391,3 +391,64 @@ After gate record `e7e3691`, replayed all 1,075 inherited checks from 17:56:35 t
 | build12 | `ee91f86aaefdb7522375cc8a851a7f7584683a44ba42c6340026444b18879943` |
 | build13 | `2bde2038db5be8b600ecc23c4b958e29a56c989f7a85a0e271cb7b69419eb6ce` |
 | live | `63033d2f1e904e9d7c48ea73796691349a76af7113b41180b59934e63f6564d7` |
+
+## T010 automated timing and response checks on 18 December 2026
+
+Brett ratified the [synthetic amendment](../../openspec/changes/amend-015-synthetic-qualification/decision.md) at `09949cb2ee0f32c92348c8d60dfc76ba7dcee091`. The separate [baseline record](#automated-qualification-entry-baseline-on-18-december-2026) precedes these changes. Use the same 015 branch in the three approved checkouts. No operator browser, attendance workflow or historical day launcher participated.
+
+The first updated specification checks at `3a10a54` observed seven failures in 49 tests. The old rule still required the earlier source and 31 scenarios. After `fb3244c` all 49 passed. Trace binds both source digests and the scenario map, with 37 scenarios, 17 covered FR/SC, 17 tasks, five stories and 204 inherited references. No qualification follows from tracing.
+
+### Assertion record
+
+Each named case failed before the corresponding implementation and passed afterward. Names below omit the common `test_` method prefix. The first two groups failed on missing components. They are local assertions, not installed results. The boundary group originally raised an error on expected retirement. Its revised assertion failed explicitly before any fix.
+
+| File under code/persistent | Failing tests | First passing implementation | Count | Cases |
+|---|---|---|---:|---|
+| `test_simulation.py` | `37b2b13` | `9cdda33` | 14 | `three_exact_shift_bounds`, `twelve_real_intervals_no_credit`, `missed_reordered_replayed_or_spliced`, `real_half_open_deadlines_and_samples`, `missing_receipt_read_direct_effect_or_backlog`, `duplicate_native_ids_or_direct_reuse`, `unsafe_handback_or_wrong_window`, `no_partial_or_undisposed_run`, `day_classification_and_writer_cutoff`, `no_clock_scaling_reversal_or_suspend`, `no_human_or_shared_controls`, `distinct_holders_and_withdrawal`, `premature_handover_and_replay`, `cross_role_generation_and_scope_substitution` |
+| `test_trial.py` | `37b2b13` | `93414d7` | 7 | `no_attended_entry_point_or_time_controls`, `target_exercises_the_same_installed_sequence`, `deny_without_an_installed_trial_and_drills`, `disjoint_direct_counters_and_no_billing_changes`, `cumulative_receipts_and_fresh_read`, `missing_role_fails_before_effect_or_release`, `writer_must_retire_on_earliest_bound` |
+| `test_trial_boundary.py` | `0de8fad` | `e3165c9` | 5 | `accepted_proof_takes_its_time_from_the_real_clock`, `no_gap_between_intervals_can_grant_access`, `retiring_authority_cannot_act_or_break_terminal_verification`, `failed_transition_never_permits_followup`, `expired_guard_stops_renewal_while_waiting_for_the_next_step` |
+| `test_simulation_clock.py` | `ee7cb31` | `34c007e` | 5 | `observed_utc_rollback`, `raw_rollback`, `suspension`, `excessive_utc_drift`, `missing_sample` |
+| `test_trial_clock.py` | `d21a1f1` | `e0a2b83` | 4 | `no_installation_after_guest_utc_reversal`, `clock_loss_between_work_and_response_stops_the_watchdog`, `expiry_has_a_distinct_bounded_reason`, `withdrawal_has_a_distinct_bounded_reason` |
+| `test_response.py` | `a2f6eb1` | `f67eed4` | 4 | `expiry_even_when_poll_is_delayed`, `proof_crossing_deadline_is_stale`, `backup_failure_survives_two_healthy_observations`, `automated_responsive_and_unavailable_cases` |
+
+The warm path keeps the same PostgreSQL process, pinned clinical inputs and isolated six-peer set. It requires a new visit, ordered writer decisions, native source and practice history, a fresh separately authorized read and a different direct commit on each interval. It requests new worker keys every two intervals and checks signed pause and fence receipts, prior counts and the persisted checkpoint. Seven independent private processes for each of three synthetic windows hold separate volatile keys. Closure requires signed predecessor evidence. A report or unit fixture cannot start a credited body.
+
+### Installed attempts and denial
+
+All attempts below used assembly `2b5c552c544a224f56ffbf4af8c5bc80f1a952c9` and specification `fb3244c20fefc91c697496cec476f68f3c055430`. Each new attempt starts with a new disposable installation or stops before setup. No carryover, uncertain retry or catch-up. All supplied zero credit. Elapsed command seconds include build and cleanup.
+
+| Code | Command seconds | Result |
+|---|---:|---|
+| `93414d7087969ce1c3b94511ba4d5dbd199d0c9d` | 145.38 | No full interval. The first acceptance callback lacked its real timestamp. Corrected in `e3165c9` along with between-interval denial and bounded retirement. |
+| `e3165c98dbfcbf0a12be71452f18d0c7de0c10a0` | 173.66 | Seven complete intervals, including the first 20-second handoff. Interval eight failed the clock check before its native sequence. The original combined check cannot distinguish which clock failed. |
+| `34c007e7545e3946bfed52b5289d25b30b7f4c48` | 176.36 | The supervisor denied continuation during the first committed-history check. The clock classifier recorded no fault. This revision could not distinguish authority loss from expiry. No claim of delivery resolution or throughput. |
+| `e0a2b833fe733638001eb26627f54357a9ade621` | 2.90 | The new pre-install check observed a UTC reversal. Last good real offset 2,490 ms. No roles or workloads launched. |
+
+For the seven complete intervals the measured margins to the fixed right boundary were 592, 1,561, 1,940, 1,834, 1,744, 1,802 and 1,638 ms. Worst time from scheduled start through completed proof was 4,408 ms. These are partial diagnostics only. No second handoff, terminal reconciliation or complete 12-interval margin record was proven. Each exit verified absence of scoped containers, synthetic role and guardian processes. Negative inventory alone does not prove a successful handback or the full PD8 disposal obligation.
+
+### Independent timing evidence
+
+An isolated 600-sample comparison saw guest UTC step backward 412 ms between adjacent observations. A separate PowerShell and WSL comparison over 901 readings produced the following real elapsed observations. Windows totals include pipe delivery variance.
+
+| Clock | Total ms | Smallest adjacent change ms | Reversals |
+|---|---:|---:|---:|
+| Linux unadjusted monotonic | 89,155 | 97 | 0 |
+| Linux UTC | 89,057 | −414 | 3 |
+| Linux boot | 90,583 | 100 | 0 |
+| Linux monotonic | 90,583 | 100 | 0 |
+| Windows UTC | 89,131 | 35 | 0 |
+| Windows stopwatch | 89,134 | 35 | 0 |
+
+The clock observer now checks a trial-length span before installation and samples independently while native operations are outstanding. It distinguishes clock reversal, suspension, disagreement, late work and lost authority, preserving the one-second UTC disagreement and ten-millisecond suspend limits. A measured rollback remains fatal even if the final elapsed totals are close. No clock, time service, host setting, real deadline or QA resource was changed.
+
+### Separate response checks
+
+The monitor previously accepted a delayed receipt before a delayed poll, and an incident could clear without preserving backup failure. Four regressions failed before `f67eed4`. Verify receipt timeliness before and after signature verification. Preserve failed escalation independently of cause clearance. Separate automated observations used the existing five-second service clock for a responsive primary, a missing primary with backup receipt and a failed escalation. They rejected forged, wrong-recipient, stale and replayed proofs. No alert, clearance or acknowledgement grants resume. These responder fixtures use disposable test keys and confer no real authority or independent assessment.
+
+### Final local code and open gates
+
+On code `f67eed465fb67dfbe2ff16e9d1ecaeda87707b07` with the same specification and assembly, all six files above passed again (39 tests, zero skips). The response group ran for 45.170 seconds. Two locked offline builds again matched writer SHA-256 `afd77cfaaa1c380ff951cf83e9dba1d6320f00bad159d28a20eec727f2797a95`. The standard isolated runner passed 120 checks (29 controls, 47 evidence, 41 fast, stop, deadline and explicit retry) and all seven separate installed drills. These included ordinary commitment and review, lost reply, revocation, recovery of the original reply, explicitly authorized retry after proven absence, cold restore and failover. Observed 1,789 ms and 26,417 ms to verified pause for cold restore and replacement respectively. Cleanup verified. These independent drills do not grant timing credit.
+
+The final code's clock preflight independently stopped on guest UTC reversal after the last good offset of 26,914 ms. The timing trial remains blocked on a stable real clock. Authorizing a different isolated execution environment or changing workstation time synchronization is outside the current run. Do not tune around the failure, remove the UTC check, resume a partial run or change a service deadline. Recheck entry gates and run a new trial from zero on a verified stable environment. Confirm the separate first-interval denial is resolved under load. Further timing work may be needed.
+
+T009 and T010 remain open. The installed driver currently covers the timing trial. The full 288-interval execution path still needs safe set turnover across the existing finite visit and container limits, with independent reconciliation, destruction and fresh trust. The schedule reducer alone provides no such evidence. Recheck all amended drills, retention, disposal, failed escalation holds, stale key denial and exact candidate bindings before any continuous simulation. No 24-minute run, actual day, staffed shift, release readiness, independent security acceptance, publication, admission, site activation, deployment or QA change. Keep the existing release, assembly pins, clinical contracts and direct path unchanged.

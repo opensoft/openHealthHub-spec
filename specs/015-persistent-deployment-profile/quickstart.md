@@ -41,3 +41,20 @@ Use the [ratified decision](../../openspec/changes/amend-015-synthetic-qualifica
 2. Run the separate installed trial only after the entry gates, baseline and failing tests. Require exactly twelve measured five-second intervals with independent clock and native outcome proofs, one intra-window writer change and handoffs at 20 and 40 elapsed seconds. Record worst cost and smallest margin. Invalidate on non-positive margin or any missing proof. Hold the simulation if the trial fails.
 3. Verify independent response, escalation, pause, handback, restart, reconciliation, fault and disposal drills separately. Count no trial or drill towards the uninterrupted simulation. Require independent synthetic approvals at offsets 0, 480 and 960. Keep all 288 exchanges inside their own intervals through real second 1,440. Report setup and teardown outside the body. No shortened run, retries on uncertainty or combined credit.
 4. Deny, fence, verify cessation and removal on failure or completion. Verify stale inputs and retain only bounded aggregate evidence. No site, attendance, deployment or admission decision follows.
+
+### Reproduce the automated timing gate
+
+After the entry checks above, run each host suite independently from the assembly root. Use only the verified local bare peer directory for the installed command. These tests do not enroll people or send notifications outside the synthetic environment.
+
+```sh
+set -eu
+for suite in simulation trial trial_boundary simulation_clock trial_clock response
+do
+  python3 -IB "code/persistent/test_${suite}.py"
+done
+python3 -IBu code/persistent/trial.py "$PEERS"
+```
+
+The last command first observes a trial-length span of real time and exits on a clock fault. It then checks the exact inputs, performs two offline builds, prepares the disabled installation and attempts the zero-credit timing trial. Clock monitoring continues through the installed work. Stop on a reversed or inconsistent clock, issuer loss, missed interval, missing proof or failed cleanup. Verify the affected process and container inventory separately after every failure. Retain unresolved effects as held. Never repeat a clinical delivery to fill a timing gap.
+
+See the [local results and current hold](evidence.md#t010-automated-timing-and-response-checks-on-18-december-2026). A successful timing gate alone cannot authorize or launch a 24-minute simulation. The full execution path and qualifying evidence remain open.
