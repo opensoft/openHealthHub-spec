@@ -1,4 +1,4 @@
-"""Check 002 through 014 traceability. This does not grant admission."""
+"""Check 002 through 015 traceability. This does not grant admission."""
 from base64 import b64encode
 from hashlib import sha256, sha512
 import json
@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
+PERSISTENT = ROOT / "specs/015-persistent-deployment-profile"
 FEATURE = ROOT / "specs/002-route-authorization"
 GATE_EXCEPTION = ROOT / "openspec/changes/add-exchange-runtime/002-gate-1.2-exception.md"
 # opensoft/openxFactory 0d09ba75110c7cb69ff273926ea4de66b6beb5e0
@@ -63,10 +64,33 @@ def check_trace(feature, contract, requirements, criteria, stories):
     print(f"{feature.name} {len(coverage)} covered FR/SC, {len(rows)} mapped tasks, {stories} stories")
 
 
+def check_persistent():
+    source = ROOT / "openspec/changes/add-persistent-deployment-profile/specs"
+    delta = (source / "persistent-deployment-profile/spec.md").read_text(encoding="utf-8")
+    approved = "5c0efc3b15eeb4d5adcdeda2806d3d00968212160b711a51033095e6b339af63"
+    require(sha256(delta.encode()).hexdigest() == approved, "changed 015 source")
+
+    expected = []
+    for group in delta.split("### Requirement: ")[1:]:
+        key = group.split()[0]
+        titles = re.findall(r"^#### Scenario: (.+)$", group, re.M)
+        expected.extend((f"{key}.{n}", title) for n, title in enumerate(titles, 1))
+
+    matrix = (PERSISTENT / "matrix.md").read_text(encoding="utf-8")
+    rows = re.findall(r"^\| (PD\d+\.\d+) \| ([^|]+) \| ", matrix, re.M)
+    require(len(rows) == 31 and rows == expected, "015 scenario inventory")
+    # Changes to assignments or status need explicit review alongside new evidence.
+    planned = "5c31fc0680fa85dde55c9fdc12d497c1d14d6fc63004b13e79492e1f6882bef3"
+    require(sha256(matrix.encode()).hexdigest() == planned, "changed 015 mapping")
+    print("31 mapped scenarios, no qualification inferred")
+
+
 def check_matrix():
     features = sorted((ROOT/"specs").glob("[0-9][0-9][0-9]-*"))
-    require([p.name[:3] for p in features] == [f"{n:03}" for n in range(1, 15)],
-            "missing feature inventory")
+    require([p.name[:3] for p in features] == [f"{n:03}" for n in range(1, 16)]
+            and features[-1] == PERSISTENT, "missing feature inventory")
+    # The frozen retrospective ends at 014. The 015 plan is checked separately.
+    features = features[:-1]
     matrix = (features[-1]/"matrix.md").read_text(encoding="utf-8")
     expected_hash = "4a8e8fba8b3f99d4d38700514cdacc6975872393fb071920932596383072ade6"
     require(sha256(matrix.encode()).hexdigest() == expected_hash, "review changed observations")
@@ -103,4 +127,6 @@ if __name__ == "__main__":
     check_trace(ROOT / "specs/012-exchange-package", "package", 10, 5, 4)
     check_trace(ROOT / "specs/013-exchange-upgrades", "upgrade", 10, 5, 4)
     check_trace(ROOT / "specs/014-exchange-operations", "operations", 10, 5, 4)
+    check_trace(PERSISTENT, "persistent", 12, 5, 5)
     check_matrix()
+    check_persistent()
