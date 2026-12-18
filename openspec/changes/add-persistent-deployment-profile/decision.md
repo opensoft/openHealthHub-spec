@@ -78,3 +78,7 @@ These instructions supersede the earlier holds only as specified below. The rati
 | Q13 | The owner authorized communicating these decisions to the main project chat for execution. |
 
 No merge, archive, real installation, activation, live participant access or deployment is authorized. QA stays unchanged.
+
+## Synthetic qualification amendment · 18 December 2026
+
+The [owner decision](../amend-015-synthetic-qualification/decision.md) on `09949cb2ee0f32c92348c8d60dfc76ba7dcee091` governs the synthetic exercise and replaces the earlier synthetic duration and attendance provisions. The preceding entries preserve the historical decisions. Continue T010 only within the approved boundaries.
