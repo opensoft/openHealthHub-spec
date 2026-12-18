@@ -285,3 +285,25 @@ The 18 new regression cases failed on the unchanged implementation, first in mem
 | Backlog can stall while signers remain responsive | Bound eligible work by progress. At 30 seconds stop the run and emit a separate incident. Challenge the backup on absent primary acknowledgement. Two healthy observations for alert clearance remain a separate recovery check. No clearance can restart an invalid day. |
 
 The corrected code passed all 45 day-control and 42 existing host checks. In separate disposable drills, controller disconnect to confirmed removal measured 492 ms. Independent heartbeat expiration to confirmed removal measured 526 ms. Both inert targets returned 137 before their own 35-second timeout. A focused measured workload with a local lease fixture finished in 67,519 ms. It confirmed one commit, receipt, fresh read and disjoint comparison, six authenticated decisions, no final backlog or refusal and complete removal. These focused trials prove neither a window grant nor continuous attendance.
+
+### Real deadlines, clean repeats and clock qualification · 18 December 2026
+
+The suite at `0c75914` correctly refused the valid resume after an existing two-second test grant ran out. The focused local reproduction measured the valid request **63 ms beyond expiry**, even in isolation. An additional delayed run failed at the same assertion. Test-only `babef0e` reserves ten seconds for the signing round trips, checks that a successful resume preserves the original grant end and explicitly waits for the real deadline before testing refusal. The ordinary and delayed repetitions both accepted the valid resume, denied the substituted authority and refused the post-expiry check. No runtime expiry, retry or safety limit changed. The full repeat passed 120 isolated tests and seven installed cases. Cold and replacement recovery measured 1,413 ms and 25,818 ms to verified pause.
+
+Two fresh uncredited preflights then stopped independently. One rejected a clock discrepancy after one measured set. The other rejected an acknowledgement at the signed-deadline check. Both cleaned up. Three tests failed on `bbde5ea` before the timing correction in `1c49f64`. Wait for an adequate observation interval before taking a new job or starting a fresh review. Require live observation even after signature verification and preserve the original acknowledgement end. Never issue a second delivery to resolve an uncertain response. All 48 controller and 42 runner checks passed. The repeat passed 120 isolated checks and seven installed cases with teardown. Cold and replacement recovery measured 1,657 ms and 25,905 ms.
+
+A separate Linux probe saw 1,565 ms divergence from UTC over 120,029 ms of guest boot time. A read-only comparison across Windows and the guest recorded the following independently sampled deltas. The pipe has scheduling latency.
+
+| Source | Elapsed milliseconds |
+|---|---:|
+| Windows stopwatch | 98,540 |
+| Windows UTC | 98,530 |
+| Linux UTC | 98,552 |
+| Linux unadjusted monotonic clock | 98,558 |
+| Linux boot clock | 100,009 |
+
+At `d57a3d2` seven new assertions failed in 55 cases before changing the observer. The boot clock could advance qualification faster than the independently measured day. On `d19ef93da10080f4b9302b8b8ba2187732dcfe4e` all 55 passed. Use unadjusted monotonic time for the independent observer, compare to UTC on every pulse and monitor the boot versus monotonic gap separately for suspension. A timer wake-up alone cannot establish elapsed time. Preserve the existing one-second UTC discontinuity limit. Keep the sender, watchdog and disposal upper bounds on their original boot-clock deadlines. Translate only the remaining duration, cap each permit at issuance and recheck on use. No workstation settings changed. The deadline and handoff fixtures cannot supply day evidence.
+
+### Owner coordination
+
+Brett designated `engineer001` as the independent attendance witness and local coordinator, with separate role controls. This records the assignment only. Verify the actual handoff, readiness and control separation with that coordinator outside the subject. No local endpoint, enrollment, grant, attendance or schedule follows from a name. A fixture-only connectivity check exchanged 22 non-authorizing readiness proofs and closed all 22 channels without opening any window. Require the real roster and independent observation before proceeding. No external contact was made.

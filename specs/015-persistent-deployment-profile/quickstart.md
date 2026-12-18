@@ -91,7 +91,13 @@ python3 -IBu code/persistent/qualify.py "$PEERS" --check-day
 
 This second command uses the measured workload and a stop-only child. Seven separate short-lived signing processes serve only the preflight protocol, without a presence role. They cannot issue a qualifying response. The pass condition is two 300-second intervals under one clock, 120 timely samples, complete signed outcomes, destruction at teardown and zero qualification seconds. The shorter test protocol cannot be promoted or continued. Keep the older `--rehearse` option as a separate smoke check.
 
+### Keep the clocks separate
+
+Use Linux raw monotonic time for the measured day and observe UTC at every sample. Compare the boot and adjusted monotonic clocks for suspend time. A timer can wake early. Read the observation clock again and wait out the remainder. Missing a sample, a changed suspend gap over 10 ms or UTC disagreement over one second invalidates the run. Keep the worker and independent stop process on boot time. Pass remaining durations across the boundary, never absolute timestamps from another clock. Recheck original signed expiry at the point of use. Do not adjust host clocks or claim partial time.
+
 ### Coordinate a day
+
+Brett designated `engineer001` as witness and coordinator. Verify the coordinator's enrollment separately from independent control of the presence channel. The assignment confers no signing authority or proof of attendance.
 
 1. Agree with Brett on an uninterrupted eight hours and an independently witnessed attendance procedure. Record the time zone and both UTC endpoints. Put the two independently controlled synthetic operators on the adjoining shifts. Do not ask anyone to enter a private key, login credential or token in chat. Confirm an independent observer, stop owner and backup responder are available. Verify their separate controls using the approved synthetic installation. Reachability, possession of a key and attendance are separate facts.
 2. A trusted local coordinator independently verifies enrollment and holds the public roster. Use the `qualify.day_inputs(source)` preflight to identify the installation scope. Confirm the exact reviewed assembly, spec and code heads, deterministic package, pinned images and profile. Use `qualification.plan(scope, start, attended, windows)` with the UTC start in integer milliseconds, a zero-based attended slot and three separate public-key mappings. A mapping contains `source`, `destination`, `approver`, `operator`, `observer`, `stop` and `backup`. Add `presence` only for the attended slot. Confirm all 22 Ed25519 DER public keys are distinct and each holder controls their own private key. Never accept the subject's own choice of authorities as evidence of independence.
