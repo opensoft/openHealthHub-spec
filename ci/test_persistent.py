@@ -22,7 +22,7 @@ class PersistentTrace(unittest.TestCase):
                 self.fail(str(exc))
         self.assertIn("204 distinct evidence references", out.getvalue())
         self.assertIn(f"{FEATURE.name} 17 covered FR/SC, 17 mapped tasks, 5 stories", out.getvalue())
-        self.assertIn("31 mapped scenarios, no qualification inferred", out.getvalue())
+        self.assertIn("37 mapped scenarios, no qualification inferred", out.getvalue())
 
     def reject(self, target, old, new, reason):
         read = Path.read_text
@@ -50,6 +50,17 @@ class PersistentTrace(unittest.TestCase):
 
     def test_substituted_source(self):
         self.reject(SOURCE, "Clean start", "Unapproved start", "changed 015 source")
+
+    def test_substituted_amendment(self):
+        path = ROOT / "openspec/changes/amend-015-synthetic-qualification/specs"
+        self.reject(path / "persistent-deployment-profile/spec.md", "1,440-second",
+                    "60-second", "changed 015 amendment")
+
+    def test_omitted_simulation_evidence(self):
+        self.reject(FEATURE / "matrix.md", "PD5.9", "PD5.8", "015 scenario inventory")
+
+    def test_unreviewed_clock(self):
+        self.reject(SOURCE, "480-second windows", "481-second windows", "changed 015 source")
 
     def test_duplicate_scenario(self):
         self.reject(FEATURE / "matrix.md", "PD9.3", "PD9.2", "015 scenario inventory")
