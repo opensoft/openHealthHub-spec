@@ -52,3 +52,29 @@ Brett Heap subsequently gave the following instruction in the project conversati
 > Start 015 under the ratified OpenSpec and Spec Kit workflow. I approve Linux checkout reuse for 015 only. Verify all entry gates before testing and write failing tests first. Restore 002 exactly. Keep QA unchanged. Do not merge or deploy.
 
 This releases the holds on the local Spec Kit handoff, gated tests and implementation for 015 only. The checkout exception covers only the existing Linux triad, with exact restoration of 002 after each run. All other holds in the ratification continue. Use synthetic substitutes only. No approval is inferred for a site, live credentials, external publication, PRs, merge, deployment or archive.
+
+## Standing decisions for 015 only · 18 December 2026
+
+Brett answered all thirteen questions with A in the linked project conversation. The original reply and choices were checked before recording them.
+
+> All A. Send my decisions to the main chat and continue 015 through completion. Restore 002 exactly. Keep QA unchanged. Do not merge or deploy yet.
+
+These instructions supersede the earlier holds only as specified below. The ratified capability and safety constraints remain unchanged.
+
+| Decision | Authority and boundary |
+|---|---|
+| Q1 | Continue T007–T017 autonomously under the existing Linux checkout exception. Verify entry before suites. Observe failing assertions before every change, correct findings and repeat checks. Restore and verify the exact 002 state even on a blocked exit. |
+| Q2 | Choose and document engineering details within the ratified design. Preserve prior releases, peer contracts and direct delivery. Material changes to scope or safety need a new owner decision. |
+| Q3 | When supported receipt lookup is insufficient, a dedicated openHealthHub read-only adapter may inspect only the disposable synthetic practice's independent committed evidence. No upstream changes, database writes, invented receipts or automatic retries. Hold any unproven or contradictory outcome. |
+| Q4 | Create, operate, rebuild and remove isolated synthetic resources, identities and observers. Diagnose problems within isolation. No shared service, workstation-wide, QA or cloud changes. |
+| Q5 | Prepare and run a continuously measured synthetic day. Brett volunteered for one complete eight-hour window. Coordinate availability and start with him. Independently controlled synthetic roles may staff the other two. Require fresh actual approvals, attendance, verified turnover, 86,400 real seconds and every one of 288 intervals. No scheduling or attendance credit from this decision. |
+| Q6 | Exercise controlled failures, termination, simulated host loss, storage interruption, observer loss, revocation, restore, failed upgrades, rollback and stale attempts only in disposable synthetic isolation. Keep disruptions outside endurance. |
+| Q7 | Conduct comprehensive local specialist reviews and a separately executed independent security assessment using qualified reviewers and approved tools. No self-certification. Track gaps and correct findings test first. |
+| Q8 | Only after local qualification, publish three private branches and ready-for-review PRs, coordinate both assembly pins in one commit, verify private access with existing approved read-only credentials, run hosted checks and repeat after changes. |
+| Q9 | Use local review skills. Preserve the opt-out of automatic GitHub Codex requests. Do not post a hosted review request. |
+| Q10 | Standing exception to approval timing only for unavailable optional analysis. Investigate and retry where possible, obtain independent equivalent assessment, record scope, coverage, results and gaps separately for each provider and revision, and require zero unresolved findings. Never count cancellation or skip as a pass. Hold on unproven equivalence. All mandatory checks, protections, scenarios and review threads still apply. |
+| Q11 | Standing conditional admission replaces the wait for a later T017 decision only when all mandatory scenarios, checks, reviews, independent assessment and applicable hosted requirements pass and findings are resolved. Bind admission to exact final reviewed commits after verification and revalidation. Keep local, hosted, synthetic and site decisions separate. This entry does not admit any head. |
+| Q12 | Preserve evidence, retry recoverable infrastructure failures, resume verified checkpoints and continue independent work. No machine or shared-service restart, WSL shutdown, added spend or uncertain clinical retries. A broken endurance run starts again from zero. |
+| Q13 | The owner authorized communicating these decisions to the main project chat for execution. |
+
+No merge, archive, real installation, activation, live participant access or deployment is authorized. QA stays unchanged.
