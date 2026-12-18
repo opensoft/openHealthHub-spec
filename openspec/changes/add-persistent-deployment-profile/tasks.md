@@ -1,18 +1,18 @@
 # Governance and handoff · Persistent deployment profile
 
-The [owner decision](decision.md) closes gate 1.1 only. All other gates remain pending. The [requirements](specs/persistent-deployment-profile/spec.md) and [design](design.md) govern one future Spec Kit handoff. Spec Kit owns executable work and sequencing.
+The [owner decisions](decision.md) cover ratification and local start. The [requirements](specs/persistent-deployment-profile/spec.md) and [design](design.md) govern one future Spec Kit handoff. Spec Kit owns executable work and sequencing.
 
 ## 1. Decision and scope
 
 - [x] 1.1 Record the owner's decision on the exact proposed revision, date and scope. Verify that the record covers the separate profile, all nine requirements and 31 scenarios, including the endurance workload and turnover rules.
-- [ ] 1.2 Obtain separate authorization to begin feature work. Verify the approved checkout arrangement and the prior 002 preservation inventory, with all site, QA, access and deployment holds recorded.
-- [ ] 1.3 Verify the 014 admission, three merged bases, both component pins, sorted tree digests, protected files and original 0.14.0 approval against the [frozen reference](decision.md). Stop on unexplained drift.
+- [x] 1.2 Obtain separate authorization to begin feature work. Verify the approved checkout arrangement and the prior 002 preservation inventory, with all site, QA, access and deployment holds recorded.
+- [x] 1.3 Verify the 014 admission, three merged bases, both component pins, sorted tree digests, protected files and original 0.14.0 approval against the [frozen reference](decision.md). Stop on unexplained drift.
 
 ## 2. One Spec Kit handoff
 
-- [ ] 2.1 Select only `015-persistent-deployment-profile` with `SPECIFY_FEATURE` and `SPECIFY_FEATURE_DIRECTORY=spec/specs/015-persistent-deployment-profile` explicit. Check the selected path and keep local selection and credentials out of version control.
-- [ ] 2.2 Complete specify, clarify, plan and tasks in order. Verify both constitution reviews, checklist, research, data model, contracts, quickstart, prerequisite output and a task and evidence map for PD1–PD9 and all 31 scenarios.
-- [ ] 2.3 Perform read-only analysis of the full set, record the result separately and resolve conflicts before implementation. Verify no work changes an existing profile, peer or clinical contract without a new decision.
+- [x] 2.1 Select only `015-persistent-deployment-profile` with `SPECIFY_FEATURE` and `SPECIFY_FEATURE_DIRECTORY=spec/specs/015-persistent-deployment-profile` explicit. Check the selected path and keep local selection and credentials out of version control.
+- [x] 2.2 Complete specify, clarify, plan and tasks in order. Verify both constitution reviews, checklist, research, data model, contracts, quickstart, prerequisite output and a task and evidence map for PD1–PD9 and all 31 scenarios.
+- [x] 2.3 Perform read-only analysis of the full set, record the result separately and resolve conflicts before implementation. Verify no work changes an existing profile, peer or clinical contract without a new decision.
 
 ## 3. Gates before any suite
 

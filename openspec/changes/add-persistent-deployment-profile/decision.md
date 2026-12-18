@@ -44,3 +44,11 @@ The inherited record reports 1,075 distinct local checks without skips, 64 scena
 
 - [Code](https://github.com/opensoft/openHealthHub-code/runs/154718658781) and [assembly](https://github.com/opensoft/openHealthHub/runs/154725562582) main analyses cancelled with zero annotations. Both retry mechanisms returned HTTP 404. The [specification check](https://github.com/opensoft/openHealthHub-spec/runs/154718026610) passed with one aggregate issue, also counted on [009](https://github.com/opensoft/openHealthHub-spec/runs/153150810151). Identify the actual rule and file before disposition. No common cause is assumed. Sourcery's private-repository skips supplied no substantive review. Track inherited Node 20 warnings separately.
 - Site selection, region, jurisdiction, host inventory, actual trust services, approved schedules, responders, release custodian, independent assessors, participant nominees and installation and route decisions are outstanding. Record gaps explicitly. An unknown site fact cannot be inferred from synthetic success.
+
+## Local start authorized · 17 December 2026
+
+Brett Heap subsequently gave the following instruction in the project conversation.
+
+> Start 015 under the ratified OpenSpec and Spec Kit workflow. I approve Linux checkout reuse for 015 only. Verify all entry gates before testing and write failing tests first. Restore 002 exactly. Keep QA unchanged. Do not merge or deploy.
+
+This releases the holds on the local Spec Kit handoff, gated tests and implementation for 015 only. The checkout exception covers only the existing Linux triad, with exact restoration of 002 after each run. All other holds in the ratification continue. Use synthetic substitutes only. No approval is inferred for a site, live credentials, external publication, PRs, merge, deployment or archive.
