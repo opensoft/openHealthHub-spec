@@ -370,3 +370,24 @@ Brett ratified `09949cb2ee0f32c92348c8d60dfc76ba7dcee091` and authorized T010. R
 Before suites, verified actual three main heads and sorted trees from T001, original workflow bytes, six private heads, both gitlinks per peer, locked facts and link schemas and packaged copies through installed inputs (58 and 195), original mapping, OpenEMR source digest, image identities and original 012–014 release inputs. Reproduced 014 bytes twice, checked independent approval and guide. Rechecked runtime and builder package and tool inventory, 129 crate hashes, isolated Rust build and writer `afd77cfaaa1c380ff951cf83e9dba1d6320f00bad159d28a20eec727f2797a95`. Verified isolated PG15 restart, 40 distinct namespaces per topology, sender loss, normal and abandoned teardown, private peer roles, participant confinement, standalone and paired browser sandbox, network and retained-copy boundary probes. No scoped survivors.
 
 Read-only analysis is recorded separately. Repacked 80 locked offline OpenSpec dependencies with verified integrity. The focused parent, amendment and all 13 changes passed strict validation before suites. The amendment depends on the still unarchived capability. Do not archive it in isolation. The parent now contains the exact replacement. No archive or admission. All ten Spec Kit core files and 11 shape copies, component digests, pins, manifest, naming and task prerequisites verified. Recheck each changed input before its first use.
+
+## Automated qualification entry baseline on 18 December 2026
+
+After gate record `e7e3691`, replayed all 1,075 inherited checks from 17:56:35 to 19:07:03 UTC before changing test or implementation code. The original 014 inputs above were used for release validation. Verified all archived spec members against Git, the exact merged code tree, two builds for each release, independent incident and native observers, and removal between groups. The 015 checkout returned to `86b73e1` with no scoped workloads. The original count breakdown above applies unchanged (740 + 107 + 137 + 91). All 14 serialized groups exited successfully. No skipped required group or credit for reruns, preflights, setup or 015 simulation.
+
+| Replay group | SHA-256 of transient combined output |
+|---|---|
+| spec | `0828092b29a8712b2010f878f63ab55b19e63a711585141101cdaff7adba4a9d` |
+| trace | `d5b159200d59cb7d4efd17257d7ff928f780013c18e8ecdb746cfbc39ba9858a` |
+| foundation | `bfc98c331dd316d2d6d9a156ae9a5e18141fd6b2ecea0ffc080cc088f65bd2d6` |
+| queues | `f8dd0566ee4072bddceca7dff22ca960a5312946597def5578fcfc1406d89176` |
+| assess | `0b5d4f6b846a252bc51cc72b2d3a119fc83d84f65e145e78446fed7fb327f7af` |
+| participant | `e67762d651dce9576c091cfc07f87e2d0ebc3c4aa678ccbf5bd66f4e677aa190` |
+| screens | `2c4ab4bea5b8310bf4d47a135c2ff68de32e5a6d140b629ef0cf14a7d5601110` |
+| service | `ae0f309c0d8a8058b5b2d03696cfb21aa43b04011becd7abbdbc5b9890ad0a1c` |
+| migrate | `f2cd31352e0787cdad18c460e4cc1f06d1b6c54c7bdf2db05569d0d9a35c0906` |
+| fourVerified | `c8bc760c969760bc92f51c7ae720e4e9ff636b12ab69a045c65b0e5c04e043dc` |
+| independent | `7d6c402110fddc922886accbea91931ba4324f098694f75cf9ec3cea42a893c8` |
+| build12 | `ee91f86aaefdb7522375cc8a851a7f7584683a44ba42c6340026444b18879943` |
+| build13 | `2bde2038db5be8b600ecc23c4b958e29a56c989f7a85a0e271cb7b69419eb6ce` |
+| live | `63033d2f1e904e9d7c48ea73796691349a76af7113b41180b59934e63f6564d7` |

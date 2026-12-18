@@ -7,7 +7,7 @@ All items are pending. The proposal grants no authority to implement, run a simu
 - [x] 1.1 Record Brett's decision, date and exact reviewed amendment revision against the original 015 decision. Verify the substitution covers PD5, OpenSpec 4.3, US3, FR-007 and SC-003 only as described in the [change map](design.md). Stop on rejection or ambiguity.
 - [x] 1.2 Verify separate direction to proceed, the same 015 feature selection, exact checkout preservation and continued holds before changing implementation inputs. Confirm no attended runs, human rosters or prompts can start.
 - [x] 1.3 Reconcile the unarchived parent and companion on the ratified base. Update Spec Kit specification, clarification, plan, data model, contract, tasks, trace, checklists and runbook in order. Verify one unambiguous PD5, all unchanged obligations and passing read-only analysis before implementation.
-- [ ] 1.4 Repeat strict validation and all inherited entry gates including timing, independent authority, target isolation, resource bounds, backup, abandonment and cleanup probes on changed inputs before suites. Reproduce the complete baseline and record counts without skipped required checks.
+- [x] 1.4 Repeat strict validation and all inherited entry gates including timing, independent authority, target isolation, resource bounds, backup, abandonment and cleanup probes on changed inputs before suites. Reproduce the complete baseline and record counts without skipped required checks.
 
 ## 2. Synthetic control and workload
 
