@@ -172,4 +172,6 @@ class Trace(unittest.TestCase):
 
 
 if __name__ == "__main__":
+    # Isolated Python does not add the script directory to the module search path.
+    PersistentTrace = runpy.run_path(str(TRACE.with_name("test_persistent.py")))["PersistentTrace"]
     unittest.main()

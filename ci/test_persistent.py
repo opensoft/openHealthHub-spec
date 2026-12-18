@@ -1,0 +1,69 @@
+"""Mutation checks for the 015 plan and the frozen 014 evidence boundary."""
+from contextlib import redirect_stdout
+from io import StringIO
+from pathlib import Path
+import runpy
+import unittest
+from unittest.mock import patch
+
+TRACE = Path(__file__).resolve().with_name("trace.py")
+ROOT = TRACE.parents[1]
+FEATURE = ROOT / "specs/015-persistent-deployment-profile"
+CHANGE = ROOT / "openspec/changes/add-persistent-deployment-profile"
+SOURCE = CHANGE / "specs/persistent-deployment-profile/spec.md"
+
+
+class PersistentTrace(unittest.TestCase):
+    def test_complete_plan(self):
+        with redirect_stdout(StringIO()) as out:
+            try:
+                runpy.run_path(str(TRACE), run_name="__main__")
+            except SystemExit as exc:
+                self.fail(str(exc))
+        self.assertIn("204 distinct evidence references", out.getvalue())
+        self.assertIn(f"{FEATURE.name} 17 covered FR/SC, 17 mapped tasks, 5 stories", out.getvalue())
+        self.assertIn("31 mapped scenarios, no qualification inferred", out.getvalue())
+
+    def reject(self, target, old, new, reason):
+        read = Path.read_text
+
+        def changed(path, *args, **kwargs):
+            text = read(path, *args, **kwargs)
+            if path == target:
+                self.assertIn(old, text)
+                return text.replace(old, new, 1)
+            return text
+
+        with patch.object(Path, "read_text", changed), redirect_stdout(StringIO()):
+            with self.assertRaisesRegex(SystemExit, reason):
+                runpy.run_path(str(TRACE), run_name="__main__")
+
+    def test_frozen_predecessor(self):
+        self.reject(ROOT / "specs/014-exchange-operations/matrix.md", "| 001.FR-001 |",
+                    "| 015.FR-001 |", "review changed observations")
+
+    def test_unmapped(self):
+        self.reject(FEATURE / "tasks.md", "[FR-001, FR-012]", "", "unmapped .*T001")
+
+    def test_unknown_story(self):
+        self.reject(FEATURE / "tasks.md", "T007 [US2]", "T007 [US6]", "unknown story")
+
+    def test_substituted_source(self):
+        self.reject(SOURCE, "Clean start", "Unapproved start", "changed 015 source")
+
+    def test_duplicate_scenario(self):
+        self.reject(FEATURE / "matrix.md", "PD9.3", "PD9.2", "015 scenario inventory")
+
+    def test_mismatched_title(self):
+        self.reject(FEATURE / "matrix.md", "Clean start", "Boundary violation",
+                    "015 scenario inventory")
+
+    def test_wrong_task(self):
+        self.reject(FEATURE / "matrix.md", "T005–006", "T011–012", "changed 015 mapping")
+
+    def test_false_claim(self):
+        self.reject(FEATURE / "matrix.md", "| Open |", "| Passed |", "changed 015 mapping")
+
+
+if __name__ == "__main__":
+    unittest.main()
