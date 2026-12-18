@@ -16,7 +16,7 @@
 
 **Independent test** Compare approved intake with profile substitution, shared resources, role conflicts, failed custody and rotation.
 
-- [ ] T005 [US1] Write and observe failing profile, target and role assertions in code/persistent/test_profile.py and code/persistent/test_custody.py [FR-001, FR-002, SC-001]
+- [x] T005 [US1] Write and observe failing profile, target and role assertions in code/persistent/test_profile.py and code/persistent/test_custody.py [FR-001, FR-002, SC-001]
 - [ ] T006 [US1] Implement signed intake and disabled startup in code/persistent/profile.py and current role verification in code/persistent/custody.py and prove no change on refusal [FR-001, FR-002, SC-001]
 
 ## User Story 2 (P1) · Bounded continuity and native evidence
