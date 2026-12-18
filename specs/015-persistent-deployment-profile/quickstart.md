@@ -58,3 +58,25 @@ python3 -IBu code/persistent/trial.py "$PEERS"
 The last command first observes a trial-length span of real time and exits on a clock fault. It then checks the exact inputs, performs two offline builds, prepares the disabled installation and attempts the zero-credit timing trial. Clock monitoring continues through the installed work. Stop on a reversed or inconsistent clock, issuer loss, missed interval, missing proof or failed cleanup. Verify the affected process and container inventory separately after every failure. Retain unresolved effects as held. Never repeat a clinical delivery to fill a timing gap.
 
 See the [local results and current hold](evidence.md#t010-automated-timing-and-response-checks-on-18-december-2026). A successful timing gate alone cannot authorize or launch a 24-minute simulation. The full execution path and qualifying evidence remain open.
+
+### Clock preflight on Eagle
+
+After verifying placement, use the selected Linux checkout via the approved PowerShell launcher. Before the installed command, the following read-only check exercises the same real clock thresholds over 90 seconds. It needs no operator input or time adjustment. Check the already-running distributions and their active time clients separately if it fails. A fresh WSL boot requires fresh verification. Keep Hyper-V synchronization intact. Never use a clock step or a changed threshold to let the trial through.
+
+```sh
+python3 -IBu - <<'PY'
+import sys
+import time
+sys.path.insert(0, "code")
+from persistent.qualification import elapsed, utc_ms, suspend_gap
+from persistent.simulation import Origin
+
+clock = Origin(elapsed(), utc_ms(), suspend_gap())
+while clock.last < 90000:
+    time.sleep(.05)
+    clock.inspect(elapsed(), utc_ms(), suspend_gap())
+print("Clock preflight passed", clock.last, "ms")
+PY
+```
+
+[The Eagle correction and trial](evidence.md#eagle-clock-correction-and-t010-timing-trial--18-december-2026) cleared the initial clock blocker and produced zero-credit timing evidence. Continue to require real-time checks during every installation. The fixture has no authority to change a host's time service.

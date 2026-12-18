@@ -452,3 +452,61 @@ On code `f67eed465fb67dfbe2ff16e9d1ecaeda87707b07` with the same specification a
 The final code's clock preflight independently stopped on guest UTC reversal after the last good offset of 26,914 ms. The timing trial remains blocked on a stable real clock. Authorizing a different isolated execution environment or changing workstation time synchronization is outside the current run. Do not tune around the failure, remove the UTC check, resume a partial run or change a service deadline. Recheck entry gates and run a new trial from zero on a verified stable environment. Confirm the separate first-interval denial is resolved under load. Further timing work may be needed.
 
 T009 and T010 remain open. The installed driver currently covers the timing trial. The full 288-interval execution path still needs safe set turnover across the existing finite visit and container limits, with independent reconciliation, destruction and fresh trust. The schedule reducer alone provides no such evidence. Recheck all amended drills, retention, disposal, failed escalation holds, stale key denial and exact candidate bindings before any continuous simulation. No 24-minute run, actual day, staffed shift, release readiness, independent security acceptance, publication, admission, site activation, deployment or QA change. Keep the existing release, assembly pins, clinical contracts and direct path unchanged.
+
+## Eagle clock correction and T010 timing trial · 18 December 2026
+
+Brett explicitly requested correction of the WSL reversals on Eagle under the existing safety rules. This is an environment correction and a synthetic timing result. No human assignments, enrollment, live routing, QA, release, deployment or admission were involved.
+
+### Reproduction and correction
+
+With 002 verified and untouched, a read-only 90-second regression sampled guest UTC, raw monotonic, boot and monotonic clocks and the supplemental Ubuntu 24.04 time client's packet counter. The regression failed on two backward UTC jumps. The client updated at elapsed 27,635 and 59,243 ms, within 49 ms of the observed −496 and −498 ms jumps. Its last reported NTP offset before stopping was −558.217 ms. Both running Ubuntu instances shared the same boot identity and clock namespace. The Ubuntu 26.04 Chrony process had the observation-only `-x` option. A separate reference used the Hyper-V clock. Windows time remained synchronized.
+
+In Ubuntu 24.04 only, stopped the additional `systemd-timesyncd.service` after checking its unit and dependent services. Repeated the same clock assertions for 90 seconds, avoiding a time-client query when inactive. Zero reversals, maximum UTC versus raw elapsed disagreement 411 ms and maximum suspend-gap change 1 ms. Disabled automatic activation of that unit after the check passed. The unit was previously enabled and active. This follows [Ubuntu's WSL guidance](https://documentation.ubuntu.com/wsl/latest/explanation/time-sync/). No manual time adjustment, host settings change, Hyper-V change, WSL shutdown or reboot. The time source is shared by the running WSL instances. Verify again on a future cold boot.
+
+A further 1,801 paired Windows and guest readings took 180,812 ms on the independent monotonic clock. Zero reversals across all six measured clocks. Guest UTC advanced 180,796 ms, with 17 ms maximum disagreement. The 1,000 ms disagreement and 10 ms suspend-gap limits, immediate denial on reversal, all real service deadlines and the 60-second pre-installation check remain intact.
+
+### Separate performance failure and red-first work
+
+Repeated entry checks against the verified 002 preservation record, all three main heads, exact 015 heads, approved amendment, checklists, locked images, peer revisions, core hashes, shape, pins, feature selection and strict OpenSpec. Retained the [1,075-check inherited baseline](#automated-qualification-entry-baseline-on-18-december-2026) on its unchanged release inputs. No additional inherited count is claimed.
+
+After the clock fix the trial on `f67eed465fb67dfbe2ff16e9d1ecaeda87707b07` stopped at the beginning of fresh review in interval one with `interval-expired`. Cleanup verified. No credit. No uncertain work was resent.
+
+In the pinned target at `92eed48` all six signer regressions failed before implementation. Sixteen signatures required sixteen launches and 200 took 1,654 ms. The runner coverage test also failed at `3d07012`. The synthetic trial target now uses volatile Ed25519 keys in its existing [OpenSSL provider](https://docs.openssl.org/3.0/man7/EVP_SIGNATURE-ED25519/). It verifies the immutable library digest before loading. Each message receives a fresh signing operation. Independent CLI and Rust verification, custody decisions, peers, direct controls, clinical code and ordinary writer fixtures are unchanged. Pin mismatch, disposal, altered message or signature, wrong key, process count, fixture scope and runner inclusion are covered. The isolated repeat passed all six, the host runner suite passed all eight, and the same 200 signatures took 13 ms.
+
+### Zero-credit native timing result
+
+| Frozen input | Revision |
+|---|---|
+| Assembly | `2b5c552c544a224f56ffbf4af8c5bc80f1a952c9` |
+| Specification before recording results | `c131699624117acd1c919afc40781e42eff4670a` |
+| Code | `9d458ef85e8ed69a8d5a070f8c82e057ca0d988b` |
+| Candidate digest | `120e90bbc0b96468144f5ee76a48021b7d079933d5574d41d41111db727deb26` |
+
+The measured body completed 60,000 real milliseconds. All 12 independent samples and 12 complete native sequences passed. Each sequence included a distinct mediated event, committed effect, settled receipt, fresh separately authorized read and a disjoint direct delivery. Three synthetic windows opened at offsets 0, 20,000 and 40,000 ms. The two handoffs and three additional within-window writer successions passed. No partial result from any previous run contributed. No modeled time is awarded.
+
+All entries below are milliseconds. Sample, work start and finish are offsets from the same unadjusted monotonic origin. Finish includes any required retirement proof. Margin is the remaining time before that interval's right boundary. Service covers admission through native confirmation.
+
+| Interval | Sample | Work start | Finish | Margin | Service |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 130 | 223 | 3193 | 1807 | 617 |
+| 2 | 5147 | 5199 | 7866 | 2134 | 521 |
+| 3 | 10128 | 10190 | 13404 | 1596 | 775 |
+| 4 | 15180 | 15243 | 18072 | 1928 | 640 |
+| 5 | 20134 | 20284 | 23118 | 1882 | 617 |
+| 6 | 25183 | 25255 | 27897 | 2103 | 659 |
+| 7 | 30127 | 30175 | 32487 | 2513 | 476 |
+| 8 | 35118 | 35169 | 37890 | 2110 | 635 |
+| 9 | 40102 | 40215 | 42441 | 2559 | 470 |
+| 10 | 45101 | 45142 | 47106 | 2894 | 512 |
+| 11 | 50123 | 50169 | 52810 | 2190 | 593 |
+| 12 | 55133 | 55192 | 58116 | 1884 | 778 |
+
+Worst time from scheduled start through proof was 3,404 ms. Least margin was 1,596 ms. Recorded 78 decisions, at most 13 in any generation, peak backlog one, zero capacity refusals and 4,259,184,640 bytes summed cgroup high-water marks. Concurrent memory usage was not measured by that sum. The trial reported 58,084 ms setup, 736 ms terminal verification, 4,091 ms removal and 122,911 ms overall including other overhead. The complete command with clock gate, independent checks and repeated builds took 293.23 seconds. Confirmed cleanup and no remaining scoped processes or containers.
+
+### Qualification replay and outstanding work
+
+On those exact three revisions the offline builds reproduced writer digest `afd77cfaaa1c380ff951cf83e9dba1d6320f00bad159d28a20eec727f2797a95`. The standard qualification runner passed 126 isolated tests (29 controls, 47 evidence, 41 fast, six trial signer, stop, deadline and retry) and seven installed drills. The drills verified commitment and fresh review, lost reply, revocation during preparation, recovery of the original receipt, authorized retry after proven absence, cold restore and replacement. Measured 2,651 ms and 31,615 ms to verified pause respectively. All 40 separate host checks passed (14 simulation, eight trial, five boundary, five clock, four in-flight clock and four response cases). The response suite took 45.181 seconds. Afterward the supplemental service remained disabled and inactive. Hyper-V was still synchronized. No scoped containers or holder processes survived.
+
+The previous clock hold is cleared on this boot. Mark only amendment task 2.5 for this exact timing trial. Keep T009 and T010 open. Evidence-only updates change the spec revision, so retain the frozen input identifiers above and recheck the exact candidate before any later qualification. The 60-second result cannot authorize the uninterrupted 1,440-second body.
+
+The installed trial is limited to twelve intervals. The current fixture allocates 17 visits per pair and its peer containers have a 600-second cutoff. The isolated writer target has a 350-second timeout. The measured removal alone cost 4,091 ms. No evidence establishes that a replacement set can be reconciled, fenced, fully destroyed, independently checked and succeeded by a freshly authorized set within the uninterrupted cadence. Measure that turnover before crediting any continuous run. Do not extend these deadlines or skip observations. The preflight checks of the 24-hour and 30-day bounds use fixture offsets. Independent real-deadline and abandonment proof for the amended disposal and export scenarios remains open. Preserve the separate response, recovery and authorization gates. No full simulation, actual day, human competence, site readiness, release admission, publication or deployment follows.

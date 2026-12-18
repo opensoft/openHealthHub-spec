@@ -15,7 +15,7 @@ Track completion below. See the [entry and trial evidence](../../../specs/015-pe
 - [ ] 2.2 Verify 60× schedule labels against measured 0, 480, 960 and 1,440 second boundaries. Reject accelerated clocks and changed safety deadlines, and verify the no-interaction entry point cannot invoke live controls.
 - [ ] 2.3 Verify three disjoint synthetic operators, separate participant, approval, observer, stop and backup controls, fresh bounded grants, old-key rejection and independent fencing. Show that denial by any required role prevents the corresponding effect.
 - [ ] 2.4 Verify installed native work and independent direct comparison under planned writer successions. Prove one effect per delivery, fresh read authority, no replay on uncertainty, and unchanged instance, custody, retention and clinical limits.
-- [ ] 2.5 Run the [timing trial](design.md) with 12 complete intervals, intra-window writer turnover and two planned early handoffs. Inspect worst-case cost and positive margin for every interval. Hold on any missing proof. Give the trial zero simulation credit.
+- [x] 2.5 Run the [timing trial](design.md) with 12 complete intervals, intra-window writer turnover and two planned early handoffs. Inspect worst-case cost and positive margin for every interval. Hold on any missing proof. Give the trial zero simulation credit.
 
 ## 3. Automated operator drills and measured qualification
 
