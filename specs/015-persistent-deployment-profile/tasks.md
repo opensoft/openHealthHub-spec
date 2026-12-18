@@ -23,7 +23,7 @@
 
 **Independent test** Exclude a second writer and compare committed native effects, uncertain replies and separately authorized reads through turnover.
 
-- [ ] T007 [US2] Fail succession, restart, fresh vote, historical withdrawal, retry, replay and version cases in code/persistent/test_exchange.py [FR-003, FR-004, FR-005, FR-006, SC-002]
+- [x] T007 [US2] Fail succession, restart, fresh vote, historical withdrawal, retry, replay and version cases in code/persistent/test_exchange.py [FR-003, FR-004, FR-005, FR-006, SC-002]
 - [ ] T008 [US2] Implement witnessed single-writer turnover in code/durable-delivery/src/bin/persistent/main.rs and verify native evidence and release rechecks in code/persistent/exchange.py [FR-003, FR-004, FR-005, FR-006, SC-002]
 
 ## User Story 3 (P2) · Continuous measurement and retention
