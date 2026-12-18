@@ -41,3 +41,33 @@ For 015 ran a separate external canary probe with the pinned runtime and inherit
 Across modes verified 35 distinct generated role keys. Probed vault, issuer, signer, installer, editor, approver, operator, both participants, receiver, witness, writer, stop authority, backup and two controls in separate processes. Each used an isolated unprivileged runtime with 768 MiB memory, no additional swap, PID limit 256, no persistent logging, no external network and private no-execute tmpfs. The canary recorded the original boot clock before setup. Copy and restore preserved the original start and deadline. Verified the earlier expiry than a new copy, rollback refusal and removal boundaries at teardown, 24 hours and day 30. Confirmed zero scoped remnants. These short probes check the environment only. No product turnover, fault recovery, attendance or endurance credit is claimed.
 
 All entry gates passed for the unchanged inherited baseline. Recheck changed inputs and applicable probes before their first use.
+
+## T004 · Unchanged regression baseline
+
+After entry commit `213c72df5cc316baaf358d0c05e169c4d1bab9f2`, reproduced 1,075 distinct inherited checks under [014 counting rules](../014-exchange-operations/evidence.md) on unchanged code `8cd3c3b700ad2bc496fe96891e50054d26d25513`. No required group skipped. Repetitions, diagnostics and isolation probes receive no extra credit. No new behavior or new implementation preceded this result.
+
+| Group | Distinct checks | Evidence |
+|---|---:|---|
+| Through recovery with current trace suite | 740 | Private 54, Rust 39, launchers 2, delivery 44, exchange 24, native 11, administration 35, assessment 132, HTTP 16, screen 19+10+18+24+30+11, participant 45+8, trace and paths 37+2+1, fixture 9+36+5+16, installed 18, recovery 1+4+18+6+55+1+1+8 |
+| Distribution | 107 | 100 public, workflow, compiler, administration install, two-target comparison and three lifecycle checks |
+| Upgrade | 137 | Workflow, 124 public, nine isolated migrations, one build comparison and two installed groups |
+| Operations | 91 | 83 public, workflow, two guide checks, one reproducibility comparison and four installed incidents |
+
+Used the [private procedure](../005-exchange-administration/private-check.md), [009](../009-participant-opt-in/quickstart.md), [010](../010-installed-peer-exchange/quickstart.md), [011](../011-exchange-recovery/quickstart.md), [012](../012-exchange-package/quickstart.md), [013](../013-exchange-upgrades/quickstart.md) and [014](../014-exchange-operations/quickstart.md) commands with feature selection fixed at 015. Replayed the predecessor trace command on a volatile Git archive of the original 014 specification. Independently verified all 244 Git blob identities. All 37 trace tests passed and 204 distinct references matched. The unmodified validator on 015 exited with `missing feature inventory` because it closes the feature list at 014. Keep this separate from the baseline. Add executable tests before extending the validator and retain its exact 014 checks.
+
+### Interruptions and recovery of the validation environment
+
+The first operator rehearsal did not produce an accepted report. One retry left a created, never-started station. Verified its exact random name, image, label, PID zero, empty start history, no bind mounts and no network before removing that station alone. A later attempt reported a cleanup hold. Independent removal checks passed. Diagnostics isolated a freshness refusal at `code/operations/stations.py` line 130. The observer handoff must take less than one second after receipt. Four isolated probes exceeded that bound. Linux-only PATH improved CLI latency, but an installed diagnostic still measured 1.908 seconds at one handoff. No deadline or signed input was altered. Diagnostic sessions receive no credit.
+
+The host restarted during an earlier test batch. Rechecked the project mount, original Docker engine and image records, both upstream assemblies and all 002 preservation records. Repeated strict validation, runtime, observer, participant and browser probes and the interrupted groups. Retained release images matched. The independent 010 observer rejected a rebuilt exchange image whose Docker layers had changed. Compared exact installed package lists, configuration, executable, libseccomp, gate and fixture hashes with the retained inputs. Verified both rebuilt image layers on repetition and normal and abandoned cleanup before repeating the installation from the beginning.
+
+| Rebuilt test image | Inventory SHA-256 | Repeated RootFS SHA-256 |
+|---|---|---|
+| Exchange | `46a2a817d44f07963c76153612671109c5bebc6357929ebce0e990f324dfcfc7` | `385549f64d7fa7ced416a71f77b3b9ed63a85a63772d4af5b26b881834004176` |
+| Recovery | `6e3b850e8c28b53b6677d0e2a2bcfc0bccadadf98b4b73c716756edde19c62a6` | `31aa4bed55fbc43c588ecceefac0f32d7fd41890e48e7a4394f43d701b328fc4` |
+
+### Independent readback
+
+- OpenEMR 8.6.0 remained ineligible, zero targets. All 11 installed browser and 16 HTTP cases passed. The independent 010 observer checked all nine running containers in each of four installations. The wrapper completed in 659.355 seconds. All eight installed recovery cases passed across groups of five, two and one.
+- Rebuilt from each original source twice with the pinned offline builder. Compared exact archive bytes with the retained originals. Used separate synthetic signing for the new comparisons. No old approval replaced or reissued. Verified all 129 crate hashes and both optimized binaries. All 11 distribution scenarios and 10 upgrade scenarios passed. A different signer on identical bytes was refused. Four upgraded targets reopened 21 boundaries each and verified revocation or single-path return.
+- Ran the original signed `python3 -IB intake.py "$PEERS" < approval.json` separately and verified the fresh report with `code/operations/evidence14.py`. All four incidents passed in 246.3 seconds, including receipt reconciliation in generation 2. Witness SHA-256 `e1772bef49c8d20edc1319315978f35e9fa849c5d542d0cc0eab330893c8d55e`. No scoped containers remained. Timing sensitivity on a busy host remains a risk. This supplies no 015 endurance or site evidence.

@@ -19,7 +19,7 @@ The [owner decisions](decision.md) cover ratification and local start. The [requ
 - [x] 3.1 Record locked strict OpenSpec validation of this change and all changes. Recheck Spec Kit integrity, manifest, workflows, peer and schema pins, mapping, private inputs, approved 012–014 releases, images and complete dependency inventories against independent sources.
 - [x] 3.2 Apply the [inherited entry checks](../verify-installed-peer-exchange/gates.md) to the baseline and independently verify every proposed synthetic topology. Retain proof of role separation, fresh trust, loopback, blocked egress, resource bounds, clocks, browser isolation, no host mounts and no shared or live resources.
 - [x] 3.3 Verify independent normal and abandoned cleanup, oldest-copy deadlines, safe turnover, observer loss, external fencing and watchdog removal using preflight probes. Stop on any gap. Recheck new or changed inputs before their first use.
-- [ ] 3.4 Only after all entry gates pass, reproduce the 1,075-check local baseline with no skipped required coverage. Reconcile the inherited groups independently. For every new behavior or correction record a failing executable assertion before implementation and later pass that same assertion.
+- [x] 3.4 Only after all entry gates pass, reproduce the 1,075-check local baseline with no skipped required coverage. Reconcile the inherited groups independently. For every new behavior or correction record a failing executable assertion before implementation and later pass that same assertion.
 
 ## 4. Evidence for the new profile
 
