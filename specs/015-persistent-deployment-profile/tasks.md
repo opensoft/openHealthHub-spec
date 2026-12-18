@@ -8,8 +8,8 @@
 
 ## Foundation
 
-- [ ] T002 Record separate read-only analysis, locked strict validation, protected inputs and dependency inventories in spec/specs/015-persistent-deployment-profile/analysis.md and spec/specs/015-persistent-deployment-profile/evidence.md [FR-001, FR-011]
-- [ ] T003 Verify all inherited and new runtime boundaries, clocks, loss, external fencing, independent teardown and abandonment in spec/specs/015-persistent-deployment-profile/evidence.md before testing [FR-002, FR-008, FR-010]
+- [x] T002 Record separate read-only analysis, locked strict validation, protected inputs and dependency inventories in spec/specs/015-persistent-deployment-profile/analysis.md and spec/specs/015-persistent-deployment-profile/evidence.md [FR-001, FR-011]
+- [x] T003 Verify all inherited and new runtime boundaries, clocks, loss, external fencing, independent teardown and abandonment in spec/specs/015-persistent-deployment-profile/evidence.md before testing [FR-002, FR-008, FR-010]
 - [ ] T004 Reproduce and reconcile all 1,075 inherited local checks including installed scenarios without skips in spec/specs/015-persistent-deployment-profile/evidence.md [FR-011, SC-005]
 
 ## User Story 1 (P1) · Trusted disabled start
