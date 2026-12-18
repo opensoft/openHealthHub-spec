@@ -38,13 +38,9 @@ Commit opaque references and immutable event, message and delivery identities. C
 
 A receipt cannot authorize a facts read. Require a new scoped request and current patient consent, confirm exact lineage and finality and recheck before releasing facts transiently to the practice. The chart owns assertions. The practice owns review, holds, release and submitted history. The hub creates no diagnosis, charge or claim. Refuse rebinding and retain irreversible retirement. Historical withdrawal requires a distinct grant for the exact previously published identity. Pause overrides it.
 
-### PD5 · Measure a day without retaining a day of disposable state
+### PD5 · Measure the automated synthetic simulation
 
-The proposed minimum workload uses one uninterrupted 86,400-second run measured by an independent monotonic clock. Use three consecutive eight-hour synthetic windows, each with fresh authorization and an independently recorded end. Staff at least one full attended window. The other two may use independently controlled synthetic role holders. They confer no unattended site rights. The service remains observable across handoffs. The control path uses separate events.
-
-Require at least one new mediated commitment, verified receipt and distinct authorized practice read per five-minute interval throughout the run. This gives 288 independently verified sequences. Track maximum latency, backlog, resource use, saturation and capacity refusals. A faster clock, idle-only run, combined shorter runs, a monitoring gap that hides an interval or an unexplained restart invalidates the result. Measure deliberate interruptions in separate drills. No site throughput promise follows.
-
-Use fresh synthetic data sets within the same running installation. Before the earliest expiry, close the outgoing set, settle and compare every effect, verify the handoff, destroy its data, credentials and backups and prove old inputs are unusable. Start the next set under a distinct trust domain. Keep only sanitized aggregate counts and timing across sets. Keep durable fencing and reconciliation evidence for each active set until verified closure. Never rely on reusing expired records. Test durable reopen and stale recovery within a set. Independently verify the lifetime of every copy, including setup time. A single day-long ledger would exceed the existing limit once setup and removal are counted.
+The [ratified design](../amend-015-synthetic-qualification/design.md) and [PD5 replacement](../amend-015-synthetic-qualification/specs/persistent-deployment-profile/spec.md) govern this exercise. Use real independent timing for a zero-credit timing trial followed, only on a complete pass, by one 1,440-second run. Compress labels alone. Require authentic effects, three independent simulated holders, verified turnover, real retention and automated disruption exercises. No person, manual channel or automated assertion of human attendance is a synthetic input.
 
 ### PD6–PD7 · Observe independently and recover paused
 

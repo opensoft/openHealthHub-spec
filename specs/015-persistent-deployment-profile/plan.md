@@ -8,7 +8,7 @@ Qualify one separately signed private profile. A persistent installation supervi
 
 ## Technical Context
 
-Use the existing pinned Rust toolchain and PostgreSQL 15 for the independent exchange, Frappe for separate administration, Python for local packaging and observation, and the locked browser and installed peer images. Use isolated Linux amd64 processes, volatile private storage, mutual authentication, independent clocks and external watchdogs. The future VM is a design target only. One synthetic pair plus a disjoint direct comparison and inherited tenant isolation. Retain 240 seconds and 64 decisions per sender. Sample every five seconds. Measure 288 five-minute intervals over one day and recover to verified pause within one hour. Use locked Cargo and Python tests, installed peer comparisons and independent controlled failure drills.
+Use the existing pinned Rust toolchain and PostgreSQL 15 for the independent exchange, Frappe for separate administration, Python for local packaging and observation, and the locked browser and installed peer images. Use isolated Linux amd64 processes, volatile private storage, mutual authentication, independent clocks and external watchdogs. The future VM is a design target only. One synthetic pair plus a disjoint direct comparison and inherited tenant isolation. Retain 240 seconds and 64 decisions per sender. Sample every five seconds. After the [amended feasibility gate](../../openspec/changes/amend-015-synthetic-qualification/design.md), measure 288 complete installed five-second intervals over 1,440 real seconds and recover separately to verified pause within one real hour. Use locked Cargo and Python tests, installed peer comparisons and independent controlled failure drills.
 
 ## Constitution Check
 
@@ -28,8 +28,8 @@ In `spec/specs/015-persistent-deployment-profile` see [research](research.md), [
 
 ## Delivery and validation
 
-After ordered entry and complete baseline, start with signed intake and refusal before mutation. Then prove exclusive succession, revocation races and independently verified native effects. Verify retention and observation controls before attempting a full day. Exercise disruptions separately, including partial upgrades and rollback. Require approved compatible input or safe shutdown. Complete local specialist review and independent assessment. Revalidate exact candidates after any fix. Hosted validation, coordinated assembly pins and admission require separate authority.
+After ordered entry and complete baseline, start with signed intake and refusal before mutation. Then prove exclusive succession, revocation races and independently verified native effects. Verify retention and observation controls before attempting the automated simulation. Exercise disruptions separately, including partial upgrades and rollback. Require approved compatible input or safe shutdown. Complete local specialist review and independent assessment. Revalidate exact candidates after any fix. Hosted validation, coordinated assembly pins and admission require separate authority.
 
 ## Complexity Tracking
 
-Independent custody, witness, observer and external fencing avoid circular proof after a restore. The supervisor cannot authorize delivery. Preserve deadlines across copies and allow only verified set closure. A missing staffed shift, unapproved receipt lookup or absent site decision cannot be inferred from local tests. The only workflow exception is Brett's 015 checkout reuse with exact 002 restoration.
+Independent custody, witness, observer and external fencing avoid circular proof after a restore. The supervisor cannot authorize delivery. Preserve deadlines across copies and allow only verified set closure. A missing site attendance record, unapproved receipt lookup or absent site decision cannot be inferred from local tests. The only workflow exception is Brett's 015 checkout reuse with exact 002 restoration.

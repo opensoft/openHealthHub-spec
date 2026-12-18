@@ -33,3 +33,9 @@ All 17 requirement and outcome identifiers covered (100%). 17 ordered tasks, two
 ## Next action
 
 Proceed to input and topology verification. Do not run any suite before sign-off. Record baseline and each observed test failure before the corresponding implementation. Keep attendance, time, installed evidence, independent assessment, review, publication and admission open.
+
+## Amendment review · 18 December 2026
+
+Recorded after read-only analysis of the revised artifacts on the 015 selection. Prerequisites returned research, model, contract, quickstart and tasks. Reviewed the amended source and 37 ordered scenarios against the matrix, 12 FR and five SC identifiers, all 17 tasks, dependencies and constitution I–V. All identifiers have task coverage. Both simulation durations, handoffs and clocks agree. No unresolved specification conflict. The original attended evidence and retired launchers supply no credit.
+
+The current executable trace check still pins the original 31 scenarios. Reopen it with an observed failure after the entry gates. Recheck the original 204 references. The new five-second workload is unproven. T010 stays open until the trial, independent drills and full simulation pass. Any infeasible bound requires a hold.

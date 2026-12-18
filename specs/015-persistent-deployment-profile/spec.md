@@ -6,6 +6,11 @@
 
 ## Clarifications
 
+### 18 December 2026 · Automated qualification
+
+The [ratified amendment](../../openspec/changes/amend-015-synthetic-qualification/decision.md) governs US3 and related response evidence. Use one real minute per modeled hour for display only. Five-second sampling, 30-second stalls, expiry, 240-second and 64-decision writer bounds, 3,600-second recovery and all disposal limits retain real units. Authority expires at the earliest applicable cutoff. Use no enrollment, human interaction, scheduling or live signature. The following original clarification is historical where superseded.
+
+
 ### Session 2026-12-17
 
 The [ratified design](../../openspec/changes/add-persistent-deployment-profile/design.md) supplies the distinctions needed for planning. Turnover can preserve a continuously measured installation. It cannot reset an instance or extend an expired grant. A service restart in a recovery drill is separate from endurance. The timed endpoint is verified pause. A receipt authorizes no read. Only a separately approved site could authorize live use. No new owner choice was needed.
@@ -32,14 +37,14 @@ Both participants need one authorized effect and a separate fresh review even as
 2. **Given** a lost reply, **when** original committed evidence is uncertain, **then** hold without resend or fallback. A separate read requires fresh permission even after confirmed receipt.
 3. **Given** a changed link or revocation, **when** work arrives, **then** refuse rebinding. Only separately approved historical withdrawal for an exact previously published identity can proceed while unpaused.
 
-### User Story 3 - Account for an entire day (Priority: P2)
+### User Story 3 - Verify automated operation through shift changes (Priority: P2)
 
-The operator needs a real day of measured transfers and verifiable disposal. A partial timeline could conceal missing work or expired data.
+Operators need repeatable evidence that a synthetic installation preserves authority, native outcomes and disposal through automated handoffs. Site attendance is a separate decision.
 
-**Independent test** Inspect an independently timed day and reject a shortened timeline, skipped interval, missing attendance or retained prior set.
+**Independent test** Require a zero-credit feasibility trial, then inspect the independently timed simulation and reject shortened, missing, overlapping or held outcomes and any substitution for site evidence.
 
-1. **Given** one installation, **when** three consecutive authorized eight-hour windows complete, **then** each five-minute interval proves new mediated work, receipt and fresh review read.
-2. **Given** attendance loss, a gap or expired trust, **when** the path is evaluated, **then** fence delivery and withhold endurance credit for missing evidence.
+1. **Given** one installation, **when** three consecutive 480-second synthetic windows complete, **then** each of 288 real five-second intervals proves distinct authorized native work, receipt, fresh read and disjoint comparison.
+2. **Given** lost control, a gap or expired trust, **when** the path is evaluated, **then** deny, fence and invalidate the run.
 3. **Given** turnover or an abandoned run, **when** the earliest deadline arrives, **then** independently confirm disposal. Missing obligations remain qualification failures.
 
 ### User Story 4 - Stop and recover safely (Priority: P2)
@@ -75,7 +80,7 @@ Expired or stale identities, parallel writers, withdrawal during pause, foreign 
 - **FR-004** Recheck both opt-ins, binding, current link and scope before every effect. Require an independent publisher and resume decision. Pause overrides every grant.
 - **FR-005** Preserve reference identity and order. Settle only against exact native evidence. Permit bounded explicit retry only after proven absence. Keep contradictory outcomes held.
 - **FR-006** Require separate fresh review authority, consent, lineage, finality and versions. Reject retired sources, reuse and rebinding. The chart owns assertions. Only the practice reviews, holds and releases work.
-- **FR-007** Require a single independently measured day, fresh window decisions and continuous operator attendance for at least one entire window. Detect every missing interval and report capacity and timing.
+- **FR-007** Require the installed timing trial and one uninterrupted automated simulation with three independent synthetic operators, fresh decisions and distinct turnover. Detect every missed sample or native outcome. Report actual timing, load, capacity and disposal separately from modeled time.
 - **FR-008** Alert on lost dependencies, stale observation, stalled work and failed cleanup. Verify independent acknowledgement, backup escalation and emergency stop.
 - **FR-009** Require a timed return to a usable, reconciled paused state, verified previous-sender exclusion and separately authorized single-path handback.
 - **FR-010** Track every data class against approved schedules. Prove original destruction deadlines despite restore or abandonment. Exclude facts from hub storage and private content from reports.
@@ -84,7 +89,7 @@ Expired or stale identities, parallel writers, withdrawal during pause, foreign 
 
 ### Key Entities
 
-- **Installation and window** identify the release, permitted binding, current roles, deadlines and attendance.
+- **Installation and window** identify the release, permitted binding, current roles, real deadlines, synthetic window and observed authority. Site attendance remains separate.
 - **Instance and handoff** tie each bounded authority to the latest generation, outstanding work and retirement evidence.
 - **Delivery and review** bind a notification to a committed effect and a distinct, single-use read.
 - **Evidence and policy** tie independent observations, retention obligations and decisions to the exact candidate.
@@ -95,10 +100,10 @@ Expired or stale identities, parallel writers, withdrawal during pause, foreign 
 
 - **SC-001** Zero admissions on startup and zero grants or durable changes on invalid setup. Reject every untrusted, substituted or conflicting identity in the approved scenarios.
 - **SC-002** At most one active sender and one committed effect per delivery. Zero lost acknowledged effects after reconciliation, foreign effects, duplicate commitments or unauthorized disclosures.
-- **SC-003** All 288 five-minute intervals pass across 86,400 continuous seconds, with three fresh window decisions, at least eight continuously attended hours and zero missed disposal deadlines.
+- **SC-003** Require a 60-second zero-credit trial with 12 complete intervals, writer succession and handoffs at 20 and 40 seconds. Require 288 complete intervals and samples over 1,440 continuous real seconds, three independent automated windows, separate response scenarios and zero missed disposal deadlines.
 - **SC-004** Detect loss on five-second sampling, unknown work after two misses and stalls at 30 seconds. Clear only after two healthy samples. Complete every qualifying recovery within 3,600 seconds of the first independent failure observation.
-- **SC-005** All 31 scenarios have independent evidence or an explicit open status. Any open mandatory scenario, missing decision or unresolved finding blocks the corresponding acceptance. No live authorization follows.
+- **SC-005** All 37 scenarios have independent evidence or an explicit open status. Any open mandatory scenario, missing decision or unresolved finding blocks the corresponding acceptance. No live authorization follows.
 
 ## Assumptions
 
-Use generated parties and synthetic substitutes only. The pilot pair and region have no assigned real counterparts. A synthetic policy cannot supply site retention authority. Required attendance and independent assessment must be demonstrated. No prior exception is inherited.
+Use generated parties and synthetic substitutes only. No synthetic schedule, role or simulation can establish real retention policy, 24-hour endurance, human attendance, operator competence or site readiness. Require distinct review and site evidence.

@@ -12,7 +12,7 @@ The signed 0.14.0 package proves that operators can install, observe, recover an
 - Separate the lifetime of durable state from the authority to act. Keep short, bounded grants, explicit publication and independent resume. Require a fresh decision at each operation and effect, including after a restart or key rotation.
 - Carry reference notifications from one synthetic openChart to openPractice pair. Verify native receipts and exercise a separately authorized fresh facts read for practice review. Compare with a disjoint direct control and prove foreign-scope denial.
 - Model Opensoft vault and issuer custody, independent signing and participant-controlled grants. Map each data class to approved site schedules. Keep unknowns visible and block site use until resolved.
-- Demonstrate an attended eight-hour window, a continuous 24-hour synthetic endurance run and recovery to independently verified pause within 60 minutes. Preserve the lifetime limits on each disposable ledger, key and backup.
+- Demonstrate the [ratified automated 015 simulation](../amend-015-synthetic-qualification/decision.md) with three 480-second windows in 1,440 real seconds. Exercise automated response separately and require independently verified pause within 60 real minutes. Preserve the lifetime limits on each disposable ledger, key and backup.
 - Deliver an evidence packet separating synthetic acceptance, open site prerequisites, installation and route activation. Seek verified SonarCloud results. An unavailable optional check requires separate approval of equivalent evidence.
 
 ## Capabilities

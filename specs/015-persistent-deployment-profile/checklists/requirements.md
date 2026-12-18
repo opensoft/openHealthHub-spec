@@ -18,7 +18,7 @@
 - [x] All 31 acceptance scenarios are linked by reference.
 - [x] Conflicts, uncertain outcomes, privacy and custody failures are explicit.
 - [x] Synthetic qualification excludes actual sites, billing and deployment.
-- [x] Dependencies include fresh authority, attendance and independent evidence.
+- [x] Dependencies include fresh authority, automated operation, independent evidence and separate site attendance.
 
 ## Feature readiness
 

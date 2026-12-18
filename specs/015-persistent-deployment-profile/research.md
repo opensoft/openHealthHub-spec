@@ -16,6 +16,6 @@ In `code/durable-delivery/src/lib.rs` a calculated expected proof can check cons
 
 ## Observation, recovery and removal
 
-The five slots in `code/operations/receiver.py` and bounded instance counters in `monitor.py` cannot establish day-long service. Keep a separate installation clock and observation stream. Count per-generation work separately from interval totals. Separate interruption drills from the continuous run. Synthetic clocks can exercise boundary logic only. A staffed shift and uninterrupted day must be observed.
+Keep separate scheduled, observed and modeled elapsed times. New workload every five seconds requires independent proof on prepared private peers. Prior 66–74 second setup-through-teardown results cannot prove that cadence. Test succession within a 20-second trial window with all costs measured. Block on failure. Retain cold setup and independent teardown separately.
 
-Use independent removal canaries and real teardown checks alongside the controlled boundaries in `code/ci/retention.py` and `code/installed/abandon.py`. A single ledger kept for the full day would exceed the oldest-copy limit with setup and cleanup. Close and destroy sets under the same observer, with independent trust for the next set. Recover to witnessed pause and reconcile before a separate resume. Keep site-specific evidence open.
+The 24-minute simulation cannot prove long-duration reliability. Retain real retention and abandonment checks, earliest-copy expiry, separate trust at set change and independent verified closure. Clock fixtures test rejection only.

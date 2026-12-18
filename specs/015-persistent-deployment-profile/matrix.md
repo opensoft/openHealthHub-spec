@@ -20,9 +20,15 @@ Each row follows the [ratified scenarios](../../openspec/changes/add-persistent-
 | PD4.4 | New review request | FR-005, FR-006, SC-002 | T007–008 | Independent peer, receipt and fresh read histories | Open |
 | PD4.5 | Historical withdrawal | FR-005, FR-006, SC-002 | T007–008 | Independent peer, receipt and fresh read histories | Open |
 | PD4.6 | Ineligible source or version | FR-005, FR-006, SC-002 | T007–008 | Independent peer, receipt and fresh read histories | Open |
-| PD5.1 | Full day of measured work | FR-007, SC-003 | T009–010 | Monotonic day, windows, attendance and 288 intervals | Open |
-| PD5.2 | No artificial endurance credit | FR-007, SC-003 | T009–010 | Monotonic day, windows, attendance and 288 intervals | Open |
-| PD5.3 | Shift change or loss of attendance | FR-007, SC-003 | T009–010 | Monotonic day, windows, attendance and 288 intervals | Open |
+| PD5.1 | Full day of measured work | FR-007, SC-003 | T009–010 | Three windows and 288 measured native intervals | Open |
+| PD5.2 | No artificial endurance credit | FR-007, SC-003 | T009–010 | Reject gaps, replay, clock and evidence substitution | Open |
+| PD5.3 | Shift change or loss of attendance | FR-007, SC-003 | T009–010 | Withdraw simulated authority and prove fencing and retirement | Open |
+| PD5.4 | Feasible native cadence | FR-007, SC-003 | T009–010 | Twelve complete trial intervals, positive margin and two handoffs | Open |
+| PD5.5 | Authority, clinical and clock isolation | FR-007, SC-002 | T007–010 | Generation, limits, consent, current binding and native effects | Open |
+| PD5.6 | Automated alert, acknowledgement and escalation | FR-008, SC-004 | T011–012 | Independent incident delivery, primary and backup receipts | Open |
+| PD5.7 | Automated independent pause and recovery | FR-009, SC-004 | T011–012 | Actual failure-to-pause clock and reconciled exclusive writer | Open |
+| PD5.8 | Automated closure and disposal | FR-010, SC-003 | T009–010 | Oldest-copy deadlines and verified absence | Open |
+| PD5.9 | Evidence cannot become human or site proof | FR-011, SC-005 | T013–014 | No real-day, attendance or site substitution | Open |
 | PD6.1 | Unavailable dependency or missing samples | FR-008, SC-004 | T011–012 | Receiver samples, independent alerts and fencing | Open |
 | PD6.2 | Stall and recovery | FR-008, SC-004 | T011–012 | Receiver samples, independent alerts and fencing | Open |
 | PD6.3 | Independent stop and escalation | FR-008, SC-004 | T011–012 | Receiver samples, independent alerts and fencing | Open |

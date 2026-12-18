@@ -28,24 +28,24 @@
 
 ## User Story 3 (P2) · Continuous measurement and retention
 
-**Independent test** Reject a missing interval, attendance gap or old copy. Verify three windows and every required native result against an independent clock.
+**Independent test** Reject missed intervals, loss of control or retained copies. Verify every native result and shift boundary independently.
 
-- [x] T009 [US3] Fail incomplete days, missing attendance, unsafe turnover, leaked markers and policy gaps in code/persistent/test_endurance.py [FR-007, FR-010, SC-003]
-- [ ] T010 [US3] Implement measurement and copy controls in code/persistent/endurance.py and code/persistent/retention.py and record real day and removal evidence in spec/specs/015-persistent-deployment-profile/evidence.md [FR-007, FR-010, SC-003]
+- [ ] T009 [US3] Fail cadence, unsafe turnover, missing native receipts, false credit, leaked markers and policy gaps in code/persistent/test_simulation.py and code/persistent/test_endurance.py [FR-007, FR-010, SC-003]
+- [ ] T010 [US3] Implement automated trial, measured qualification, turnover and disposal under code/persistent/simulation.py and code/persistent/retention.py and record independent evidence in spec/specs/015-persistent-deployment-profile/evidence.md [FR-007, FR-010, SC-003]
 
 ## User Story 4 (P2) · Independent stop and recovery
 
 **Independent test** Remove primary response and storage. Observe backup escalation, externally fenced pause, clean restoration and exclusive handback.
 
-- [x] T011 [US4] Fail missing and stale alerts, unconfirmed stop, stale restore, timeout and rollback in code/persistent/test_recovery.py [FR-008, FR-009, SC-004]
-- [x] T012 [US4] Implement receiver escalation and timed reconciled recovery in code/persistent/recovery.py and verify independent failure drills in spec/specs/015-persistent-deployment-profile/evidence.md [FR-008, FR-009, SC-002, SC-004]
+- [ ] T011 [US4] Fail missing and stale alerts, unconfirmed stop, stale restore, timeout and rollback in code/persistent/test_recovery.py [FR-008, FR-009, SC-004]
+- [ ] T012 [US4] Implement receiver escalation and timed reconciled recovery in code/persistent/recovery.py and verify independent failure drills in spec/specs/015-persistent-deployment-profile/evidence.md [FR-008, FR-009, SC-002, SC-004]
 
 ## User Story 5 (P3) · Evidence and decisions
 
 **Independent test** Replace one candidate input, omit a required result and remove one site decision. Verify each affected disposition stays blocked.
 
-- [x] T013 [US5] Fail readiness substitution, skipped coverage and implicit permission in code/persistent/test_readiness.py and missing trace coverage in spec/ci/test_persistent.py [FR-011, FR-012, SC-005]
-- [x] T014 [US5] Implement distinct evidence decisions in code/persistent/readiness.py and scenario coverage checks in spec/ci/trace.py [FR-011, FR-012, SC-005]
+- [ ] T013 [US5] Fail readiness substitution, skipped coverage and implicit permission in code/persistent/test_readiness.py and missing trace coverage in spec/ci/test_persistent.py [FR-011, FR-012, SC-005]
+- [ ] T014 [US5] Implement distinct evidence decisions in code/persistent/readiness.py and scenario coverage checks in spec/ci/trace.py [FR-011, FR-012, SC-005]
 
 ## Verification
 
@@ -58,3 +58,7 @@
 T001 through T004 are sequential gates. The first independently useful increment is US1. US2 requires US1. US3 and US4 share the verified US2 base. Prove independent stop and disposal before the long run. US5 can check missing evidence independently. T015 needs all five stories, followed by T016 and T017 in order. No release, merge or deployment follows automatically.
 
 Within each story use a failing assertion before its corresponding behavior, verify new inputs before use and rerun that assertion unchanged. Parallel inspections can compare signature and role evidence in US1, chart and practice histories in US2, interval and retention totals in US3, receiver and witness records in US4 and trace and site lists in US5. Keep execution serialized where a clock, writer or checkout is shared.
+
+## Amendment sequencing
+
+The [companion tasks](../../openspec/changes/amend-015-synthetic-qualification/tasks.md) refine these existing tasks. Reopened items require fresh evidence. Prior checks remain historical. Prove 2.1–2.5 and automated drills 3.1–3.3 before 3.4. Require all amended evidence before closing T010.
