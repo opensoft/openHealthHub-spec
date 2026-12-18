@@ -1,10 +1,10 @@
 # Owner review · Persistent deployment profile
 
-**17 December 2026 · Planning direction received · Ratification pending**
+**Ratified as written · 17 December 2026 · Implementation and deployment on hold**
 
 Brett selected **All A** in the deployment readiness conversation and requested a proposal only. He explicitly held implementation and deployment, required unchanged QA and exact restoration of 002. This table records the meaning of those planning choices.
 
-| Decision | Direction for the proposal | Proposed acceptance coverage |
+| Decision | Direction for the proposal | Ratified acceptance coverage |
 |---|---|---|
 | Q1 A | Prepare a local OpenSpec change for persistent operation. Qualify with synthetic inputs first. | PD1, PD9 |
 | Q2 A | Target a dedicated Opensoft-managed private Linux amd64 VM in a site-approved region. | PD1 |
@@ -16,13 +16,17 @@ Brett selected **All A** in the deployment readiness conversation and requested 
 | Q8 A | Seek verified SonarCloud results. Only an unavailable optional check can be considered for independently assessed equivalent evidence with separate approval. | PD9 |
 | Q9 A | Brett sponsors the effort. Opensoft coordinates operations. Each participant nominates its own decision makers. | PD9 |
 
-## What the owner is asked to decide
+## Owner ratification · 17 December 2026
 
-Review the [proposal](proposal.md), [design](design.md), [nine requirements and scenarios](specs/persistent-deployment-profile/spec.md) and [governance handoff](tasks.md) together with this record. Ratification would approve the scope and its acceptance criteria on the exact local specification revision. The decision is pending. Record any later answer against the full commit ID, with its date, scope and conditions. A commit or validation result cannot supply the decision.
+Brett Heap ratified feature 015 as written at local openHealthHub-spec commit `2e8695839521ebf339e2dd815c9d4b54a6fbfaa3`, effective 17 December 2026. The following is a transcription of his decision in the project conversation.
 
-**Proposed details requiring that decision** include the separate persistent supervisor with bounded service authority, an uninterrupted full-day run with synthetic turnover and measured workload, a private single-host reference topology and the precise recovery clock. These details make the choices above measurable. They have not been separately approved.
+> A. I ratify feature 015 as written at 2e8695839521ebf339e2dd815c9d4b54a6fbfaa3. Record my decision and rerun strict OpenSpec validation. Restore 002 exactly. Keep QA unchanged. Do not implement or deploy yet.
 
-**Separate holds** remain on Spec Kit execution, implementation, runtime tests, infrastructure or accounts, credentials, site contact, QA, access to real data, deployment, live routes, external publication, PRs, admission, merge and archive. No provider exception, existing worktree exception or receipt adapter approval is extended by this proposal. A future site decision must independently name the candidate, target, authorized parties, window and reversal conditions.
+The decision covers the [proposal](proposal.md), [design](design.md), [PD1–PD9 and all 31 acceptance scenarios](specs/persistent-deployment-profile/spec.md), [governance handoff](tasks.md) and planning record at that exact revision. It approves the separate persistent profile and its acceptance criteria. It closes gate 1.1 only.
+
+The scope includes a dedicated private Linux amd64 VM, a persistent supervisor with independently authorized service instances bounded by 240 seconds or 64 decisions, and synthetic qualification with verified turnover. The target is 24 continuous hours across three eight-hour windows, at least one attended, with a verified exchange and separate fresh read in each of 288 five-minute intervals. Recovery must reach independently verified pause within 60 minutes of the first independent failure observation. These are requirements for future qualification. No execution or passing result is recorded here.
+
+**Separate holds** remain on Spec Kit execution, implementation, runtime tests, infrastructure or accounts, credentials, site contact, QA, access to real data, deployment, live routes, external publication, PRs, admission, merge and archive. No provider exception, existing worktree exception or receipt adapter approval is extended by this ratification. A future site decision must independently name the candidate, target, authorized parties, window and reversal conditions.
 
 ## Frozen reference
 

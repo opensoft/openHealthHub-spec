@@ -1,10 +1,10 @@
 # Governance and handoff · Persistent deployment profile
 
-These gates are pending. The [planning decisions](decision.md) supply direction only. The [requirements](specs/persistent-deployment-profile/spec.md) and [design](design.md) govern one future Spec Kit handoff. Spec Kit owns executable work and sequencing.
+The [owner decision](decision.md) closes gate 1.1 only. All other gates remain pending. The [requirements](specs/persistent-deployment-profile/spec.md) and [design](design.md) govern one future Spec Kit handoff. Spec Kit owns executable work and sequencing.
 
 ## 1. Decision and scope
 
-- [ ] 1.1 Record the owner's decision on the exact proposed revision, date and scope. Verify that the record covers the separate profile, all nine requirements and 31 scenarios, including the endurance workload and turnover rules.
+- [x] 1.1 Record the owner's decision on the exact proposed revision, date and scope. Verify that the record covers the separate profile, all nine requirements and 31 scenarios, including the endurance workload and turnover rules.
 - [ ] 1.2 Obtain separate authorization to begin feature work. Verify the approved checkout arrangement and the prior 002 preservation inventory, with all site, QA, access and deployment holds recorded.
 - [ ] 1.3 Verify the 014 admission, three merged bases, both component pins, sorted tree digests, protected files and original 0.14.0 approval against the [frozen reference](decision.md). Stop on unexplained drift.
 
