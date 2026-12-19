@@ -21,15 +21,16 @@ Use the approved clean 015 checkouts and the entry checks above. In the specific
 From the assembly root supply the local verified bare peer directory as `PEERS`. Only use the approved offline images and pinned synthetic sources. Verify the four locked legs and the original gate and abandonment evidence before invoking the runner. Allow the real deadline and retry groups to finish.
 
 ```sh
+python3 -IB code/persistent/test_review.py
 python3 -IB code/persistent/test_qualification.py
 python3 -IBu code/persistent/qualify.py "$PEERS"
 ```
 
-The runner uses the selected Git revision, locked offline builds and private disposable targets. It checks target boundaries, watchdog expiry, tools and package inventory before loading the candidate. The installed drills use separate peer databases and compare independent observations. A missing observation, skipped test, substituted identity or cleanup failure holds the result. Check for surviving scoped containers after any interruption. Direct host discovery is unsuitable for these private database and peer tests. Record exact counts against the revision in [evidence](evidence.md). These runs supply no measured day, site permission or admission.
+Use `rotation.py` below for the complete automated sequence. Its standalone drill step uses the selected clean assembly, spec and code revisions, locked offline builds and private disposable targets. It checks target boundaries, watchdog expiry, tools and package inventory before loading the candidate. The installed drills use separate peer databases and compare independent observations. A missing observation, skipped test, substituted identity or cleanup failure holds the result. Check for surviving scoped containers after any interruption. Direct host discovery is unsuitable for these private database and peer tests. Record exact counts against the revision in [evidence](evidence.md). These runs supply no measured day, site permission or admission.
 
 ## Recovery and turnover procedure
 
-The default qualification command above now includes the PD6 and PD7 drills. The fault is confined to an exact ephemeral target identified by the test harness. It includes an immediate database interruption and a separate simulated writer-host loss during staging. The replacement is a new container on the same kernel. PostgreSQL system identity and Linux boot identity remain authenticated inputs. A physical reboot or migration across kernels requires separate evidence. Do not modify the boot binding to make a restore pass.
+The standalone qualification command above includes the PD6 and PD7 drills. The fault is confined to an exact ephemeral target identified by the test harness. It includes an immediate database interruption and a separate simulated writer-host loss during staging. The replacement is a new container on the same kernel. PostgreSQL system identity and Linux boot identity remain authenticated inputs. A physical reboot or migration across kernels requires separate evidence. Do not modify the boot binding to make a restore pass.
 
 Verify the old container is absent before loading the copy. Require a current witness, matching source and practice histories, two live signed writer observations with an independently checked database lock and an approved, compatible return. The measured endpoint is verified pause. A subsequent single-use signed decision and the writer's signed acceptance prove the synthetic return. Treat a missed observation, lost lock, changed journal, later revocation, partial candidate or expired handback as a hold. Keep uncertain work held. Do not try the direct path as a fallback.
 

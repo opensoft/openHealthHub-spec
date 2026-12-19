@@ -64,6 +64,25 @@ def check_trace(feature, contract, requirements, criteria, stories):
     print(f"{feature.name} {len(coverage)} covered FR/SC, {len(rows)} mapped tasks, {stories} stories")
 
 
+def check_release_record(expected):
+    record = (PERSISTENT / "evidence.md").read_text(encoding="utf-8")
+    start = "## 015 release responsibilities and control evidence"
+    require(record.count(start) == 1, "015 release responsibilities")
+    section = record.split(start)[1].split("\n## ")[0]
+    responsibilities = [
+        "| Sponsor | Brett |",
+        "| Operations coordinator | Opensoft |",
+        "| Nominating authority | Each participant for its own decision makers |",
+    ]
+    rows = [line for line in section.splitlines() if line.startswith("|")]
+    require(rows[2:5] == responsibilities, "015 release responsibilities")
+    records = rows[7:]
+    matched = [re.fullmatch(r"\| (PD\d+\.\d+) \| (Local|Open) \| ([^|]+) \|", row)
+               for row in records]
+    require(all(matched) and [m[1] for m in matched] == [key for key, _ in expected]
+            and all(".py" in m[3] for m in matched), "015 release coverage")
+
+
 def check_persistent():
     source = ROOT / "openspec/changes/add-persistent-deployment-profile/specs"
     delta = (source / "persistent-deployment-profile/spec.md").read_text(encoding="utf-8")
@@ -86,6 +105,7 @@ def check_persistent():
     # Changes to assignments or status need explicit review alongside new evidence.
     planned = "7718d78cef477a4b38d1cb10f306e0b1ae146a1f6145f62de2facf236a743cd9"
     require(sha256(matrix.encode()).hexdigest() == planned, "changed 015 mapping")
+    check_release_record(expected)
     print("37 mapped scenarios, no qualification inferred")
 
 

@@ -580,7 +580,7 @@ The old opening fixture needed a dormant observer after `4db2f98`. Its updated a
 #### Separate gates
 
 - The fresh job ran 131 isolated checks without skips and all seven installed drills. They covered the original commit and fresh review, lost reply, revocation while prepared, recovered reply, explicit retry after proven absence, cold restore and failover including interrupted upgrade and handback. The measured recoveries were 1,402 ms and 25,896 ms to verified pause, each under the 3,600-second ceiling. No lost acknowledged effect or duplicate was observed.
-- Four automated response cases passed in 45.107 seconds. The cases exercised five-second sampling, two misses, stall at 30 seconds, authentic primary handling, backup escalation, invalid and stale responses, escalation failure and two healthy observations without automatic resume. Independent stop, pause, exclusive writer and reconciliation remained required.
+- Four automated response cases passed in 45.107 seconds. These four storage-response cases exercised primary handling, backup escalation, invalid and stale responses, escalation failure and two healthy observations without automatic resume. Separate evidence covers two missing five-second samples in `standby.py` and a 30-second eligible stall in `test_exchange.py`. Independent stop, pause, exclusive writer and reconciliation remained required.
 - Independent removal with early real deadlines, supervisor disconnect and silent supervisor passed in 8,732, 1,811 and 6,876 ms respectively. Fresh trust, original age, 24-hour and 30-day policy boundary checks ran separately from the early actual expiry checks. Control loss did not grant settlement authority. All drills through expiry took 737,511 ms including preparation.
 
 #### Zero-credit timing gate on the same inputs
@@ -634,3 +634,53 @@ Each of the 12 sets served 24 distinct native intervals. Only inert setup could 
 **Limits and remaining work.** This is one fully automated synthetic simulation. It supplies no staffed or 24-hour endurance proof, long-duration leak or drift measurement, real operator competence, elapsed day-30 aging, participant policy approval or site readiness. Retain only bounded aggregate test records. The subsequent evidence-only specification revision is distinct from the frozen inputs. Revalidate changed inputs at the appropriate gate. Final feature reviews, independent security assessment, hosted validation, final pins and admission remain separate. No change to QA, the direct path, released pins or deployment. The parent and companion remain open. Strict validation reports the existing archive dependency on the unarchived parent.
 
 On the frozen inputs, 42 qualification, 55 day-control and eight handoff tests passed separately from the 69 focused and four response tests. All 49 specification checks passed. Trace coverage mapped 17 requirements and criteria, 17 tasks and five stories. Both changes and all 13 OpenSpec items passed strict validation. Manifest, component pins, naming and 10 Spec Kit core hashes passed. This closes the local T009–T010 evidence for the measured synthetic scope. The owner admission gate remains open.
+
+## 015 release responsibilities and control evidence
+
+| Responsibility | Holder |
+|---|---|
+| Sponsor | Brett |
+| Operations coordinator | Opensoft |
+| Nominating authority | Each participant for its own decision makers |
+
+This register supersedes the 31-scenario inventory for current qualification. The [reviewed plan](matrix.md) stays fixed. Local means a named local exercise or assertion exists. Open indicates a dependency beyond that exercise. Neither is a release pass. Use the run-specific records below for exact revisions, executions and limitations. All test paths are relative to `code/persistent/` unless specified.
+
+| Scenario | Evidence boundary | Exercise or remaining requirement |
+|---|---|---|
+| PD1.1 | Local | test_profile.py and enrollment.py check disabled intake, inventory and separate installed controls |
+| PD1.2 | Local | test_profile.py and test_review.py reject foreign targets and changed stores |
+| PD1.3 | Local | test_profile.py rejects substituted profiles, signers and guide bytes |
+| PD2.1 | Local | test_custody.py and native_case.py exercise rotation and stale worker denial |
+| PD2.2 | Local | test_roster.py and test_trial_signer.py exercise reader failure and prohibited roster change |
+| PD2.3 | Local | test_custody.py checks role conflicts. custodians.py isolates synthetic role signers |
+| PD3.1 | Local | test_exchange.py checks the 240-second and 64-decision limits separately |
+| PD3.2 | Local | test_rotation.py and native_case.py require verified handback and exclusive start |
+| PD3.3 | Local | test_trial.py and test_review.py reject retired workers and missing authority |
+| PD3.4 | Local | native_case.py revokes between preparation and commitment |
+| PD4.1 | Local | peer_case.py compares both native histories, direct deltas and a foreign pair |
+| PD4.2 | Local | native_case.py distinguishes held uncertainty from independently confirmed committed evidence |
+| PD4.3 | Local | native_case.py requires native absence and explicit retry. test_exchange.py bounds attempts |
+| PD4.4 | Local | exchange.py and peer_case.py require fresh decision, nonce and matching revisions on release |
+| PD4.5 | Local | history.py and native_case.py check the exact prior, peer revocation, hold and preservation |
+| PD4.6 | Local | test_exchange.py and test_profile.py enforce the eligible source and version pins |
+| PD5.1 | Local | rotation.py checks all 288 intervals and three windows on one uninterrupted clock |
+| PD5.2 | Local | test_simulation.py and test_rotation.py reject invented intervals and incomplete sets |
+| PD5.3 | Local | simulated_roles.py and test_review.py require current independent role holders |
+| PD5.4 | Local | rotation.py requires a separate 12-interval trial on the same input tuple |
+| PD5.5 | Local | test_trial_boundary.py and test_simulation.py separate real safety clocks from modeled time |
+| PD5.6 | Local | test_response.py and response_gate.py check alert responses and escalation |
+| PD5.7 | Local | standby.py and native_case.py require verified pause, reconciliation and separate return |
+| PD5.8 | Local | test_rotation.py and expiry.py check closure, removal and abandonment |
+| PD5.9 | Local | test_readiness.py separates simulation, site attendance and authority |
+| PD6.1 | Local | standby.py checks two missing observations independently of the response fixtures |
+| PD6.2 | Local | test_exchange.py and test_day.py check the real eligible stall and stop |
+| PD6.3 | Local | test_response.py and test_recovery.py exercise primary, backup and external fence |
+| PD7.1 | Local | native_case.py, peer_case.py and standby.py require live measured recovery to pause |
+| PD7.2 | Local | test_recovery.py and test_review.py reject late evidence and cached state |
+| PD7.3 | Local | standby.py and test_qualification.py check separate return and aborted upgrade |
+| PD8.1 | Open | test_continuity.py exercises synthetic policies. Each site still owes approved class records |
+| PD8.2 | Local | expiry.py and guardian.py check oldest-copy deadlines and independent disappearance |
+| PD8.3 | Local | recovery.py and qualify.py check fixed synthetic markers. test_endurance.py checks redaction |
+| PD9.1 | Open | test_readiness.py checks candidate changes. Independent assessment and hosted results remain distinct |
+| PD9.2 | Open | test_readiness.py checks optional-provider evidence. Actual results and any equivalent are pending |
+| PD9.3 | Open | test_readiness.py separates site acceptance, disabled installation, attendance and activation |
