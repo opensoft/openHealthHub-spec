@@ -678,7 +678,7 @@ This register supersedes the 31-scenario inventory for current qualification. Th
 | PD7.1 | Local | native_case.py, peer_case.py and standby.py require live measured recovery to pause |
 | PD7.2 | Local | test_recovery.py and test_review.py reject late evidence and cached state |
 | PD7.3 | Local | standby.py and test_qualification.py check separate return and aborted upgrade |
-| PD8.1 | Open | test_continuity.py exercises synthetic policies. Each site still owes approved class records |
+| PD8.1 | Open | test_endurance.py exercises synthetic policies in test_synthetic_policy_never_confers_site_authority and test_fact_storage_and_expired_or_mixed_policy. Each site still owes approved class records |
 | PD8.2 | Local | expiry.py and guardian.py check oldest-copy deadlines and independent disappearance |
 | PD8.3 | Local | recovery.py and qualify.py check fixed synthetic markers. test_endurance.py checks redaction |
 | PD9.1 | Open | test_readiness.py checks candidate changes. Independent assessment and hosted results remain distinct |

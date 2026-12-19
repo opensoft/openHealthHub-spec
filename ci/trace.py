@@ -81,6 +81,13 @@ def check_release_record(expected):
                for row in records]
     require(all(matched) and [m[1] for m in matched] == [key for key, _ in expected]
             and all(".py" in m[3] for m in matched), "015 release coverage")
+    # Bind reviewed scenario-to-file associations without depending on a local code leg.
+    references = []
+    for row in matched:
+        files = re.findall(r"[a-z_0-9]+\.py", row[3])
+        references.append(row[1] + " " + ",".join(files))
+    approved = "7b916d31bcde23cfffd5ffce12b299e57bbbe72b574c3a5b4dae0a451050dcfb"
+    require(sha256("\n".join(references).encode()).hexdigest() == approved, "015 release coverage")
 
 
 def check_persistent():
