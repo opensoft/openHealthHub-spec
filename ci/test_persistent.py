@@ -61,10 +61,7 @@ class PersistentTrace(unittest.TestCase):
 
     def test_complete_plan(self):
         with redirect_stdout(StringIO()) as out:
-            try:
-                runpy.run_path(str(TRACE), run_name="__main__")
-            except SystemExit as exc:
-                self.fail(str(exc))
+            runpy.run_path(str(TRACE), run_name="__main__")
         self.assertIn("204 distinct evidence references", out.getvalue())
         self.assertIn(f"{FEATURE.name} 17 covered FR/SC, 17 mapped tasks, 5 stories", out.getvalue())
         self.assertIn("37 mapped scenarios, no qualification inferred", out.getvalue())
