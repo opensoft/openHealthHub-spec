@@ -21,7 +21,7 @@ None.
 
 ### Modified Capabilities
 
-- `persistent-deployment-profile` · Replace PD5 and its three scenarios for synthetic qualification. Include the automated response evidence needed to exercise unchanged PD6 and PD7. The [delta](specs/persistent-deployment-profile/spec.md) targets the [unarchived original change](../add-persistent-deployment-profile/proposal.md) at `2e8695839521ebf339e2dd815c9d4b54a6fbfaa3`. Read it as a proposed overlay. Preserve the ratified text and decision history. No canonical capability has been archived yet.
+- `persistent-deployment-profile` · Replace PD5 and its three scenarios for synthetic qualification. Include the automated response evidence needed to exercise unchanged PD6 and PD7. The [delta](specs/persistent-deployment-profile/spec.md) targets the [unarchived original change](../2026-12-19-add-persistent-deployment-profile/proposal.md) at `2e8695839521ebf339e2dd815c9d4b54a6fbfaa3`. Read it as a proposed overlay. Preserve the ratified text and decision history. No canonical capability has been archived yet.
 
 ## Impact
 

@@ -1,6 +1,6 @@
 # Local qualification sequence
 
-Use the approved Linux checkout from PowerShell. Protect and inventory 002 before switching any repository. The exception applies to 015 alone. Use the exact matching branch in each leg and assembly. Retain the frozen 014 approvals and source revisions in the [decision](../../openspec/changes/add-persistent-deployment-profile/decision.md).
+Use the approved Linux checkout from PowerShell. Protect and inventory 002 before switching any repository. The exception applies to 015 alone. Use the exact matching branch in each leg and assembly. Retain the frozen 014 approvals and source revisions in the [decision](../../openspec/changes/archive/2026-12-19-add-persistent-deployment-profile/decision.md).
 
 ```sh
 export SPECIFY_FEATURE=015-persistent-deployment-profile
@@ -8,13 +8,13 @@ export SPECIFY_FEATURE_DIRECTORY=spec/specs/015-persistent-deployment-profile
 bash .specify/scripts/bash/check-prerequisites.sh --json --require-tasks --include-tasks
 ```
 
-1. Follow the [plan](plan.md) and [common entry procedure](../../openspec/changes/verify-installed-peer-exchange/gates.md). Finish read-only analysis and record it separately. In the specification leg use the verified locked CLI in isolation for `openspec validate add-persistent-deployment-profile --strict` and `openspec validate --all --strict`.
+1. Follow the [plan](plan.md) and [common entry procedure](../../openspec/changes/verify-installed-peer-exchange/gates.md). Finish read-only analysis and record it separately. In the specification leg use the verified locked CLI in isolation for `openspec validate persistent-deployment-profile --type spec --strict` and `openspec validate --all --strict`.
 2. Verify the [014 inputs and rehearsal procedure](../014-exchange-operations/quickstart.md), inherited stages, installed dependencies, private signatures, upstream locks and independent preflight for each topology. Exercise observer loss, emergency fencing, turnover, oldest-copy expiration and abandoned cleanup with isolated probes before suites. Stop on a gap.
 3. Reproduce all 1,075 inherited checks against the original releases before modifying code. Record each group including installed scenarios. Write a failing executable assertion for each change. Verify new artifacts and relevant isolation again before first use. Pass the same assertion, then repeat regressions.
 4. Qualify the new profile only on the isolated synthetic harness. Compare original histories independently. Record interruption and recovery drills apart from endurance. Require the ratified automatic trial and full simulation with independent synthetic authority and disposal proof. Never substitute a clock fixture.
-5. Record outcomes, failures and gaps. Check cleanup and restore all 002 branches, selection, files, modes, stashes and index bytes at exit. Follow the [015 standing decisions](../../openspec/changes/add-persistent-deployment-profile/decision.md) for conditional publication and admission. Keep site activity, merge and deployment on hold.
+5. Record outcomes, failures and gaps. Check cleanup and restore all 002 branches, selection, files, modes, stashes and index bytes at exit. Follow the [015 standing decisions](../../openspec/changes/archive/2026-12-19-add-persistent-deployment-profile/decision.md) for conditional publication and admission. The [archive record](admission.md) documents the authorized merges. Keep site activity and deployment on hold.
 
-For T015, use the [independent assessment handoff](assessment.md) to match the exact inputs and record separate findings for all [mapped scenarios](matrix.md). Apply the [standing decisions](../../openspec/changes/add-persistent-deployment-profile/decision.md) at T016 and T017.
+For T015, use the [independent assessment handoff](assessment.md) to match the exact inputs and record separate findings for all [mapped scenarios](matrix.md). Apply the [standing decisions](../../openspec/changes/archive/2026-12-19-add-persistent-deployment-profile/decision.md) at T016 and T017.
 
 ## Reproducing the isolated writer and peer checks
 
@@ -36,7 +36,7 @@ Verify the old container is absent before loading the copy. Require a current wi
 
 ## T010 · Automated qualification only
 
-Use the [ratified decision](../../openspec/changes/amend-015-synthetic-qualification/decision.md) and [measurement contract](contracts/persistent.md). Run locked strict validation of both changes and all changes. Keep the historical live, contact and day launchers off. No operator enrollment, UI, witness prompt, human shift or real signature participates. No automatic human attendance claim is valid.
+Use the [ratified decision](../../openspec/changes/archive/2026-12-19-amend-015-synthetic-qualification/decision.md) and [measurement contract](contracts/persistent.md). Run locked strict validation of both changes and all changes. Keep the historical live, contact and day launchers off. No operator enrollment, UI, witness prompt, human shift or real signature participates. No automatic human attendance claim is valid.
 
 1. Verify clean selected inputs, clocks, isolation, signed releases, synthetic independent holders, external pause, abandonment and oldest-copy deadlines. Use the same isolated topology for trial and measured body. Record the exact installation.
 2. Run the separate installed trial only after the entry gates, baseline and failing tests. Require exactly twelve measured five-second intervals with independent clock and native outcome proofs, one intra-window writer change and handoffs at 20 and 40 elapsed seconds. Record worst cost and smallest margin. Invalidate on non-positive margin or any missing proof. Hold the simulation if the trial fails.

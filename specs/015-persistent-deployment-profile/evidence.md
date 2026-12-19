@@ -1,6 +1,6 @@
 # Local evidence · 015
 
-See the [scenario map](matrix.md). Entry checks precede every suite. All execution, review, site, installation and route decisions remain open until independently demonstrated.
+See the [final admission and archive](admission.md) and [scenario map](matrix.md). The chronological entries below preserve their status at the time of each run. Site, installation and route decisions remain open.
 
 ## T001–T002 · Sources and handoff before suites · 2026-12-17
 
@@ -14,7 +14,7 @@ Checked [014 admission](../../openspec/changes/verify-exchange-operations/decisi
 | Code | 8cd3c3b700ad2bc496fe96891e50054d26d25513 | 60bfa6e55a4ce7e2dbb20b7f73f69c2c3b60bc535855dbaf4f8c85ed3ed7760f |
 | Assembly | c6abfae00ff7b2dd02d192498c7df4a2bb533a54 | 7c11e14782c187371e81a5f5195d72715dbd2437114bf3d580cd319da05b2c59 |
 
-The owner record at `e9beea8e7e2a5d5892a0c32e7eb5a1085efa07b4` updated the opening and closing status in the [proposal](../../openspec/changes/add-persistent-deployment-profile/proposal.md). Investigated an initial comparison against the pre-ratification text. Verified both exact records, unchanged proposal body, design and capability against `2e8695839521ebf339e2dd815c9d4b54a6fbfaa3`. Preserved all 64 prior scenarios and all five preceding designs and proposals.
+The owner record at `e9beea8e7e2a5d5892a0c32e7eb5a1085efa07b4` updated the opening and closing status in the [proposal](../../openspec/changes/archive/2026-12-19-add-persistent-deployment-profile/proposal.md). Investigated an initial comparison against the pre-ratification text. Verified both exact records, unchanged proposal body, design and capability against `2e8695839521ebf339e2dd815c9d4b54a6fbfaa3`. Preserved all 64 prior scenarios and all five preceding designs and proposals.
 
 Selected `SPECIFY_FEATURE=015-persistent-deployment-profile` and `SPECIFY_FEATURE_DIRECTORY=spec/specs/015-persistent-deployment-profile` with matching local branches. Completed specify, clarify, plan and tasks, both constitution checks, exact required-task prerequisite path, 16/16 checklist and [read-only analysis](analysis.md). No hook, scope or version conflicts. Validated all ten Spec Kit files, 11 protected shape files, naming, project manifest, workflow references and inherited gitlinks. Checked the base pins before advancement. Compared workflow bytes with each accepted main. An additional check for immutable Actions refs identified the inherited `actions/checkout@v4` and `actions/setup-python@v5` in the shape-protected assembly workflow. Verified its exact approved digest and both component workflows' full commit references. No drift. No change to these inherited tags. The local changes are pending independent review.
 
@@ -394,7 +394,7 @@ After gate record `e7e3691`, replayed all 1,075 inherited checks from 17:56:35 t
 
 ## T010 automated timing and response checks on 18 December 2026
 
-Brett ratified the [synthetic amendment](../../openspec/changes/amend-015-synthetic-qualification/decision.md) at `09949cb2ee0f32c92348c8d60dfc76ba7dcee091`. The separate [baseline record](#automated-qualification-entry-baseline-on-18-december-2026) precedes these changes. Use the same 015 branch in the three approved checkouts. No operator browser, attendance workflow or historical day launcher participated.
+Brett ratified the [synthetic amendment](../../openspec/changes/archive/2026-12-19-amend-015-synthetic-qualification/decision.md) at `09949cb2ee0f32c92348c8d60dfc76ba7dcee091`. The separate [baseline record](#automated-qualification-entry-baseline-on-18-december-2026) precedes these changes. Use the same 015 branch in the three approved checkouts. No operator browser, attendance workflow or historical day launcher participated.
 
 The first updated specification checks at `3a10a54` observed seven failures in 49 tests. The old rule still required the earlier source and 31 scenarios. After `fb3244c` all 49 passed. Trace binds both source digests and the scenario map, with 37 scenarios, 17 covered FR/SC, 17 tasks, five stories and 204 inherited references. No qualification follows from tracing.
 

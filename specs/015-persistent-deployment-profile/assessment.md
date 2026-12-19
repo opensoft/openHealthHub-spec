@@ -1,6 +1,6 @@
 # Independent assessment of feature 015
 
-**T015 remains open.** The [standing decision](../../openspec/changes/add-persistent-deployment-profile/decision.md) requires a qualified security assessor independent of implementation and distinct from the primary reviewer. Conduct the assessment separately and supply separate proof for each result. The local panel and its automated checks provide supporting evidence. The reviewer must establish independence, use approved tools and report their own results. This page supplies no attestation or grant.
+**Historical T015 procedure.** See the [completed assessment](admission.md) for the final pinned candidate. The [standing decision](../../openspec/changes/archive/2026-12-19-add-persistent-deployment-profile/decision.md) requires a qualified security assessor independent of implementation and distinct from the primary reviewer. Conduct the assessment separately and supply separate proof for each result. The local panel and its automated checks provide supporting evidence. The reviewer must establish independence, use approved tools and report their own results. This page supplies no attestation or grant.
 
 ## Match the inputs first
 
@@ -81,7 +81,7 @@ Use the [scenario map](matrix.md) and [local evidence register](evidence.md#015-
 | PD8 | Each of the eight classes in the [retention record](evidence.md#disposition-of-retention-requirements), oldest-copy deadlines, abandonment, marker checks, export expiry and missing site policies |
 | PD9 | Candidate binding, evidence substitutions, provider gaps, missing site decisions and independent refusal of installation and activation |
 
-For PD8.1 and PD9.3, distinguish observing the correct refusal from granting the missing site decision. A site can remain blocked after a successful refusal check. The [automated simulation decision](../../openspec/changes/amend-015-synthetic-qualification/decision.md) provides no real-day endurance, human attendance or site evidence.
+For PD8.1 and PD9.3, distinguish observing the correct refusal from granting the missing site decision. A site can remain blocked after a successful refusal check. The [automated simulation decision](../../openspec/changes/archive/2026-12-19-amend-015-synthetic-qualification/decision.md) provides no real-day endurance, human attendance or site evidence.
 
 ## Disposition
 

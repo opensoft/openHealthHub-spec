@@ -10,7 +10,8 @@ from unittest.mock import patch
 TRACE = Path(__file__).resolve().with_name("trace.py")
 ROOT = TRACE.parents[1]
 FEATURE = ROOT / "specs/015-persistent-deployment-profile"
-CHANGE = ROOT / "openspec/changes/add-persistent-deployment-profile"
+CHANGE = ROOT / "openspec/changes/archive/2026-12-19-add-persistent-deployment-profile"
+CURRENT = ROOT / "openspec/specs/persistent-deployment-profile/spec.md"
 SOURCE = CHANGE / "specs/persistent-deployment-profile/spec.md"
 
 
@@ -109,11 +110,22 @@ class PersistentTrace(unittest.TestCase):
     def test_unknown_story(self):
         self.reject(FEATURE / "tasks.md", "T007 [US2]", "T007 [US6]", "unknown story")
 
+    def test_archived_profile_matches_ratified_requirements(self):
+        source = SOURCE.read_text(encoding="utf-8")
+        profile = CURRENT.read_text(encoding="utf-8")
+        self.assertEqual(profile, "# Persistent deployment profile\n\n"
+                         + source.replace("## ADDED Requirements", "## Requirements"))
+        self.assertEqual(profile.count("### Requirement: "), 9)
+        self.assertEqual(profile.count("#### Scenario: "), 37)
+
+    def test_substituted_canonical_profile(self):
+        self.reject(CURRENT, "1,440-second", "60-second", "changed 015 canonical profile")
+
     def test_substituted_source(self):
         self.reject(SOURCE, "Clean start", "Unapproved start", "changed 015 source")
 
     def test_substituted_amendment(self):
-        path = ROOT / "openspec/changes/amend-015-synthetic-qualification/specs"
+        path = ROOT / "openspec/changes/archive/2026-12-19-amend-015-synthetic-qualification/specs"
         self.reject(path / "persistent-deployment-profile/spec.md", "1,440-second",
                     "60-second", "changed 015 amendment")
 

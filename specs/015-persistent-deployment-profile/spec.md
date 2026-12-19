@@ -1,19 +1,19 @@
 # Feature specification · Persistent deployment profile
 
-**Feature branch** `015-persistent-deployment-profile` · **Created** 2026-12-17 · **Status** Local work authorized
+**Feature branch** `015-persistent-deployment-profile` · **Created** 2026-12-17 · **Status** [Archived after synthetic admission](admission.md)
 
-**Input** [Ratified 015 scope](../../openspec/changes/add-persistent-deployment-profile/proposal.md), [owner decisions](../../openspec/changes/add-persistent-deployment-profile/decision.md) and [37 acceptance scenarios](../../openspec/changes/add-persistent-deployment-profile/specs/persistent-deployment-profile/spec.md). Only isolated synthetic qualification is in scope.
+**Input** [Ratified 015 scope](../../openspec/changes/archive/2026-12-19-add-persistent-deployment-profile/proposal.md), [owner decisions](../../openspec/changes/archive/2026-12-19-add-persistent-deployment-profile/decision.md) and [37 acceptance scenarios](../../openspec/changes/archive/2026-12-19-add-persistent-deployment-profile/specs/persistent-deployment-profile/spec.md). Only isolated synthetic qualification is in scope.
 
 ## Clarifications
 
 ### 18 December 2026 · Automated qualification
 
-The [ratified amendment](../../openspec/changes/amend-015-synthetic-qualification/decision.md) governs US3 and related response evidence. Use one real minute per modeled hour for display only. Five-second sampling, 30-second stalls, expiry, 240-second and 64-decision writer bounds, 3,600-second recovery and all disposal limits retain real units. Authority expires at the earliest applicable cutoff. Use no enrollment, human interaction, scheduling or live signature. The following original clarification is historical where superseded.
+The [ratified amendment](../../openspec/changes/archive/2026-12-19-amend-015-synthetic-qualification/decision.md) governs US3 and related response evidence. Use one real minute per modeled hour for display only. Five-second sampling, 30-second stalls, expiry, 240-second and 64-decision writer bounds, 3,600-second recovery and all disposal limits retain real units. Authority expires at the earliest applicable cutoff. Use no enrollment, human interaction, scheduling or live signature. The following original clarification is historical where superseded.
 
 
 ### Session 2026-12-17
 
-The [ratified design](../../openspec/changes/add-persistent-deployment-profile/design.md) supplies the distinctions needed for planning. Turnover can preserve a continuously measured installation. It cannot reset an instance or extend an expired grant. A service restart in a recovery drill is separate from endurance. The timed endpoint is verified pause. A receipt authorizes no read. Only a separately approved site could authorize live use. No new owner choice was needed.
+The [ratified design](../../openspec/changes/archive/2026-12-19-add-persistent-deployment-profile/design.md) supplies the distinctions needed for planning. Turnover can preserve a continuously measured installation. It cannot reset an instance or extend an expired grant. A service restart in a recovery drill is separate from endurance. The timed endpoint is verified pause. A receipt authorizes no read. Only a separately approved site could authorize live use. No new owner choice was needed.
 
 ## User Scenarios & Testing
 

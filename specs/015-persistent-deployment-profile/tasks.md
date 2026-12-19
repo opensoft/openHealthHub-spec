@@ -1,6 +1,6 @@
 # Tasks for persistent deployment
 
-**Input** [Specification](spec.md), [plan](plan.md), [contract](contracts/persistent.md), [scenario map](matrix.md) and [approved change](../../openspec/changes/add-persistent-deployment-profile/decision.md). All paths are assembly-relative.
+**Input** [Specification](spec.md), [plan](plan.md), [contract](contracts/persistent.md), [scenario map](matrix.md) and [approved change](../../openspec/changes/archive/2026-12-19-add-persistent-deployment-profile/decision.md). All paths are assembly-relative.
 
 ## Setup
 
@@ -49,9 +49,9 @@
 
 ## Verification
 
-- [ ] T015 Recheck all inherited and new coverage, exact builds, strict validation, cleanup and local specialist reviews. Use the [recorded evidence](evidence.md) and [assessment procedure](assessment.md) for independent assessment on the selected revisions [FR-011, SC-001, SC-002, SC-003, SC-004, SC-005]
-- [ ] T016 After local qualification under Q8, verify coordinated assembly pins, private fetches, hosted heads, checks, findings, retries and remaining limitations. Revalidate the final pinned revisions and retain the [detached report](assessment.md#disposition) [FR-011, SC-005]
-- [ ] T017 Apply the standing conditional admission in Q11 only after verifying every condition on the exact reviewed revisions. Bind the detached disposition to those revisions and the [standing decision](../../openspec/changes/add-persistent-deployment-profile/decision.md). Retain all site holds [FR-012, SC-005]
+- [x] T015 Recheck all inherited and new coverage, exact builds, strict validation, cleanup and local specialist reviews. Use the [recorded evidence](evidence.md) and [assessment procedure](assessment.md) for independent assessment on the selected revisions [FR-011, SC-001, SC-002, SC-003, SC-004, SC-005]
+- [x] T016 After local qualification under Q8, verify coordinated assembly pins, private fetches, hosted heads, checks, findings, retries and remaining limitations. Revalidate the final pinned revisions and retain the [detached report](assessment.md#disposition) [FR-011, SC-005]
+- [x] T017 Apply the standing conditional admission in Q11 only after verifying every condition on the exact reviewed revisions. Bind the detached disposition to those revisions and the [standing decision](../../openspec/changes/archive/2026-12-19-add-persistent-deployment-profile/decision.md). Retain all site holds [FR-012, SC-005]
 
 ## Dependencies and opportunities to parallelize
 
@@ -61,4 +61,8 @@ Within each story use a failing assertion before its corresponding behavior, ver
 
 ## Amendment sequencing
 
-The [companion tasks](../../openspec/changes/amend-015-synthetic-qualification/tasks.md) refine these existing tasks. Reopened items require fresh evidence. Prior checks remain historical. Prove 2.1–2.5 and automated drills 3.1–3.3 before 3.4. Require all amended evidence before closing T010.
+The [companion tasks](../../openspec/changes/archive/2026-12-19-amend-015-synthetic-qualification/tasks.md) refine these existing tasks. Reopened items require fresh evidence. Prior checks remain historical. Prove 2.1–2.5 and automated drills 3.1–3.3 before 3.4. Require all amended evidence before closing T010.
+
+## Closure · 2026-12-19
+
+See the [completed synthetic qualification and archive](admission.md) for the exact reviewed revisions and outstanding site decisions.

@@ -36,9 +36,9 @@ The scope includes a dedicated private Linux amd64 VM, a persistent supervisor w
 | Specification | [`b5a253cdce06b813fb6ff5f4081872a52af9790e`](https://github.com/opensoft/openHealthHub-spec/blob/b5a253cdce06b813fb6ff5f4081872a52af9790e/openspec/changes/verify-exchange-operations/decision.md) | [Identical PR tree](https://github.com/opensoft/openHealthHub-spec/actions/runs/50170124288) |
 | Code | [`8cd3c3b700ad2bc496fe96891e50054d26d25513`](https://github.com/opensoft/openHealthHub-code/blob/8cd3c3b700ad2bc496fe96891e50054d26d25513/README.md) | [Eight hosted jobs](https://github.com/opensoft/openHealthHub-code/actions/runs/50170892325) |
 
-The [0.14.0 record](../../../specs/014-exchange-operations/evidence.md) and [post-merge readback](https://github.com/opensoft/openHealthHub/pull/15) bind the original approval to source `3232efc38559f6f63b06a54c36aa118a6d11ffc2`, archive SHA-256 `5d4e4ffdd8ec0dab3b91dc242ab5b1ca6714ce043a1d6d0ed16591b67bae83a2` and guide SHA-256 `11852e6191c52d469284d33b3d391ad9b1844b8bc256c7653139cb9bf10d0c7d`. Preserve the signed 0.12.0 and 0.13.0 inputs and detached verification material. No rebuilding or re-signing under the previous approval.
+The [0.14.0 record](../../../../specs/014-exchange-operations/evidence.md) and [post-merge readback](https://github.com/opensoft/openHealthHub/pull/15) bind the original approval to source `3232efc38559f6f63b06a54c36aa118a6d11ffc2`, archive SHA-256 `5d4e4ffdd8ec0dab3b91dc242ab5b1ca6714ce043a1d6d0ed16591b67bae83a2` and guide SHA-256 `11852e6191c52d469284d33b3d391ad9b1844b8bc256c7653139cb9bf10d0c7d`. Preserve the signed 0.12.0 and 0.13.0 inputs and detached verification material. No rebuilding or re-signing under the previous approval.
 
-The inherited record reports 1,075 distinct local checks without skips, 64 scenarios for 010–014 and [204 evidence references](../../../specs/014-exchange-operations/matrix.md). The 001 mapping is retrospective. The installed negative assessment ran locally, outside the hosted offline subset. The 010 advisory exercise used no previously submitted claim. These results establish a regression baseline only.
+The inherited record reports 1,075 distinct local checks without skips, 64 scenarios for 010–014 and [204 evidence references](../../../../specs/014-exchange-operations/matrix.md). The 001 mapping is retrospective. The installed negative assessment ran locally, outside the hosted offline subset. The 010 advisory exercise used no previously submitted claim. These results establish a regression baseline only.
 
 ## Remaining evidence
 
@@ -81,4 +81,4 @@ No merge, archive, real installation, activation, live participant access or dep
 
 ## Synthetic qualification amendment · 18 December 2026
 
-The [owner decision](../amend-015-synthetic-qualification/decision.md) on `09949cb2ee0f32c92348c8d60dfc76ba7dcee091` governs the synthetic exercise and replaces the earlier synthetic duration and attendance provisions. The preceding entries preserve the historical decisions. Continue T010 only within the approved boundaries.
+The [owner decision](../2026-12-19-amend-015-synthetic-qualification/decision.md) on `09949cb2ee0f32c92348c8d60dfc76ba7dcee091` governs the synthetic exercise and replaces the earlier synthetic duration and attendance provisions. The preceding entries preserve the historical decisions. Continue T010 only within the approved boundaries.

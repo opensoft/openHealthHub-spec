@@ -1,6 +1,6 @@
 # Implementation plan for persistent deployment
 
-**Branch** `015-persistent-deployment-profile` · **Date** 2026-12-17 · **Spec** [015](spec.md) · **Authority** [owner decision](../../openspec/changes/add-persistent-deployment-profile/decision.md) on `2e8695839521ebf339e2dd815c9d4b54a6fbfaa3` and subsequent local start.
+**Branch** `015-persistent-deployment-profile` · **Date** 2026-12-17 · **Spec** [015](spec.md) · **Authority** [owner decision](../../openspec/changes/archive/2026-12-19-add-persistent-deployment-profile/decision.md) on `2e8695839521ebf339e2dd815c9d4b54a6fbfaa3` and subsequent local start.
 
 ## Summary
 
@@ -8,7 +8,7 @@ Qualify one separately signed private profile. A persistent installation supervi
 
 ## Technical Context
 
-Use the existing pinned Rust toolchain and PostgreSQL 15 for the independent exchange, Frappe for separate administration, Python for local packaging and observation, and the locked browser and installed peer images. Use isolated Linux amd64 processes, volatile private storage, mutual authentication, independent clocks and external watchdogs. The future VM is a design target only. One synthetic pair plus a disjoint direct comparison and inherited tenant isolation. Retain 240 seconds and 64 decisions per sender. Sample every five seconds. After the [amended feasibility gate](../../openspec/changes/amend-015-synthetic-qualification/design.md), measure 288 complete installed five-second intervals over 1,440 real seconds and recover separately to verified pause within one real hour. Use locked Cargo and Python tests, installed peer comparisons and independent controlled failure drills.
+Use the existing pinned Rust toolchain and PostgreSQL 15 for the independent exchange, Frappe for separate administration, Python for local packaging and observation, and the locked browser and installed peer images. Use isolated Linux amd64 processes, volatile private storage, mutual authentication, independent clocks and external watchdogs. The future VM is a design target only. One synthetic pair plus a disjoint direct comparison and inherited tenant isolation. Retain 240 seconds and 64 decisions per sender. Sample every five seconds. After the [amended feasibility gate](../../openspec/changes/archive/2026-12-19-amend-015-synthetic-qualification/design.md), measure 288 complete installed five-second intervals over 1,440 real seconds and recover separately to verified pause within one real hour. Use locked Cargo and Python tests, installed peer comparisons and independent controlled failure drills.
 
 ## Constitution Check
 
@@ -28,7 +28,7 @@ In `spec/specs/015-persistent-deployment-profile` see [research](research.md), [
 
 ## Delivery and validation
 
-After ordered entry and complete baseline, start with signed intake and refusal before mutation. Then prove exclusive succession, revocation races and independently verified native effects. Verify retention and observation controls before attempting the automated simulation. Exercise disruptions separately, including partial upgrades and rollback. Require approved compatible input or safe shutdown. Complete local specialist review and independent assessment. Revalidate exact candidates after any fix. The [015 standing decisions](../../openspec/changes/add-persistent-deployment-profile/decision.md) govern publication after completed local qualification (Q8), optional provider alternatives (Q10) and conditional admission on exact reviewed inputs (Q11).
+After ordered entry and complete baseline, start with signed intake and refusal before mutation. Then prove exclusive succession, revocation races and independently verified native effects. Verify retention and observation controls before attempting the automated simulation. Exercise disruptions separately, including partial upgrades and rollback. Require approved compatible input or safe shutdown. Complete local specialist review and independent assessment. Revalidate exact candidates after any fix. The [015 standing decisions](../../openspec/changes/archive/2026-12-19-add-persistent-deployment-profile/decision.md) govern publication after completed local qualification (Q8), optional provider alternatives (Q10) and conditional admission on exact reviewed inputs (Q11).
 
 ## Complexity Tracking
 
