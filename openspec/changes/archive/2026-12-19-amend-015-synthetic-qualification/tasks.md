@@ -1,6 +1,6 @@
 # Conditional work after the 015 amendment decision
 
-Track completion below. See the [qualification evidence](../../../specs/015-persistent-deployment-profile/evidence.md#passing-t010-run-on-19-december-2026-utc) for the measured inputs and remaining review gates. The proposal grants no authority to implement, run a simulation, restart attended attempts or admit the feature. The existing Spec Kit feature owns execution. Keep the original evidence and all holds.
+Track completion below. See the [qualification evidence](../../../../specs/015-persistent-deployment-profile/evidence.md#passing-t010-run-on-19-december-2026-utc) for the measured inputs and remaining review gates. The proposal grants no authority to implement, run a simulation, restart attended attempts or admit the feature. The existing Spec Kit feature owns execution. Keep the original evidence and all holds.
 
 ## 1. Owner decision and specification alignment
 
@@ -27,5 +27,9 @@ Track completion below. See the [qualification evidence](../../../specs/015-pers
 
 ## 4. Evidence and disposition
 
-- [ ] 4.1 Reconcile every amended and inherited scenario against separate evidence and repeat reviews and independent assessment on exact heads. Verify no prior run, failed attempt, provider skip or stale review receives new credit.
-- [ ] 4.2 Preserve T015–T017 gates and separate local, hosted, synthetic and site dispositions. Verify any later authorization independently, leave unauthorized work blocked, keep QA unchanged and verify exact 002 restoration at each run boundary.
+- [x] 4.1 Reconcile every amended and inherited scenario against separate evidence and repeat reviews and independent assessment on exact heads. Verify no prior run, failed attempt, provider skip or stale review receives new credit.
+- [x] 4.2 Preserve T015–T017 gates and separate local, hosted, synthetic and site dispositions. Verify any later authorization independently, leave unauthorized work blocked, keep QA unchanged and verify exact 002 restoration at each run boundary.
+
+## Closure · 2026-12-19
+
+See the [completed synthetic qualification and archive](../../../../specs/015-persistent-deployment-profile/admission.md) for the exact reviewed revisions and outstanding site decisions.

@@ -1,6 +1,6 @@
 # Design research · 015
 
-The [ratified design](../../openspec/changes/add-persistent-deployment-profile/design.md) fixes the target and approval boundaries. Three read-only reviews checked these choices against code at `8cd3c3b700ad2bc496fe96891e50054d26d25513`. No live systems were sampled.
+The [ratified design](../../openspec/changes/archive/2026-12-19-add-persistent-deployment-profile/design.md) fixes the target and approval boundaries. Three read-only reviews checked these choices against code at `8cd3c3b700ad2bc496fe96891e50054d26d25513`. No live systems were sampled.
 
 ## Release and custody
 

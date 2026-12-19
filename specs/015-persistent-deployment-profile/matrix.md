@@ -1,8 +1,8 @@
 # Scenario evidence map
 
-Each row follows the [ratified scenarios](../../openspec/changes/add-persistent-deployment-profile/specs/persistent-deployment-profile/spec.md) in order. Record execution in [evidence](evidence.md). A mapping alone supplies no credit.
+Each row follows the [ratified scenarios](../../openspec/changes/archive/2026-12-19-add-persistent-deployment-profile/specs/persistent-deployment-profile/spec.md) in order. The original planning column stays open as recorded. See the [final synthetic results](admission.md) and [execution history](evidence.md).
 
-| ID | Scenario | Requirements | Tasks | Required evidence | Status |
+| ID | Scenario | Requirements | Tasks | Required evidence | Planning status |
 |---|---|---|---|---|---|
 | PD1.1 | Clean start | FR-001, SC-001 | T005–006 | Inventory verification and isolated startup | Open |
 | PD1.2 | Boundary violation | FR-001, SC-001 | T005–006 | Inventory verification and isolated startup | Open |
