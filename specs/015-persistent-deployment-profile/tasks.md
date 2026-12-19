@@ -37,15 +37,15 @@
 
 **Independent test** Remove primary response and storage. Observe backup escalation, externally fenced pause, clean restoration and exclusive handback.
 
-- [ ] T011 [US4] Fail missing and stale alerts, unconfirmed stop, stale restore, timeout and rollback in code/persistent/test_recovery.py [FR-008, FR-009, SC-004]
-- [ ] T012 [US4] Implement receiver escalation and timed reconciled recovery in code/persistent/recovery.py and verify independent failure drills in spec/specs/015-persistent-deployment-profile/evidence.md [FR-008, FR-009, SC-002, SC-004]
+- [x] T011 [US4] Fail missing and stale alerts, unconfirmed stop, stale restore, timeout and rollback in code/persistent/test_recovery.py [FR-008, FR-009, SC-004]
+- [x] T012 [US4] Implement receiver escalation and timed reconciled recovery in code/persistent/recovery.py and verify independent failure drills in spec/specs/015-persistent-deployment-profile/evidence.md [FR-008, FR-009, SC-002, SC-004]
 
 ## User Story 5 (P3) · Evidence and decisions
 
 **Independent test** Replace one candidate input, omit a required result and remove one site decision. Verify each affected disposition stays blocked.
 
-- [ ] T013 [US5] Fail readiness substitution, skipped coverage and implicit permission in code/persistent/test_readiness.py and missing trace coverage in spec/ci/test_persistent.py [FR-011, FR-012, SC-005]
-- [ ] T014 [US5] Implement distinct evidence decisions in code/persistent/readiness.py and scenario coverage checks in spec/ci/trace.py [FR-011, FR-012, SC-005]
+- [x] T013 [US5] Fail readiness substitution, skipped coverage and implicit permission in code/persistent/test_readiness.py and missing trace coverage in spec/ci/test_persistent.py [FR-011, FR-012, SC-005]
+- [x] T014 [US5] Implement distinct evidence decisions in code/persistent/readiness.py and scenario coverage checks in spec/ci/trace.py [FR-011, FR-012, SC-005]
 
 ## Verification
 

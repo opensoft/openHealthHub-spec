@@ -684,3 +684,113 @@ This register supersedes the 31-scenario inventory for current qualification. Th
 | PD9.1 | Open | test_readiness.py checks candidate changes. Independent assessment and hosted results remain distinct |
 | PD9.2 | Open | test_readiness.py checks optional-provider evidence. Actual results and any equivalent are pending |
 | PD9.3 | Open | test_readiness.py separates site acceptance, disabled installation, attendance and activation |
+
+## T011–T015 · Local reconciliation · 19 December 2026 UTC
+
+### Exact inputs and entry checks
+
+The original 014 baseline recorded in T004 remains distinct from the 015 candidate. The approved checkout exception was used after preserving 002. The approved placement check, explicit branch and directory, Spec Kit prerequisite and ten core hashes, constitution, owner decisions, pinned peers and mapping, protected releases, images, dependency inventory and isolation gates were checked first. The independent clock probe measured 90,009 ms. Both normal removal and the abandonment probe were verified. The two changes and the complete 13-change set passed locked strict validation. The informational archive dependency still applies until the parent is archived. No archive is authorized here.
+
+The inherited run started at 01:26:55 UTC before writing any fixes. The original code main was selected without moving its branch. The original specification was verified from its Git archive. All 1,075 distinct inherited checks passed using the T004 counting rules above (740 + 107 + 137 + 91). These are the 14 execution groups, with the SHA-256 of each group's captured output. The hashes identify this execution only. No raw clinical data or test payload is retained here.
+
+| Group | Completed UTC | Output SHA-256 |
+|---|---|---|
+| spec | 01:26:58 | `c2307b92c024f940ca6d25877fabbc84f5c003aa8159e5c552b389cd80c0924e` |
+| trace | 01:27:34 | `4b45f70d368d50e2888cb7e845bb69255643183f2066e5e8073fbba355baaed2` |
+| foundation | 01:28:23 | `5a987aa2254e4e02b6c2f68819e522fa0746ae6b5b4f10891abd6f9289b11374` |
+| queues | 01:33:26 | `e4fb0e3501c1c22ff0bce58a589ce508087cbd05ef56ee62a0bf2f8753d693fb` |
+| assess | 01:36:14 | `29eea22f3526e08746b478b1679993f29c222872c38c3867fbc5844b77c98df0` |
+| participant | 01:41:29 | `9deb7ae12586de15a34dc89005d92b1ea3205a51680598b63a245033bfe4c1d3` |
+| screens | 01:47:11 | `d63b1c280fa62135b5f2d1c5c89acc46d27835787a91e4c14c688741f9ae2b90` |
+| service | 01:53:39 | `ae0f309c0d8a8058b5b2d03696cfb21aa43b04011becd7abbdbc5b9890ad0a1c` |
+| migrate | 01:53:42 | `f2cd31352e0787cdad18c460e4cc1f06d1b6c54c7bdf2db05569d0d9a35c0906` |
+| fourVerified | 02:03:31 | `e7d8f9469d706963d288561b29bde16ee6d1750a7793facc4f7c4bd5d4324859` |
+| independent | 02:17:20 | `7d6c402110fddc922886accbea91931ba4324f098694f75cf9ec3cea42a893c8` |
+| build12 | 02:24:43 | `ee91f86aaefdb7522375cc8a851a7f7584683a44ba42c6340026444b18879943` |
+| build13 | 02:30:03 | `2bde2038db5be8b600ecc23c4b958e29a56c989f7a85a0e271cb7b69419eb6ce` |
+| live | 02:34:32 | `21995a68f609e42d6ea27d6f5954762f86a7171f74314a4f37cdf9e78b20b3d3` |
+
+The 012 and 013 double builds matched their original approvals. For 014 the two independently compiled copies, approved keys, both predecessors, 9,216,000-byte archive and four installed incidents were verified. The inherited main pins remain unchanged throughout this review.
+
+### Test-first corrections and panel
+
+The local pre-PR panel examined architecture, performance, security controls, test strategy, static quality, API and integration, data integrity, reliability and maintainability. The comparison began at code `07cd1f1` and spec `62ce344`. Follow-up passes checked findings at their corrected revisions. This is local review evidence only.
+
+- Code `3e30f6b`, `49104db` and `8b11f19` reproduced 28 host assertion failures without skips or errors. The installed target also held in test_trial_signer.py before separate custody existed. `72dcfaa` failed on the retained Windows prompt. `d3941fd` reproduced the boot/raw deadline mix during correction. The reader now uses the originating clock and an absolute budget. The historical contact and attended entry points cannot start the exercise.
+- The standalone drills now verify the clean triad and pass one frozen build forward. The response child checks all four success identities. The observer refuses a retired worker before start, checks authority while an unfenced writer waits, and requires disappearance of retained container IDs. The installed historical case requires the exact prior publication, separate native authority, withdrawal advice for submitted work and preservation of evidence, and no ordinary read or implicit retry.
+- Follow-up test commits `f376dae`, `fd0ec94`, `281d134`, `1abbc0e`, `99cf53b`, `fb0a54e` and `3458606` exposed stale resource readings, co-located failover roles, release expectations derived inside the target, incomplete direct deltas, premature recovery credit, receipt substitution, a distinct continuous journal query, late heartbeat waits, ordinary grants under revoked authority and unknown site input. The final checks require current native sources and matching committed bindings, external release identity, distinct signer processes and a verified paused replacement. A failed recovery retains no success duration.
+- Spec `b3785ab` required the sponsorship and scenario record before implementation. `4ecd28a` reproduced both a wrong policy reference and an otherwise well-formed substitution. The corrected trace checks bind all 37 reviewed scenario-to-file associations. Test fixtures cannot create a site, installation or route grant.
+- The early installed pass at `9fd1561` measured 1,446 ms and 25,698 ms for cold restore and failover. The focused replay at `f39e74f` measured 25,844 ms for failover. These results are historical and separate from the final measurements below.
+
+### Frozen candidate and installed outcomes
+
+The operative synthetic evidence is for this exact tuple. Later changes to this record cannot silently transfer the results to another revision.
+
+| Input | Revision or SHA-256 |
+|---|---|
+| Assembly | `2b5c552c544a224f56ffbf4af8c5bc80f1a952c9` |
+| Specification | `e8e88e99cb04f9bd922dd3278d496653ea0aeda5` |
+| Code | `6f635d503a198ea9e68a586dac65749d712334df` |
+| Offline writer built twice identically | `afd77cfaaa1c380ff951cf83e9dba1d6320f00bad159d28a20eec727f2797a95` |
+| Installation and control scope | `a4434e71e7bb8e5133a3e93403151888bc478a08ad17d300f5cee5607951ec23` |
+
+The isolated runner passed 137 checks. These comprised 34 controls, 51 evidence cases, 41 short writer checks, eight signer checks and one each for the real deadline, retry and stop. All eight installed drills passed. The original commit with fresh review, lost reply, revocation during preparation, independent confirmation of a committed response, explicit retry after established absence, cold restore, failover and historical withdrawal each had separate test and observer completion. No uncertain delivery was retried. A lost response stays unresolved unless the disposable practice's own committed row and original identity support the read-only confirmation. No upstream or schema changes were made.
+
+The independent clock measured 1,529 ms to verified pause in cold recovery and 25,724 ms in the separate failover exercise. Each was below 3,600,000 ms. The checks covered authenticated pause and fence, an interrupted upgrade, exclusive ownership, retained histories, exact journal state, fresh response from the new writer, stale process denial and separate authority before reversal. No acknowledged effect was lost or duplicated in these drills. The replacement ran on the same kernel. No physical reboot or cross-kernel recovery was measured.
+
+All four response tests passed with exact successful identities. Independent removal probes completed in 8,560 ms for normal expiry, 1,755 ms on disconnect and 6,749 ms on silence. These are elapsed job costs. The shorter probe deadlines belong only to the fixtures. The full preliminary phase took 616,430 ms.
+
+| Measurement | Zero-credit trial | Uninterrupted synthetic run |
+|---|---:|---:|
+| Real measured milliseconds | 60,001 | 1,440,001 |
+| Modeled seconds | 0 | 86,400 |
+| Five-second samples and complete intervals | 12 | 288 |
+| Mediated commits, corresponding receipts, separate fresh reads and direct commits, each | 12 | 288 |
+| Decisions | 78 | 1,872 |
+| Simulated window approvals and handovers | 3 and 2 | 3 and 2 |
+| Disposable sets and stale denials | 2 and 6 | 12 and 144 |
+| Worst interval cost and least remaining margin in milliseconds | 1,838 and 3,162 | 2,123 and 2,877 |
+| Maximum service time in milliseconds | 268 | 479 |
+| Peak decisions per generation out of 64 | 13 | 13 |
+| Peak backlog and refused work | 1 and 0 | 1 and 0 |
+| Largest set memory high-water sum in bytes | 4,393,799,680 | 4,423,524,352 |
+| Conservative adjacent-set memory upper bound in bytes | 8,778,551,296 | 8,821,100,544 |
+| Setup, terminal verification and final removal in milliseconds | 54,698 / 967 / 327 | 43,471 / 856 / 343 |
+| Total stage time in milliseconds | 116,020 | 1,484,694 |
+
+The trial handed over at 20 and 40 real seconds. Only the full run received synthetic credit. Its window boundaries were 0, 480, 960 and 1,440 real seconds. The first sample, start and completion offsets for each window in real milliseconds were (15, 78, 1405), (480017, 480114, 481467) and (960020, 960122, 961588). The 11 transitions took 1084, 1317, 1261, 1345, 1128, 1102, 1184, 1119, 1122, 1197 and 1454 ms. All 12 sets reconciled and were removed. The full job, including earlier phases, took 2,277,202 ms on the independent clock. The post-run inventory found no scoped containers, guardians, synthetic custodians or role processes. This simulation establishes no real-day endurance, human attendance, operator competence, site readiness or operational authority.
+
+### Disposition of retention requirements
+
+The synthetic custodian uses first creation as the age origin. The tests in `code/persistent/test_endurance.py` require the policy fields, reject expiration and prevent a disposable policy from passing as a site policy. The following classes still require site-specific approval, scope, owner, purpose, clock, storage, retention duration, deletion procedure, verification record and exception disposition.
+
+| Class | Synthetic boundary and evidence | Site status |
+|---|---|---|
+| Facts | Transient peer review only. Fixed encounter, diagnosis and fact markers checked in the hub journal, physical archive and output paths | Open |
+| References and receipts | Private ledger. Retain pending state until reconciled. Remove disposable copies on closure | Open |
+| History | Independent source and destination records verify prior publication and withdrawal | Open |
+| Audit | Redacted aggregates. Reject unknown labels and verify absence on disposal | Open |
+| Trust | Separate short-lived synthetic signing roles, with externally held release key and separate replacement roles | Open |
+| Recovery | Sealed checkpoint and private stopped copy. Preserve oldest age through restore | Open |
+| Exports | Redacted aggregates only. Verify expiration separately from the source copy | Open |
+
+Disposable data is due at teardown or 24 hours from first creation, whichever is earlier. Redacted exports must expire within 30 days. Independent early-expiry and abandonment probes, negative boundary tests and the live teardown inventory cover these rules. No 24-hour or 30-day wall-clock soak is claimed. Marker testing uses known synthetic indicators. It cannot prove universal absence of every possible sensitive value.
+
+### Validation and independent assessment handoff
+
+For the frozen candidate the host passed 226 Python tests with zero skips. This includes 42 qualification, 55 day, ten handoff and 119 further tests (expiry, journal, retired live and profile fixtures, role controls, review, rotation, simulation, terminal, trial, boundaries and clocks). The pinned Node 24.11.1 fixture runner passed seven local contact cases and the separate historical desk assertions. These used no real enrollments or live prompts. No historical fixture contributes simulation time. All 51 spec checks passed. Trace validation found 17 requirements and outcomes, 17 tasks, five stories and 37 mapped scenarios while preserving the 204 prior evidence references. The assembly gate, shape hashes, repository naming, ten Spec Kit core hashes and both strict changes and all 13 strict items passed. The assembly gate verifies the existing 014 pins only.
+
+The separate AI assessor started without implementation context, reviewed PD1–PD9 independently of the nine-member local panel and checked the clean revisions, explicit feature prerequisite, upstream and mapping hashes. The first run of 165 offline checks was at `f39e74f`. After corrections the assessor rechecked the changed files and repeated 168 offline tests on the exact tuple above. There were zero skips and no further actionable conformance findings in that scope. Its test groups were review 27, qualification 42, simulation 14, profile 11, custody 18, recovery 8, readiness 15, retention 5, expiry 6, alerts 13, response 3 and rotation 6. These repeat existing coverage and are never added to the distinct totals.
+
+**Open Q7 requirement.** The assessor was a separately executed AI reviewer sharing the same infrastructure. It did not independently witness the installed or timed sequence. Its execution cannot establish qualified assessor independence, separate control of evidence or equivalent analysis for an unavailable provider. No verified independent assessor appointment or signed report was available. No self-certification is allowed.
+
+For an independent assessment, use the exact assembly, component revisions, control scope and writer digest above. Confirm the reviewed sources and repeat the [entry gates and synthetic procedure](quickstart.md) in a separately controlled disposable environment. Review actual release and role custody, original and replacement inventory, independent stop, exclusive writer, native effect and withdrawal identity, constrained read and retry authority, real timing and turnover, recovery, privacy, expiry, cleanup and separation of dispositions. Identify the assessor, basis of qualification and independence, reviewed revisions, methods, tools, coverage, results, limitations, proof references and any unresolved findings. Supply only redacted evidence. Changed inputs must be revalidated. No clinical access, QA, installation or deployment is part of that handoff.
+
+| Decision | Disposition |
+|---|---|
+| T011–T012 | The earlier failing recovery cases at `04641bc`, corrected controls, independent failure drills and current live recovery checks support local completion |
+| T013–T014 | The earlier failing readiness and trace cases, the new substitutions and the current reducer, policy and trace checks support local completion |
+| T015 | Local and synthetic checks passed on the stated tuple. Qualified independent assessment remains open. The subsequent evidence and task record is a separate spec revision |
+| T016 | Held. No publication, private fetch or hosted check for this candidate. No provider exception was applied |
+| T017 | Held. The conditional decision has no effect until every prerequisite passes on the reviewed heads |
+| Site | Region, target, participant nominations, custodians, operational approvals, policies, reversal, attendance, site acceptance, disabled installation and route activation remain unapproved. The direct path, QA, released pins and upstreams are unchanged |
