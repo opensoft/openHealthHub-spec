@@ -14,7 +14,7 @@ bash .specify/scripts/bash/check-prerequisites.sh --json --require-tasks --inclu
 4. Qualify the new profile only on the isolated synthetic harness. Compare original histories independently. Record interruption and recovery drills apart from endurance. Require the ratified automatic trial and full simulation with independent synthetic authority and disposal proof. Never substitute a clock fixture.
 5. Record outcomes, failures and gaps. Check cleanup and restore all 002 branches, selection, files, modes, stashes and index bytes at exit. Follow the [015 standing decisions](../../openspec/changes/add-persistent-deployment-profile/decision.md) for conditional publication and admission. Keep site activity, merge and deployment on hold.
 
-For T015, use the [independent assessment handoff](assessment.md) to match the exact inputs and record separate findings for all 37 scenarios. Apply the [standing decisions](../../openspec/changes/add-persistent-deployment-profile/decision.md) at T016 and T017.
+For T015, use the [independent assessment handoff](assessment.md) to match the exact inputs and record separate findings for all [mapped scenarios](matrix.md). Apply the [standing decisions](../../openspec/changes/add-persistent-deployment-profile/decision.md) at T016 and T017.
 
 ## Reproducing the isolated writer and peer checks
 

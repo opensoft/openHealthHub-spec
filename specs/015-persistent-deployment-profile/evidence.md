@@ -767,7 +767,7 @@ The synthetic custodian uses first creation as the age origin. The tests in `cod
 | Class | Synthetic boundary and evidence | Site status |
 |---|---|---|
 | Facts | Transient peer review only. Fixed encounter, diagnosis and fact markers checked in the hub journal, physical archive and output paths | Open |
-| References | Private ledger. Carry original identities and unresolved state across turnover. Remove disposable copies on closure | Open |
+| References | Private ledger. Preserve identities and holds through writer succession within one ledger. Unresolved work blocks set turnover. Require reconciliation, fencing and removal before a fresh set can act. | Open |
 | Receipts | Private ledger. Reconcile native commitments and replay evidence before settlement. Remove disposable copies on closure | Open |
 | History | Independent source and destination records verify prior publication and withdrawal | Open |
 | Audit | Redacted aggregates. Reject unknown labels and verify absence on disposal | Open |
@@ -809,3 +809,17 @@ python3 -IB ci/test_persistent.py PersistentTrace.test_current_scenario_totals P
 Both current scope references counted 31 instead of 37. The disposition table combined two independently tracked classes. The corrected documents count the amended scenarios and distinguish references from receipts, with all eight site policies still open. Separate pre-edit checks found stale proposal status, missing Q11 references at T017 and governance task 5.3, and no linked assessment handoff. Rechecked each after correction. The original decisions and approved requirement texts are unchanged.
 
 The same focused tests passed. From the spec leg, `python3 -IB ci/test_trace.py` passed 53 tests without skips. `python3 -IB ci/trace.py` verified 204 inherited references and 37 current scenarios. Locked OpenSpec 1.12.0 in isolated Node 22 verified both changes and all 13 items in strict mode. Its archive dependency on the open parent remains. No new installed or timed result follows from these specification checks. The independent assessment, hosted checks and exact-revision admission remain open.
+
+### Local review of the T015 handoff
+
+Reviewed the specification change from `9680a8f` to `c8dda7f` across architecture, QA, policy boundaries, integration, data integrity, reliability, performance, static quality and maintainability. These are local checks only. At `c8dda7f`, 226 host checks passed after a 90,042 ms clock probe and verification of the original control inventory, private target, peer inputs and removal on normal exit and abandonment. No scoped processes or containers remained.
+
+From the specification leg the two review regressions initially reported seven assertion failures.
+
+```sh
+python3 -IB ci/test_persistent.py PersistentTrace.test_assessment_matches_measured_inputs PersistentTrace.test_retention_disposition_per_class
+```
+
+The trace now rejects a substituted installation digest in either record, an unapproved change of site status, a duplicate class, blank evidence, a malformed row or a missing table header. The focused tests passed unchanged. The first complete pass exposed a parser that included the timing table with the candidate inputs. Restricting it to the input table restored the valid case. All 54 tests passed together. Both changes and all 13 strict items passed.
+
+The handoff now distinguishes the security assessor from both implementation and primary review, separates the installation digest from the release fingerprint and keeps closing evidence outside the reviewed commits. Within a ledger, writer succession preserves holds. Pending obligations prevent successful set turnover. These clarifications confer no assessment, publication, admission or site credit.

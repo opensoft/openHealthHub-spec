@@ -24,13 +24,21 @@ class PersistentTrace(unittest.TestCase):
                                  [str(expected)])
 
     def test_retention_disposition_per_class(self):
-        record = (FEATURE / "evidence.md").read_text(encoding="utf-8")
-        section = record.split("### Disposition of retention requirements\n", 1)[1]
-        table = section.split("\n### ", 1)[0]
-        classes = re.findall(r"^\| ([^|]+) \| [^|]+ \| [^|]+ \|$", table, re.M)
-        self.assertCountEqual(classes[1:], [
-            "Facts", "References", "Receipts", "History", "Audit", "Trust", "Recovery", "Exports",
-        ])
+        path = FEATURE / "evidence.md"
+        row = next(line for line in path.read_text(encoding="utf-8").splitlines()
+                   if line.startswith("| Receipts | Private ledger."))
+        for replacement in (row.replace("Open", "Approved"), row.replace("Receipts", "References"),
+                            "| Receipts |   | Open |", row + "\n| invalid |"):
+            with self.subTest(replacement=replacement):
+                self.reject(path, row, replacement, "015 site policies")
+        self.reject(path, "| Class | Synthetic boundary and evidence | Site status |",
+                    "| Missing |", "015 site policies")
+
+    def test_assessment_matches_measured_inputs(self):
+        scope = "a4434e71e7bb8e5133a3e93403151888bc478a08ad17d300f5cee5607951ec23"
+        for name in ("assessment.md", "evidence.md"):
+            with self.subTest(name=name):
+                self.reject(FEATURE / name, scope, "b" + scope[1:], "015 assessment inputs")
 
     def test_complete_plan(self):
         with redirect_stdout(StringIO()) as out:

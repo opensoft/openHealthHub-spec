@@ -64,8 +64,44 @@ def check_trace(feature, contract, requirements, criteria, stories):
     print(f"{feature.name} {len(coverage)} covered FR/SC, {len(rows)} mapped tasks, {stories} stories")
 
 
+def check_assessment(record):
+    """Keep the original run separate from the current assessment and site decisions."""
+    held = "015 site policies"
+    section = "### Disposition of retention requirements\n"
+    require(record.count(section) == 1, held)
+    policy = record.split(section)[1].split("\n##", 1)[0]
+    rows = [line for line in policy.splitlines() if line.startswith("|")]
+    require(rows[:2] == ["| Class | Synthetic boundary and evidence | Site status |",
+                         "|---|---|---|"], held)
+    # This historical record predates any site policy approval.
+    expected = {"Facts", "References", "Receipts", "History", "Audit", "Trust", "Recovery", "Exports"}
+    for row in rows[2:]:
+        cells = [cell.strip() for cell in row.split("|")]
+        require(len(cells) == 5 and not cells[0] and not cells[4] and cells[1] in expected
+                and cells[2] and cells[3] == "Open", held)
+        expected.remove(cells[1])
+    require(not expected, held)
+
+    reason = "015 assessment inputs"
+    section = "### Frozen candidate and installed outcomes\n"
+    require(record.count(section) == 1, reason)
+    frozen = record.split(section)[1].split("\n##", 1)[0]
+    handoff = (PERSISTENT / "assessment.md").read_text(encoding="utf-8")
+    header = "| Input | Revision or SHA-256 |\n|---|---|\n"
+    require(frozen.count(header) == 1, reason)
+    rows = frozen.split(header)[1].split("\n\n", 1)[0].splitlines()
+    labels = ("Assembly", "Specification", "Code", "Offline writer built twice identically",
+              "Installation and control scope")
+    require(len(rows) == len(labels), reason)
+    for label, row, length in zip(labels, rows, (40, 40, 40, 64, 64)):
+        require(re.fullmatch(rf"\| {label} \| `[a-f0-9]{{{length}}}` \|", row), reason)
+        copies = [line for line in handoff.splitlines() if line.startswith(f"| {label} |")]
+        require(copies == [row], reason)
+
+
 def check_release_record(expected):
     record = (PERSISTENT / "evidence.md").read_text(encoding="utf-8")
+    check_assessment(record)
     start = "## 015 release responsibilities and control evidence"
     require(record.count(start) == 1, "015 release responsibilities")
     section = record.split(start)[1].split("\n## ")[0]
