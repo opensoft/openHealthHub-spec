@@ -30,8 +30,8 @@
 
 **Independent test** Reject missed intervals, loss of control or retained copies. Verify every native result and shift boundary independently.
 
-- [ ] T009 [US3] Fail cadence, unsafe turnover, missing native receipts, false credit, leaked markers and policy gaps in code/persistent/test_simulation.py and code/persistent/test_endurance.py [FR-007, FR-010, SC-003]
-- [ ] T010 [US3] Implement automated trial, measured qualification, turnover and disposal under code/persistent/simulation.py and code/persistent/retention.py and record independent evidence in spec/specs/015-persistent-deployment-profile/evidence.md [FR-007, FR-010, SC-003]
+- [x] T009 [US3] Fail cadence, unsafe turnover, missing native receipts, false credit, leaked markers and policy gaps in code/persistent/test_simulation.py and code/persistent/test_endurance.py [FR-007, FR-010, SC-003]
+- [x] T010 [US3] Implement automated trial, measured qualification, turnover and disposal under code/persistent/simulation.py and code/persistent/retention.py and record independent evidence in spec/specs/015-persistent-deployment-profile/evidence.md [FR-007, FR-010, SC-003]
 
 ## User Story 4 (P2) · Independent stop and recovery
 

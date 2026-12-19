@@ -25,7 +25,7 @@ The [owner decisions](decision.md) cover ratification and local start. The [requ
 
 - [ ] 4.1 PD1–PD3 · Review the signed profile, isolated control, role and authority evidence. Verify cross-profile refusal, time and decision limits, denial after loss of trust, pause precedence and exclusive handoff across restart and rotation.
 - [ ] 4.2 PD4 · Compare native source, hub and practice evidence independently. Require one effect per commitment, separately authorized reads and zero foreign, billing or uncertain replay effects. Document the receipt lookup boundary.
-- [ ] 4.3 PD5 · Verify the [amended criteria](../amend-015-synthetic-qualification/decision.md), successful zero-credit trial, one uninterrupted 1,440-second simulation with 288 complete five-second intervals, three independent automated windows, verified turnover, separate response drills and disposal. No staffed or real-day credit.
+- [x] 4.3 PD5 · Verify the [amended criteria](../amend-015-synthetic-qualification/decision.md), successful zero-credit trial, one uninterrupted 1,440-second simulation with 288 complete five-second intervals, three independent automated windows, verified turnover, separate response drills and disposal. No staffed or real-day credit.
 - [ ] 4.4 PD6–PD7 · Verify the alert and escalation receipts, independent pause, controlled failures, cold restore, upgrade interruption and safe reversal. Inspect measured time to verified pause, exact counts, zero lost acknowledged effects and stale sender denial.
 - [ ] 4.5 PD8 · Inspect the per-class retention matrix, synthetic policy tests, 24-hour destruction and 30-day export boundaries, marker checks, post-run inventory and explicit list of unmet site prerequisites.
 

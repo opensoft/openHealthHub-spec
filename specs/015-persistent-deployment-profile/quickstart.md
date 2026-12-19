@@ -42,22 +42,24 @@ Use the [ratified decision](../../openspec/changes/amend-015-synthetic-qualifica
 3. Verify independent response, escalation, pause, handback, restart, reconciliation, fault and disposal drills separately. Count no trial or drill towards the uninterrupted simulation. Require independent synthetic approvals at offsets 0, 480 and 960. Keep all 288 exchanges inside their own intervals through real second 1,440. Report setup and teardown outside the body. No shortened run, retries on uncertainty or combined credit.
 4. Deny, fence, verify cessation and removal on failure or completion. Verify stale inputs and retain only bounded aggregate evidence. No site, attendance, deployment or admission decision follows.
 
-### Reproduce the automated timing gate
+### Reproduce automatic qualification
 
-After the entry checks above, run each host suite independently from the assembly root. Use only the verified local bare peer directory for the installed command. These tests do not enroll people or send notifications outside the synthetic environment.
+After the gates above and the clock preflight below, run the host checks independently from the assembly root. Use the approved bare synthetic peer directory for `PEERS`. Keep the measured triad clean throughout. Never use the attended entry points.
 
 ```sh
 set -eu
-for suite in simulation trial trial_boundary simulation_clock trial_clock response
+for suite in simulation trial trial_boundary simulation_clock trial_clock rotation expiry journal terminal
 do
   python3 -IB "code/persistent/test_${suite}.py"
 done
-python3 -IBu code/persistent/trial.py "$PEERS"
+python3 -IBu code/persistent/rotation.py "$PEERS"
 ```
 
-The last command first observes a trial-length span of real time and exits on a clock fault. It then checks the exact inputs, performs two offline builds, prepares the disabled installation and attempts the zero-credit timing trial. Clock monitoring continues through the installed work. Stop on a reversed or inconsistent clock, issuer loss, missed interval, missing proof or failed cleanup. Verify the affected process and container inventory separately after every failure. Retain unresolved effects as held. Never repeat a clinical delivery to fill a timing gap.
+The command runs the isolated controls and installed scenarios, the separate automated response suite, and independent expiry, abandoned connection and missed-heartbeat drills. It then checks clocks, repeats the locked input and build checks and uses the resulting inputs for both the installed timing gate and the complete simulation. A standalone `trial.py` diagnostic cannot replace this gate. A public report cannot open a simulation.
 
-See the [local results and current hold](evidence.md#t010-automated-timing-and-response-checks-on-18-december-2026). A successful timing gate alone cannot authorize or launch a 24-minute simulation. The full execution path and qualifying evidence remain open.
+Allow time beyond the 24-minute measured body for the builds, fault scenarios, setup, one-minute trial, final verification and disposal. The [passing T010 run](evidence.md#passing-t010-run-on-19-december-2026-utc) took about 42 minutes including those stages. Twelve isolated sets each serve 24 fresh operations on one schedule. A successor cannot act until the preceding writer is reconciled and fenced and the guardian verifies removal. Only disabled resources may be staged during another set. The two-set trial exercises a real change of set as well as both short holder transitions.
+
+Stop on any missed proof, changed input, cutoff, discontinuity or failed removal. Require independent process and container inventory after exit. Keep uncertain outcomes unresolved. Never resend to repair a timing gap. A corrected attempt requires a complete new timeline and its own fresh grants, with zero prior credit. Retain only bounded aggregate evidence. The simulation proves neither real-day endurance nor human or site readiness.
 
 ### Clock preflight on Eagle
 

@@ -510,3 +510,127 @@ On those exact three revisions the offline builds reproduced writer digest `afd7
 The previous clock hold is cleared on this boot. Mark only amendment task 2.5 for this exact timing trial. Keep T009 and T010 open. Evidence-only updates change the spec revision, so retain the frozen input identifiers above and recheck the exact candidate before any later qualification. The 60-second result cannot authorize the uninterrupted 1,440-second body.
 
 The installed trial is limited to twelve intervals. The current fixture allocates 17 visits per pair and its peer containers have a 600-second cutoff. The isolated writer target has a 350-second timeout. The measured removal alone cost 4,091 ms. No evidence establishes that a replacement set can be reconciled, fenced, fully destroyed, independently checked and succeeded by a freshly authorized set within the uninterrupted cadence. Measure that turnover before crediting any continuous run. Do not extend these deadlines or skip observations. The preflight checks of the 24-hour and 30-day bounds use fixture offsets. Independent real-deadline and abandonment proof for the amended disposal and export scenarios remains open. Preserve the separate response, recovery and authorization gates. No full simulation, actual day, human competence, site readiness, release admission, publication or deployment follows.
+
+## T010 · Installed turnover and real deadline checks · 18–19 December 2026 UTC
+
+Brett requested completion of safe turnover, expiry and abandonment checks followed by the full automated run. The ratified amendment at `09949cb2ee0f32c92348c8d60dfc76ba7dcee091` remains the authority. No human roster, attended control, clock adjustment, QA change, deployment or merge. The 015 checkout exception remains scoped to this work.
+
+Rechecked 002 preservation, verified mains and pinned 014 baseline, exact 015 triad, selected feature, owner decision, complete artifacts and checklists, core hashes, six images, upstream revisions, manifest, pins and strict OpenSpec. Retained the [1,075 inherited results](#automated-qualification-entry-baseline-on-18-december-2026) on their unchanged inputs. The clock preflight ran 90,004 ms. Pinned target and peer isolation, normal exit, abandonment and cleanup passed before new tests.
+
+### Test-first sequence and holds
+
+| Local revision | Observed failure and disposition |
+|---|---|
+| `df6c650` | Nine rotation and five lifetime tests failed before the two components existed. The tests cover serial access, incomplete or reused trust, handback and omission of destruction evidence, bounded native work, false qualification, expiry, original age and independent cessation. |
+| `6cf6ce7` | The five lifetime tests passed. The first installed exit timed out after independent file checks. The added EOF ordering assertion failed before the correction in `7af248c`. Six tests and normal, disconnected and silent runs then passed with no remaining target. |
+| `f8c4229` | All 51 focused checks passed. In the first installed turnover trial the first comparison reached the five-second cutoff. No interval credit. |
+| `4494aaf` | Five new isolated roster assertions failed, with 29 existing controls green. The pinned native provider now verifies every synthetic roster signature on fresh requests. Only the provider handle is cached. Action proofs retain separate command verification. The 34 controls passed at `de6918f`. |
+| `de6918f` | Six complete intervals and verified removal in the second timing attempt. The successor inherited the expired first window at its pulse. No qualification credit. Regressions for the current window, measured saturation and a missing timing predecessor all failed. |
+| `45cd225` | All 12 rotation tests passed. The successor inherits the original current-window limit with no renewal. A separate diagnostic trial ran 60,001 ms with 12 complete intervals, 1,549 ms turnover and 2,957 ms least margin. This trial contributes zero time. |
+
+Every failed attempt stopped. Inventory was empty before each new candidate. No uncertain delivery was retried to recover a missed interval. A fresh installation uses new synthetic work.
+
+### First attempt inputs and separate qualification drills
+
+| Input | Value |
+|---|---|
+| Assembly | `2b5c552c544a224f56ffbf4af8c5bc80f1a952c9` |
+| Specification before this evidence record | `234c8b60f4a83994c25197e5525eb5f5460687e1` |
+| Code | `45cd225cfbc996bfc799246b02cf104cc2b2a8d4` |
+| Repeated offline writer SHA-256 | `afd77cfaaa1c380ff951cf83e9dba1d6320f00bad159d28a20eec727f2797a95` |
+
+The qualification command independently reran 131 isolated checks (34 controls, 47 evidence, 41 fast, six signing, one stop, one deadline and one retry), all seven installed cases and four automated response tests. The installed cases verified native commit and fresh review, lost reply, revocation during preparation, recovered reply, explicit retry, cold restoration and failover. Observed recovery times were 1,373 and 25,834 ms. Automated response tests ran 45.094 s. The combined preparation and drills through expiry took 575,723 ms.
+
+The disposable target kept the first creation time through ledger, backup, replica and restored copy. A separate process verified the initial inventory, only a sanitized count export at the four-real-second data deadline and an empty directory at seven real seconds. The target enforces deletion before each deadline. The independent watcher fenced abandoned targets on supervisor disconnect and silence. Checked the exit status and absence by both exact name and immutable container identity. Normal, disconnect and silence drills took 8,344, 1,730 and 6,633 ms respectively including launch and removal. These are earlier actual deadlines. The 86,400-second and 30-day maxima were separately checked as boundary cases. No day or month of elapsed aging is claimed.
+
+### First simulation hold and independent observer correction
+
+The fresh timing gate on `45cd225` used candidate `d40fa08c0b58c0b153936694e328f6f55c37fa5443b9c59170d727dda836bca9`. All 12 intervals passed with 3,216 ms least margin and 1,770 ms set transition. In the simulation, the observer stopped at interval nine during final journal verification. The stage had occupied 2,264 ms when the slot expired. The independent stop channel also timed out. The next set was still being prepared. Inventory found zero scoped containers or control processes. Treat the unverified interval as unresolved. No inference of a successful transaction, no resend, no handback credit and no simulation credit. The combined job lasted 927.47 seconds.
+
+At `e9f1999` six observer regressions failed first. The correction at `6310bcc` opens a private independent journal observer alongside each writer. Every query has a unique nonce and a fresh PostgreSQL client that checks exclusive lock ownership and reads only a sealed journal digest. The independent database client never receives the expected digest. No result cache, clock change or longer deadline. This removes repeated container command launches from the active journal check. Preserve both exceptions when a stop fails after a primary failure. Independently check all 15 peer trust values for reuse across sets before allowing work. All 60 focused host checks passed.
+
+### Second simulation hold and preparation ordering
+
+Code `6310bccfea37643129b7c0f06d4da9b8e133a1dd` repeated all 131 isolated checks, seven installed drills, four response checks and three destruction drills. Recovery took 2,259 and 26,363 ms. The new candidate `45283152739a75b23dac5a0b03dfba6af2f1dc9e29e5a6135229d268eb3ef029` passed the 60,000 ms zero-credit trial with 2,847 ms least margin. The simulation completed 192 intervals and eight reconciled removals. At the second handoff, outgoing removal took 2,705 ms after reconciliation. Interval 193 expired 1,046 ms into comparison while the following set was starting. The whole result was invalid. No inferred closure or resume. The job lasted 2,093.98 s. Verified zero scoped targets, holders or supervisors afterward.
+
+Three assertions failed before changing the ordering. At `9502eb0` all 63 focused tests passed. Inert preparation now waits for the first writer generation to complete and fence. The journal observer closes while the seven cgroup peaks are sampled. Both must finish before independent removal confirmation. Reject reused identities after each verified interval and again over the complete report. The 5,000 ms slots, service cutoffs and safety deadlines are unchanged.
+
+### Third preflight and simulation disposition
+
+Code `9502eb0c64b6764632164c327810d990dd5150ca` first stopped in the separate installed failover case after 949.27 seconds. The fast group had no positive result. The original assertion location is unavailable. Elevated I/O pressure was observed, but causation is unproven. Independent isolated reruns passed failover with a 31,460 ms recovery and all 41 fast cases. A new full sequence repeated all 131 checks, seven drills, four responses and all three removal drills successfully. The two recovery measurements were 2,466 and 32,104 ms. The candidate digest was `82735f0258f4394a8d6a0865453e6a2f778ca7e97cbe596f84ce825ec436c632`. Its trial ran 60,001 ms with a 2,006 ms minimum margin.
+
+The third simulation completed both shift changes, 264 intervals and 11 removals. The last outgoing removal took 3,021 ms after reconciliation. Interval 265 expired during comparison. Retain the unresolved result without inferring the comparison outcome. The job lasted 2,445.85 seconds. Verified no remaining target or control process. Zero credit. No simulation results were joined.
+
+At `4ff4589` six terminal and read-group tests failed before implementation. Prepare independent memory observers during disabled setup. Challenge each only at final measurement, after reconciliation. Require seven successful reports of peak, maximum-limit events and out-of-memory events. Issue the same read-only requests on disjoint site pipes before collecting every answer in fixed order. Leave all writes, per-operation checks, journal observations, signatures, actual deadlines and removal checks in force.
+
+### Passing T010 run on 19 December 2026 UTC
+
+**Local synthetic qualification passed.** One continuous body completed 288 of 288 five-second intervals in 1,440,001 measured milliseconds. The modeled schedule ends at 1,440,000 ms. The terminal check observed that boundary one millisecond later. No work, grant, lease or writer gained that millisecond. No earlier interval, trial, drill or failed attempt contributed time.
+
+| Frozen input | Revision or SHA-256 |
+|---|---|
+| Assembly | `2b5c552c544a224f56ffbf4af8c5bc80f1a952c9` |
+| Specification at execution | `234c8b60f4a83994c25197e5525eb5f5460687e1` |
+| Code | `07cd1f1aefcd62df75f98e1845a04aee8acfb977` |
+| Repeated offline writer | `afd77cfaaa1c380ff951cf83e9dba1d6320f00bad159d28a20eec727f2797a95` |
+| Candidate shared by timing trial and simulation | `f500ab5418df48c96a5a58300847ce8679dc8bb5502939f4907cd9ab79e13dfd` |
+
+The old opening fixture needed a dormant observer after `4db2f98`. Its updated assertion at `07cd1f1` verifies attachment without an early read. All 69 focused host checks passed across terminal sampling, journal, rotation, expiry, trial, boundaries, simulated authority and clocks. The approved original 1,075-check baseline remains a separate entry result on unchanged inherited inputs.
+
+#### Separate gates
+
+- The fresh job ran 131 isolated checks without skips and all seven installed drills. They covered the original commit and fresh review, lost reply, revocation while prepared, recovered reply, explicit retry after proven absence, cold restore and failover including interrupted upgrade and handback. The measured recoveries were 1,402 ms and 25,896 ms to verified pause, each under the 3,600-second ceiling. No lost acknowledged effect or duplicate was observed.
+- Four automated response cases passed in 45.107 seconds. The cases exercised five-second sampling, two misses, stall at 30 seconds, authentic primary handling, backup escalation, invalid and stale responses, escalation failure and two healthy observations without automatic resume. Independent stop, pause, exclusive writer and reconciliation remained required.
+- Independent removal with early real deadlines, supervisor disconnect and silent supervisor passed in 8,732, 1,811 and 6,876 ms respectively. Fresh trust, original age, 24-hour and 30-day policy boundary checks ran separately from the early actual expiry checks. Control loss did not grant settlement authority. All drills through expiry took 737,511 ms including preparation.
+
+#### Zero-credit timing gate on the same inputs
+
+All times in the following table are real milliseconds. Sample, begin and completion are offsets from the trial origin. Completion includes any required retirement. The smallest margin was 1,717 ms. Worst scheduled cost was 3,283 ms. The two sets transferred in 2,120 ms after reconciliation. The three independent windows began at offsets 0, 20,000 and 40,000 ms and expired after 20,000 ms each.
+
+| Interval | Sample | Begin | Completion | Margin |
+|---:|---:|---:|---:|---:|
+| 1 | 27 | 136 | 2274 | 2726 |
+| 2 | 5020 | 5082 | 6183 | 3817 |
+| 3 | 10023 | 10098 | 11702 | 3298 |
+| 4 | 15023 | 15095 | 16811 | 3189 |
+| 5 | 20033 | 20253 | 22213 | 2787 |
+| 6 | 25037 | 25142 | 27250 | 2750 |
+| 7 | 30040 | 30142 | 33283 | 1717 |
+| 8 | 35023 | 35100 | 36963 | 3037 |
+| 9 | 40042 | 40272 | 42052 | 2948 |
+| 10 | 45033 | 45105 | 46644 | 3356 |
+| 11 | 50022 | 50093 | 51817 | 3183 |
+| 12 | 55026 | 55098 | 56776 | 3224 |
+
+The trial had 12 verified samples, commits, receipts, separately authorized reads and independent direct comparisons. It used 78 decisions, three within-window successions and two handoffs. Maximum service was 507 ms. Setup took 56,263 ms, the body 60,000 ms, terminal verification 778 ms and final removal 1,230 ms. Total trial time including orchestration was 118,330 ms. The trial granted zero modeled seconds.
+
+#### Continuous installed simulation
+
+The raw monotonic observer used one origin throughout. UTC and suspension checks remained active. Only the schedule maps one real minute to one modeled hour. Fresh synthetic source, destination, approver, operator, observer, stop and backup controls were checked in each window. Approval used 21 distinct isolated synthetic holder keys. No external participant or human credential was used.
+
+| Real window in seconds | Modeled hours | Intervals | First sample in ms | First work in ms | First completion in ms |
+|---|---|---|---:|---:|---:|
+| [0, 480) | [0, 8) | 1–96 | 21 | 126 | 1,875 |
+| [480, 960) | [8, 16) | 97–192 | 480,033 | 480,262 | 483,507 |
+| [960, 1440) | [16, 24) | 193–288 | 960,025 | 960,164 | 962,018 |
+
+| Outcome | Verified value |
+|---|---|
+| Independent health samples, committed native effects, settled receipts, fresh authorized reads and disjoint direct comparisons | 288 of each |
+| Simulated approvals and handoffs | Three openings and two handoffs |
+| Successions within windows, signed fences and stale-operation denials | 141 successions and 144 retirements with 144 denials |
+| Accepted decisions including returns | 1,872 total, at most 13 per writer against a limit of 64 |
+| Peak backlog, peak completed per observed boot-clock second and capacity refusals | One, one and zero |
+| Throughput | 12 complete sequences per real minute over the fixed body |
+| Worst time from scheduled start to proof, smallest margin and maximum admission-to-confirmation service | 3,507 ms, 1,493 ms and 584 ms |
+| Largest sum of seven cgroup peaks for one set | 4,228,259,840 bytes |
+| Conservative maximum of adjacent sums during preparation | 8,447,762,432 bytes. These high-water marks bound the two sets without measuring simultaneous RSS. Zero observed memory limit or OOM events. |
+| Setup, terminal verification and final removal | 58,692 ms, 974 ms and 1,664 ms |
+| Full simulation including orchestration and disposal | 1,501,426 ms |
+| Complete job including separate builds, drills, preflight, trial and simulation | 2,503,578 ms on the independent raw clock |
+
+Each of the 12 sets served 24 distinct native intervals. Only inert setup could overlap active work. The 11 elapsed costs from reconciliation to verified removal before succession were 1522, 1658, 1357, 1476, 1180, 1102, 1450, 1163, 1066, 1312, 1525 ms in order. Each predecessor had to reconcile both histories and the journal, verify signed pause and fencing and reject stale work. The guardian checked absence of the original eight targets per set by name and container identity, including setup approval. A successor needed fresh disjoint trust. Terminal closure included set 12. The post-run inventory found no scoped containers, holders, live supervisors or guardians.
+
+**Limits and remaining work.** This is one fully automated synthetic simulation. It supplies no staffed or 24-hour endurance proof, long-duration leak or drift measurement, real operator competence, elapsed day-30 aging, participant policy approval or site readiness. Retain only bounded aggregate test records. The subsequent evidence-only specification revision is distinct from the frozen inputs. Revalidate changed inputs at the appropriate gate. Final feature reviews, independent security assessment, hosted validation, final pins and admission remain separate. No change to QA, the direct path, released pins or deployment. The parent and companion remain open. Strict validation reports the existing archive dependency on the unarchived parent.
+
+On the frozen inputs, 42 qualification, 55 day-control and eight handoff tests passed separately from the 69 focused and four response tests. All 49 specification checks passed. Trace coverage mapped 17 requirements and criteria, 17 tasks and five stories. Both changes and all 13 OpenSpec items passed strict validation. Manifest, component pins, naming and 10 Spec Kit core hashes passed. This closes the local T009–T010 evidence for the measured synthetic scope. The owner admission gate remains open.
