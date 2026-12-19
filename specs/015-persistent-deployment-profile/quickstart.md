@@ -20,11 +20,9 @@ For T015, use the [independent assessment handoff](assessment.md) to match the e
 
 Use the approved clean 015 checkouts and the entry checks above. In the specification leg run `python3 -IB ci/trace.py` and `python3 -IB ci/test_trace.py`. The latter includes the 015 trace checks. Changing the mapping or status requires a review of evidence and the expected digest.
 
-From the assembly root supply the local verified bare peer directory as `PEERS`. Only use the approved offline images and pinned synthetic sources. Verify the four locked legs and the original gate and abandonment evidence before invoking the runner. Allow the real deadline and retry groups to finish.
+For a standalone diagnostic from the assembly root supply the local verified bare peer directory as `PEERS`. Only use the approved offline images and pinned synthetic sources. Verify the four locked legs and the original gate and abandonment evidence before invoking the runner. Allow the real deadline and retry groups to finish.
 
 ```sh
-python3 -IB code/persistent/test_review.py
-python3 -IB code/persistent/test_qualification.py
 python3 -IBu code/persistent/qualify.py "$PEERS"
 ```
 
@@ -45,20 +43,44 @@ Use the [ratified decision](../../openspec/changes/amend-015-synthetic-qualifica
 3. Verify independent response, escalation, pause, handback, restart, reconciliation, fault and disposal drills separately. Count no trial or drill towards the uninterrupted simulation. Require independent synthetic approvals at offsets 0, 480 and 960. Keep all 288 exchanges inside their own intervals through real second 1,440. Report setup and teardown outside the body. No shortened run, retries on uncertainty or combined credit.
 4. Deny, fence, verify cessation and removal on failure or completion. Verify stale inputs and retain only bounded aggregate evidence. No site, attendance, deployment or admission decision follows.
 
+### Historical fixture checks
+
+Run the following offline from the clean assembly in PowerShell after verifying the selected files and the approved Windows Node 24.11.1 binary. The two source files define functions. Each matching test file exercises them with disposable inputs in the same process. Never start a browser, contact server, interactive enrollment or shift. Require seven successful contact cases and successful completion of both groups of desk assertions. Keep these checks separate from the Python totals, the automatic exercise and any real operator evidence.
+
+```ps
+$ErrorActionPreference='Stop'
+$node = 'C:\Program Files\nodejs\node.exe'
+if ((Get-FileHash -LiteralPath $node -Algorithm SHA256).Hash -ne 'F13AC3CA23248DC389507E8FE38C34489AB7EDB3E6D6700EB6DA6A0B7E128EAF') { throw 'Node input changed' }
+if ((& $node -v) -ne 'v24.11.1') { throw 'Node version changed' }
+foreach ($name in 'comet_contact','live_desk') {
+    $pair = "code/persistent/$name.cjs", "code/persistent/test_$name.cjs"
+    $data = foreach ($path in $pair) { Get-Content -LiteralPath $path -Raw -Encoding UTF8 }
+    $data -join [Environment]::NewLine | & $node -
+    if ($LASTEXITCODE -ne 0) { throw "Fixture failed $name" }
+}
+```
+
 ### Reproduce automatic qualification
 
 After the gates above and the clock preflight below, run the host checks independently from the assembly root. Use the approved bare synthetic peer directory for `PEERS`. Keep the measured triad clean throughout. Never use the attended entry points.
 
 ```sh
 set -eu
-for suite in simulation trial trial_boundary simulation_clock trial_clock rotation expiry journal terminal
+for suite in qualification day handoff expiry journal live live_roles profile_contact review rotation simulation simulation_clock terminal trial trial_boundary trial_clock
 do
   python3 -IB "code/persistent/test_${suite}.py"
 done
+```
+
+After checking the host results, run the following command in the same shell.
+
+```sh
 python3 -IBu code/persistent/rotation.py "$PEERS"
 ```
 
-The command runs the isolated controls and installed scenarios, the separate automated response suite, and independent expiry, abandoned connection and missed-heartbeat drills. It then checks clocks, repeats the locked input and build checks and uses the resulting inputs for both the installed timing gate and the complete simulation. A standalone `trial.py` diagnostic cannot replace this gate. A public report cannot open a simulation.
+The Python loop runs the 16 host suites independently. The day, handoff, live and contact test files check historical fixtures and refusal paths only. Require successful exits, all expected test identities and no skips. Run the installed command only after checking these results. Do not count repeat executions of the same tests.
+
+The installed command builds the writer twice offline and requires matching bytes before the drills. It runs the isolated controls, installed scenarios, four automated response cases and the independent expiry, disconnect and missed-heartbeat drills. It checks the clocks, verifies the selected revisions again and uses the same frozen inputs for the zero-credit timing trial and the complete simulation. Review the [record format](assessment.md#synthetic-run-record) and confirm the installation scope at each stage. A standalone `trial.py` diagnostic cannot replace this gate. A public report cannot open a simulation.
 
 Allow time beyond the 24-minute measured body for the builds, fault scenarios, setup, one-minute trial, final verification and disposal. The [passing T010 run](evidence.md#passing-t010-run-on-19-december-2026-utc) took about 42 minutes including those stages. Twelve isolated sets each serve 24 fresh operations on one schedule. A successor cannot act until the preceding writer is reconciled and fenced and the guardian verifies removal. Only disabled resources may be staged during another set. The two-set trial exercises a real change of set as well as both short holder transitions.
 

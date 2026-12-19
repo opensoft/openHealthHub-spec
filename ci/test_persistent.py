@@ -15,6 +15,24 @@ SOURCE = CHANGE / "specs/persistent-deployment-profile/spec.md"
 
 
 class PersistentTrace(unittest.TestCase):
+    def test_reproduction_commands(self):
+        text = (FEATURE / "quickstart.md").read_text(encoding="utf-8")
+        section = text.split("### Reproduce automatic qualification", 1)[1].split("### ", 1)[0]
+        loops = re.findall(r"^for suite in ([a-z_ ]+)$", section, re.M)
+        expected = ("qualification day handoff expiry journal live live_roles profile_contact "
+                    "review rotation simulation simulation_clock terminal trial trial_boundary trial_clock")
+        with self.subTest("complete host inventory"):
+            self.assertEqual(len(loops), 1)
+            self.assertCountEqual(loops[0].split(), expected.split())
+            self.assertIn('python3 -IB "code/persistent/test_${suite}.py"', section)
+        with self.subTest("offline fixtures"):
+            self.assertIn("comet_contact", text)
+            self.assertIn("live_desk", text)
+            self.assertIn("24.11.1", text)
+        with self.subTest("build order"):
+            self.assertNotIn("repeats the locked input and build checks", section)
+            self.assertIn("same frozen inputs", section)
+
     def test_current_scenario_totals(self):
         expected = SOURCE.read_text(encoding="utf-8").count("#### Scenario: ")
         for name in ("spec.md", "checklists/requirements.md"):
