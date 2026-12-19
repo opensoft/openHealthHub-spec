@@ -68,11 +68,12 @@ After the gates above and the clock preflight below, run the host checks indepen
 set -eu
 for suite in qualification day handoff expiry journal live live_roles profile_contact review rotation simulation simulation_clock terminal trial trial_boundary trial_clock
 do
-  python3 -IB "code/persistent/test_${suite}.py"
+  echo "Host suite $suite"
+  python3 -IB "code/persistent/test_${suite}.py" -v
 done
 ```
 
-After checking the host results, run the following command in the same shell.
+Before continuing, compare each suite's verbose results with every test class and method in its selected source. Require one successful result per expected identity. Stop on any omission, duplicate, extra case, skip, expected failure, unexpected success, failure or error, even on a zero exit. After checking those results, run the following command in the same shell.
 
 ```sh
 python3 -IBu code/persistent/rotation.py "$PEERS"

@@ -24,7 +24,8 @@ class PersistentTrace(unittest.TestCase):
         with self.subTest("complete host inventory"):
             self.assertEqual(len(loops), 1)
             self.assertCountEqual(loops[0].split(), expected.split())
-            self.assertIn('python3 -IB "code/persistent/test_${suite}.py"', section)
+            self.assertIn('echo "Host suite $suite"', section)
+            self.assertIn('python3 -IB "code/persistent/test_${suite}.py" -v', section)
         with self.subTest("offline fixtures"):
             self.assertIn("comet_contact", text)
             self.assertIn("live_desk", text)
