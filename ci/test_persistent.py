@@ -38,6 +38,12 @@ class PersistentTrace(unittest.TestCase):
             with self.assertRaisesRegex(SystemExit, reason):
                 runpy.run_path(str(TRACE), run_name="__main__")
 
+    def test_release_policy_control_and_substituted_reference(self):
+        path = FEATURE / "evidence.md"
+        self.assertIn("| PD8.1 | Open | test_endurance.py", path.read_text())
+        self.reject(path, "| PD8.1 | Open | test_endurance.py", "| PD8.1 | Open | test_continuity.py",
+                    "015 release coverage")
+
     def test_release_responsibilities_and_scenario_receipts(self):
         path = FEATURE / "evidence.md"
         # Check the gate first so an absent release section is a real failure.
