@@ -38,6 +38,19 @@ class PersistentTrace(unittest.TestCase):
             with self.assertRaisesRegex(SystemExit, reason):
                 runpy.run_path(str(TRACE), run_name="__main__")
 
+    def test_release_responsibilities_and_scenario_receipts(self):
+        path = FEATURE / "evidence.md"
+        # Check the gate first so an absent release section is a real failure.
+        with redirect_stdout(StringIO()):
+            api = runpy.run_path(str(TRACE))
+        self.assertIn("check_release_record", api)
+        for role in ("Sponsor | Brett", "Operations coordinator | Opensoft",
+                     "Nominating authority | Each participant for its own decision makers"):
+            self.reject(path, role, "Reassigned | Other", "015 release responsibilities")
+        self.reject(path, "| PD5.9 |", "| PD5.8 |", "015 release coverage")
+        self.reject(path, "| PD4.5 |", "| PD4.5 | unverified |", "015 release coverage")
+        self.reject(path, "| PD9.3 |", "| PD9.3 | private-marker |", "015 release coverage")
+
     def test_frozen_predecessor(self):
         self.reject(ROOT / "specs/014-exchange-operations/matrix.md", "| 001.FR-001 |",
                     "| 015.FR-001 |", "review changed observations")
