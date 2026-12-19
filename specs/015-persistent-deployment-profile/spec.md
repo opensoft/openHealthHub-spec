@@ -2,7 +2,7 @@
 
 **Feature branch** `015-persistent-deployment-profile` · **Created** 2026-12-17 · **Status** Local work authorized
 
-**Input** [Ratified 015 scope](../../openspec/changes/add-persistent-deployment-profile/proposal.md), [owner decisions](../../openspec/changes/add-persistent-deployment-profile/decision.md) and [31 acceptance scenarios](../../openspec/changes/add-persistent-deployment-profile/specs/persistent-deployment-profile/spec.md). Only isolated synthetic qualification is in scope.
+**Input** [Ratified 015 scope](../../openspec/changes/add-persistent-deployment-profile/proposal.md), [owner decisions](../../openspec/changes/add-persistent-deployment-profile/decision.md) and [37 acceptance scenarios](../../openspec/changes/add-persistent-deployment-profile/specs/persistent-deployment-profile/spec.md). Only isolated synthetic qualification is in scope.
 
 ## Clarifications
 

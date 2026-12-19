@@ -33,6 +33,6 @@ The [owner decisions](decision.md) cover ratification and local start. The [requ
 
 - [ ] 5.1 PD9 · Repeat inherited and new checks, strict validation, traceability and local specialist reviews on the final revision. Verify all fixes with test-first evidence, independent security assessment and unchanged QA and upstreams.
 - [ ] 5.2 Only with publication authority, verify exact private PR heads, hosted results, coordinated pins and read-only component fetches. Record SonarCloud diagnostics, retries and any independently assessed equivalent by revision and separate approval. Verify all required gates, findings and threads are resolved.
-- [ ] 5.3 Present the exact candidate packet for its own admission decision. Distinguish local, hosted, synthetic, target and site evidence. Verify the site hold whenever evidence or explicit authority is absent and verify exact 002 restoration at each run boundary.
+- [ ] 5.3 Verify the exact candidate packet against [Q11](decision.md) and record the conditional admission outcome only when every prerequisite passes. Distinguish local, hosted, synthetic, target and site evidence. Verify the site hold whenever evidence or explicit authority is absent and verify exact 002 restoration at each run boundary.
 
 No task authorizes merge, archive, installation, activation or access to a participant. Retain the original direct path and require distinct future decisions.

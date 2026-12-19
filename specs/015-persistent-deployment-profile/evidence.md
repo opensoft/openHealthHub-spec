@@ -767,7 +767,8 @@ The synthetic custodian uses first creation as the age origin. The tests in `cod
 | Class | Synthetic boundary and evidence | Site status |
 |---|---|---|
 | Facts | Transient peer review only. Fixed encounter, diagnosis and fact markers checked in the hub journal, physical archive and output paths | Open |
-| References and receipts | Private ledger. Retain pending state until reconciled. Remove disposable copies on closure | Open |
+| References | Private ledger. Carry original identities and unresolved state across turnover. Remove disposable copies on closure | Open |
+| Receipts | Private ledger. Reconcile native commitments and replay evidence before settlement. Remove disposable copies on closure | Open |
 | History | Independent source and destination records verify prior publication and withdrawal | Open |
 | Audit | Redacted aggregates. Reject unknown labels and verify absence on disposal | Open |
 | Trust | Separate short-lived synthetic signing roles, with externally held release key and separate replacement roles | Open |
@@ -794,3 +795,17 @@ For an independent assessment, use the exact assembly, component revisions, cont
 | T016 | Held. No publication, private fetch or hosted check for this candidate. No provider exception was applied |
 | T017 | Held. The conditional decision has no effect until every prerequisite passes on the reviewed heads |
 | Site | Region, target, participant nominations, custodians, operational approvals, policies, reversal, attendance, site acceptance, disabled installation and route activation remain unapproved. The direct path, QA, released pins and upstreams are unchanged |
+
+## T015 · Specification reconciliation · 19 December 2026 UTC
+
+The [review handoff](assessment.md) identifies the original measured scope and the separate evidence revision. The three main branches matched the recorded 014 commits. Checked 002 preservation, the explicit 015 selection, required-task prerequisite, 16 checklist entries, core and shape hashes, assembly gate, six image references, the upstream gitlinks and the schema and mapping hashes. The code revision stayed at `6f635d503a198ea9e68a586dac65749d712334df`.
+
+At spec `9680a8fe75d35b54c4d13632fba7338812a2c34b` all 51 existing specification tests passed. With the two added tests, the following command from the spec leg produced three assertion failures before the corrections.
+
+```sh
+python3 -IB ci/test_persistent.py PersistentTrace.test_current_scenario_totals PersistentTrace.test_retention_disposition_per_class
+```
+
+Both current scope references counted 31 instead of 37. The disposition table combined two independently tracked classes. The corrected documents count the amended scenarios and distinguish references from receipts, with all eight site policies still open. Separate pre-edit checks found stale proposal status, missing Q11 references at T017 and governance task 5.3, and no linked assessment handoff. Rechecked each after correction. The original decisions and approved requirement texts are unchanged.
+
+The same focused tests passed. From the spec leg, `python3 -IB ci/test_trace.py` passed 53 tests without skips. `python3 -IB ci/trace.py` verified 204 inherited references and 37 current scenarios. Locked OpenSpec 1.12.0 in isolated Node 22 verified both changes and all 13 items in strict mode. Its archive dependency on the open parent remains. No new installed or timed result follows from these specification checks. The independent assessment, hosted checks and exact-revision admission remain open.

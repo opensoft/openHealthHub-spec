@@ -2,6 +2,7 @@
 from contextlib import redirect_stdout
 from io import StringIO
 from pathlib import Path
+import re
 import runpy
 import unittest
 from unittest.mock import patch
@@ -14,6 +15,23 @@ SOURCE = CHANGE / "specs/persistent-deployment-profile/spec.md"
 
 
 class PersistentTrace(unittest.TestCase):
+    def test_current_scenario_totals(self):
+        expected = SOURCE.read_text(encoding="utf-8").count("#### Scenario: ")
+        for name in ("spec.md", "checklists/requirements.md"):
+            with self.subTest(name=name):
+                text = (FEATURE / name).read_text(encoding="utf-8")
+                self.assertEqual(re.findall(r"\b(\d+) acceptance scenarios\b", text),
+                                 [str(expected)])
+
+    def test_retention_disposition_per_class(self):
+        record = (FEATURE / "evidence.md").read_text(encoding="utf-8")
+        section = record.split("### Disposition of retention requirements\n", 1)[1]
+        table = section.split("\n### ", 1)[0]
+        classes = re.findall(r"^\| ([^|]+) \| [^|]+ \| [^|]+ \|$", table, re.M)
+        self.assertCountEqual(classes[1:], [
+            "Facts", "References", "Receipts", "History", "Audit", "Trust", "Recovery", "Exports",
+        ])
+
     def test_complete_plan(self):
         with redirect_stdout(StringIO()) as out:
             try:

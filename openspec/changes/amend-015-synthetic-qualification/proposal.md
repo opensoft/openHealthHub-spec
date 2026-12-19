@@ -1,10 +1,10 @@
 # 015 amendment · Automated synthetic qualification
 
-**Proposed on 18 December 2026. Awaiting Brett Heap’s decision on an exact revision.** The hold on eight-hour attempts, human rosters and witness prompts is already in effect. No implementation, simulation, admission or site action is authorized by this draft.
+**Ratified on 18 December 2026.** The [owner decision](decision.md) identifies the approved revision and authorizes continuation of T010 under the standing decisions. The proposal below records the original request. Human rosters, witness prompts and attended attempts remain retired for this simulation.
 
 ## Why
 
-The current [PD5](../add-persistent-deployment-profile/specs/persistent-deployment-profile/spec.md) requires a real day and a continuously attended shift. Brett requested a repeatable automated exercise of workload, authority transfer and operator response, with an explicit limit on what the shorter evidence can establish.
+The original PD5 at `2e8695839521ebf339e2dd815c9d4b54a6fbfaa3` required a real day and a continuously attended shift. Brett requested a repeatable automated exercise of workload, authority transfer and operator response, with an explicit limit on what the shorter evidence can establish.
 
 ## What Changes
 

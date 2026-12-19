@@ -51,7 +51,7 @@
 
 - [ ] T015 Recheck all inherited and new coverage, exact builds, strict validation, cleanup, local specialist reviews and independent assessment in spec/specs/015-persistent-deployment-profile/evidence.md [FR-011, SC-001, SC-002, SC-003, SC-004, SC-005]
 - [ ] T016 Only with publication permission verify coordinated project.yaml pins, private fetches, hosted heads, checks, findings, retries and remaining limitations in spec/specs/015-persistent-deployment-profile/evidence.md [FR-011, SC-005]
-- [ ] T017 Record a separate owner admission decision for the reviewed revisions in spec/openspec/changes/add-persistent-deployment-profile/decision.md and retain all site holds [FR-012, SC-005]
+- [ ] T017 Apply the standing conditional admission in Q11 only after verifying every condition on the exact reviewed revisions. Record the disposition in spec/openspec/changes/add-persistent-deployment-profile/decision.md and retain all site holds [FR-012, SC-005]
 
 ## Dependencies and opportunities to parallelize
 

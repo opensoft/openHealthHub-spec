@@ -15,7 +15,7 @@
 - [x] Twelve requirements identify actions, denials and observable states.
 - [x] Five success criteria define explicit bounds.
 - [x] Measures depend on user outcomes and independent observations.
-- [x] All 31 acceptance scenarios are linked by reference.
+- [x] All 37 acceptance scenarios appear in the [amended scenario map](../matrix.md).
 - [x] Conflicts, uncertain outcomes, privacy and custody failures are explicit.
 - [x] Synthetic qualification excludes actual sites, billing and deployment.
 - [x] Dependencies include fresh authority, automated operation, independent evidence and separate site attendance.
