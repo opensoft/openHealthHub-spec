@@ -36,7 +36,7 @@ Verify the old container is absent before loading the copy. Require a current wi
 
 ## T010 · Automated qualification only
 
-Use the [ratified decision](../../openspec/changes/archive/2026-12-19-amend-015-synthetic-qualification/decision.md) and [measurement contract](contracts/persistent.md). Run locked strict validation of both changes and all changes. Keep the historical live, contact and day launchers off. No operator enrollment, UI, witness prompt, human shift or real signature participates. No automatic human attendance claim is valid.
+Use the [ratified decision](../../openspec/changes/archive/2026-12-19-amend-015-synthetic-qualification/decision.md) and [measurement contract](contracts/persistent.md). Use the locked CLI to validate the canonical profile and all items as shown in step 1 above. Keep the historical live, contact and day launchers off. No operator enrollment, UI, witness prompt, human shift or real signature participates. No automatic human attendance claim is valid.
 
 1. Verify clean selected inputs, clocks, isolation, signed releases, synthetic independent holders, external pause, abandonment and oldest-copy deadlines. Use the same isolated topology for trial and measured body. Record the exact installation.
 2. Run the separate installed trial only after the entry gates, baseline and failing tests. Require exactly twelve measured five-second intervals with independent clock and native outcome proofs, one intra-window writer change and handoffs at 20 and 40 elapsed seconds. Record worst cost and smallest margin. Invalidate on non-positive margin or any missing proof. Hold the simulation if the trial fails.

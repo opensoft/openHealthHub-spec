@@ -24,7 +24,7 @@ Constitution 1.0.0 was reviewed before design and reviewed again against the mod
 
 ## Project Structure
 
-In `spec/specs/015-persistent-deployment-profile` see [research](research.md), [model](data-model.md), [contract](contracts/persistent.md) and [quickstart](quickstart.md). Keep governance in `spec/openspec/changes/add-persistent-deployment-profile`. Plan new profile tooling and tests under `code/persistent/` and the separate Rust writer under `code/durable-delivery/src/bin/persistent/`. Use `code/installed/`, `code/recovery/`, `code/upgrades/` and `code/operations/` as references and regression inputs. Keep peer repositories unchanged. Extend traceability in `spec/ci/` with a failing assertion first.
+In `spec/specs/015-persistent-deployment-profile` see [research](research.md), [model](data-model.md), [contract](contracts/persistent.md) and [quickstart](quickstart.md). See the [archived profile decision](../../openspec/changes/archive/2026-12-19-add-persistent-deployment-profile/decision.md) and [amendment](../../openspec/changes/archive/2026-12-19-amend-015-synthetic-qualification/decision.md). Plan new profile tooling and tests under `code/persistent/` and the separate Rust writer under `code/durable-delivery/src/bin/persistent/`. Use `code/installed/`, `code/recovery/`, `code/upgrades/` and `code/operations/` as references and regression inputs. Keep peer repositories unchanged. Extend traceability in `spec/ci/` with a failing assertion first.
 
 ## Delivery and validation
 
