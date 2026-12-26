@@ -7,7 +7,9 @@ permissions:
 
 jobs:
   spec:
-    runs-on: ubuntu-24.04
+    # Cloud PC runners only, with no GitHub-hosted fallback. They keep files
+    # between jobs, so do not add stored credentials to this job.
+    runs-on: [self-hosted, linux, cpc]
     timeout-minutes: 8
     env:
       OPENSPEC_TELEMETRY: '0'
